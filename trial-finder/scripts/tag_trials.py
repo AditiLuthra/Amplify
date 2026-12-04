@@ -399,9 +399,8 @@ def tag3_intervention(study_type: str, interventions: list) -> dict:
 # --- TAG 5: Oversight facts panel and rubric ------------------------------
 
 CONTROL_ARM_TYPES = {"ACTIVE_COMPARATOR", "PLACEBO_COMPARATOR", "SHAM_COMPARATOR", "NO_INTERVENTION"}
-PRIVATE_SPONSOR_CLASSES = {"OTHER", "INDIV"}
 
-# As of Milestone 7, only one of the spec's eight published criteria
+# As of Milestone 7, only one of the spec's published criteria
 # (TAGGING_SPEC_v0.5.md sec. 3 TAG 5) is structurally uncomputable:
 # "Unrelated conditions... spans 3+ unrelated body systems" has no
 # body-system taxonomy defined anywhere in the spec. Classifying free-text
@@ -417,6 +416,26 @@ PRIVATE_SPONSOR_CLASSES = {"OTHER", "INDIV"}
 # hit its own gap case. On this corpus every record is "not_stated" (see
 # reports/milestone_7_status.md), so this doesn't change today's numbers -
 # it changes what the next condition's run can resolve.
+#
+# "Sponsor is a private clinic or individual" (originally criterion 2,
+# PRIVATE_SPONSOR_CLASSES = {"OTHER", "INDIV"}) was removed outright, not
+# just demoted - Milestone 11 found it didn't measure what its name
+# claimed. ClinicalTrials.gov's leadSponsor.class has no distinct
+# "academic institution" value; universities, hospitals, and foundations
+# are bucketed into the same OTHER catch-all as an actual solo-operator
+# clinic. Checked directly against real sponsor names in this corpus
+# (not inferred from the enum alone): OTHER includes UCSF, Brigham and
+# Women's Hospital, the Cleveland Clinic, Istanbul University, and
+# Samsung Medical Center - it was never a private-sponsor signal, it was
+# "not NIH/FED/INDUSTRY/NETWORK", which is the majority class (62-75% of
+# both corpora). The result: 91-93% of trials this rubric ever flagged
+# had this criterion contributing, and roughly half were flagged *only*
+# because of it (see reports/milestone_11_status.md) - i.e. mislabeling
+# major academic medical centers as "not a university, hospital, or
+# government agency" was the dominant driver of "flagged" status, the
+# opposite of this rubric's own stated goal (CLAUDE.md: don't flag
+# ordinary academic research). `sponsor_class` stays in the facts panel
+# as neutral, always-shown context - just never scored.
 UNCOMPUTABLE_CRITERIA = [
     "unrelated_conditions (no body-system taxonomy defined in spec)",
 ]
@@ -450,12 +469,13 @@ def tag5_oversight(protocol: dict, tag6_result: dict) -> dict:
         "has_control_group": has_control_group,
     }
 
-    # Seven criteria computable now that TAG 6 (Milestone 7) resolves
-    # "participant pays" per record instead of leaving it hardcoded
-    # uncomputable. Each is True, False, or None (field/signal missing on
-    # this record - a real, observed sparsity, not an implementation gap;
-    # see reports/milestone_4_status.md and milestone_7_status.md for how
-    # common this is per field).
+    # Six criteria computable now (Milestone 11 removed "private_sponsor" -
+    # see the comment above UNCOMPUTABLE_CRITERIA). TAG 6 (Milestone 7)
+    # resolves "participant pays" per record instead of leaving it
+    # hardcoded uncomputable. Each is True, False, or None (field/signal
+    # missing on this record - a real, observed sparsity, not an
+    # implementation gap; see reports/milestone_4_status.md and
+    # milestone_7_status.md for how common this is per field).
     tag6_status = tag6_result.get("status")
     if tag6_status == "participant_pays":
         participant_pays = True
@@ -465,7 +485,6 @@ def tag5_oversight(protocol: dict, tag6_result: dict) -> dict:
         participant_pays = None
 
     criteria = {
-        "private_sponsor": (sponsor_class in PRIVATE_SPONSOR_CLASSES) if sponsor_class is not None else None,
         "no_fda_regulation": (
             (is_fda_drug is False and is_fda_device is False)
             if (is_fda_drug is not None and is_fda_device is not None) else None
@@ -812,7 +831,7 @@ def main():
     if tag4_gaps:
         for t in tag4_gaps[:5]:
             print(f"       TAG4 {t['nct_id']}: missing overallStatus")
-    print(f"[tag5] flagged (confirmed >=4 of 8): {len(tag5_flagged)}  "
+    print(f"[tag5] flagged (confirmed >=4 of 7): {len(tag5_flagged)}  "
           f"undetermined (depends on TAG6/body-system taxonomy): {len(tag5_undetermined)}  "
           f"not_flagged (confirmed): {len(tagged) - len(tag5_flagged) - len(tag5_undetermined)}")
     print(f"[tier_a] excluded for patient (age={patient['age_years']}, sex={patient['sex']}, "

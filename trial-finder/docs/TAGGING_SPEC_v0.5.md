@@ -348,32 +348,55 @@ TAG 3 do not apply. Suppress rather than display "Not stated" for all of them.
 - Has a control group: any arm type in `{ACTIVE_COMPARATOR,
   PLACEBO_COMPARATOR, SHAM_COMPARATOR, NO_INTERVENTION}`
 
-#### The Eight Oversight Criteria (published rubric, per P2)
+#### The Seven Oversight Criteria (published rubric, per P2)
+
+> **Correction (v0.5, Milestone 11).** This table originally had eight
+> criteria and included **"Sponsor is a private clinic or individual" —
+> `leadSponsor.class` in `{OTHER, INDIV}`.** Removed outright, not
+> demoted: `leadSponsor.class` has no distinct "academic institution"
+> value in the real API — universities, hospitals, and foundations are
+> bucketed into the same `OTHER` catch-all as an actual solo-operator
+> clinic (confirmed against real sponsor names in both corpora: UCSF,
+> Brigham and Women's Hospital, the Cleveland Clinic, Istanbul
+> University, Samsung Medical Center all carry `class: OTHER`). The
+> criterion never measured "private clinic or individual" — it measured
+> "not NIH/FED/INDUSTRY/NETWORK", the majority class (62-75% of both
+> corpora). Measured effect of removing it: 91-93% of every trial this
+> rubric ever flagged had this criterion contributing, and roughly half
+> were flagged *only* because of it (see `reports/milestone_11_status.md`
+> for the exact counts) — i.e. mislabeling major academic medical centers
+> as non-institutional was the dominant driver of "flagged" status, the
+> exact opposite of this rubric's own calibration goal below. `leadSponsor
+> .class` stays in the facts panel (always shown, never scored) since it's
+> still real, true information — it just isn't a reliable oversight
+> signal on its own.
 
 A trial meets a criterion when:
 
 1. **Participants pay to enroll** — TAG 6 returns `participant_pays` at high confidence
-2. **Sponsor is a private clinic or individual** — `leadSponsor.class` in `{OTHER, INDIV}`
-3. **No FDA regulation** — both `isFdaRegulatedDrug` and `isFdaRegulatedDevice` are false
-4. **Single site** — `len(locations) == 1`
-5. **No data monitoring committee** — `oversightHasDmc` is false
-6. **No control group** — no arm type in the control set above
-7. **Unrelated conditions** — `conditions[]` spans three or more unrelated body systems
-8. **Unapproved device** — `oversightModule.isUnapprovedDevice` is true
+2. **No FDA regulation** — both `isFdaRegulatedDrug` and `isFdaRegulatedDevice` are false
+3. **Single site** — `len(locations) == 1`
+4. **No data monitoring committee** — `oversightHasDmc` is false
+5. **No control group** — no arm type in the control set above
+6. **Unrelated conditions** — `conditions[]` spans three or more unrelated body systems
+7. **Unapproved device** — `oversightModule.isUnapprovedDevice` is true
 
 **Label:** when **4 or more** criteria are met, display:
 
-> **Below our oversight standard (N of 8)**
+> **Below our oversight standard (N of 7)**
 > followed by the specific criteria met, each with its source value.
 
 Fewer than 4: no label. Facts panel still shows.
 
 **Calibration warning — read before changing the threshold.** Most registered
 trials are small, single-site studies with no FDA phase, sponsored by
-universities, hospitals, and foundations (class `OTHER`). Criteria 2, 3, 4, and
-6 are each **normal in isolation**. Only the composite carries meaning. Lowering
-the threshold below 4 will flag legitimate academic research and destroy user
-trust.
+universities, hospitals, and foundations. Criteria 2 and 3 are each **normal
+in isolation**. Only the composite carries meaning. Lowering the threshold
+below 4 will flag legitimate academic research and destroy user trust. The
+threshold stayed at the same absolute count (4) after the sponsor-class
+criterion's removal above, not rescaled proportionally — removing one
+possible point can only make 4 harder to reach, never easier, so this
+change could only ever reduce false flags, never introduce new ones.
 
 "No results posted" is deliberately **excluded** from the rubric: only about a
 third of trials ever post results, making it too common to discriminate.
@@ -616,6 +639,7 @@ Every tag assignment records spec version and computation date.
 | Version | Date | Change |
 |---|---|---|
 | 0.1 | 2026-08-26 | Initial draft |
+| 0.5 | 2026-12-04 | **TAG 5 correction: removed the "sponsor is a private clinic or individual" criterion.** `leadSponsor.class` has no distinct academic-institution value — `OTHER` catches major universities and hospitals alongside actual solo operators (verified against real sponsor names, not inferred). 91-93% of every trial ever flagged had this criterion contributing; roughly half were flagged *only* because of it. Rubric is now 7 criteria (was 8), same absolute threshold of 4. `sponsor_class` stays in the facts panel, unscored. See `reports/milestone_11_status.md`. |
 | 0.5 | 2026-10-23 | **Second §7 correction.** PHASE4 label changed twice this round (first "Already approved (for other uses)", then "Repurposing an FDA-approved drug" per direct product-owner wording). Added a fixed 11-concept exclusion checklist to the intake panel (Stage 1+2 only, no Stage 3 structuring) as a non-hiding keyword note — recorded in §7 as a correction, not a replacement, since it ships the Stage-2-only subset of §7's design rather than the full progressive/frequency-ranked/impact-previewed version, which remains open. |
 | 0.5 | 2026-09-25 | **Reverted the v0.1 "nothing stored" claim in §7 — too strong.** A local-only patient profile (PRD R1b) may persist intake answers in browser storage; the actual Phase 1/2 boundary is transmission (nothing leaves the device), not persistence. Struck through, not deleted, matching this doc's convention for retracted claims. |
 | 0.4 | 2026-09-24 | **Reverted the v0.3 TAG 4 correction — it was itself wrong.** Milestone 1's live fetch of 501 "uterine fibroids" records (`trial-finder/reports/milestone_1_status.md`) found `overallStatus == UNKNOWN` on 97/501 records (19.4%), confirmed on `NCT03134157`. `UNKNOWN` is real, stored, and common — added back to the enum. TAG 4 now checks `overallStatus == UNKNOWN` directly (highest confidence, it's the registry's own determination) with the v0.3 derived-staleness heuristic kept as a supplementary signal for records the registry hasn't relabeled yet, gated on `overallStatus != UNKNOWN`. `UNKNOWN` routes to Excluded Trials with `lastKnownStatus` shown as supporting detail. |

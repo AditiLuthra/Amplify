@@ -1,5 +1,11 @@
 # Feature brief: TAG 5 oversight flag, patient-facing presentation
 
+> **Note (Milestone 11).** This brief's "N of 8" wording below is now
+> "N of 7" — the rubric dropped the "private sponsor" criterion (see
+> `TAGGING_SPEC_v0.5.md` TAG 5, `reports/milestone_11_status.md`). Not
+> rewritten throughout below to preserve this doc as a record of what was
+> decided at the time; read "8" as "7" wherever it appears.
+
 **Status:** Both open questions resolved — see "Open for review" at the
 bottom. List-display prominence (§2) was resolved by Milestone 6 once the
 real TAG 5 hit rate existed to answer it; the confirm-step question (§4)

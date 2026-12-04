@@ -563,7 +563,7 @@ details.intake[open] > summary::before { content: "▾ "; }
       var iv = interventionLine(t);
       var o = t.tag5_oversight;
       var oversightLine = o.status === "flagged"
-        ? "Oversight: flagged on " + o.criteria_met_count + " of 8 checklist criteria - worth asking the trial team about."
+        ? "Oversight: flagged on " + o.criteria_met_count + " of 7 checklist criteria - worth asking the trial team about."
         : (o.status === "undetermined"
           ? "Oversight: not enough information to fully check against our checklist."
           : "Oversight: no concerns found on our checklist.");
@@ -779,7 +779,7 @@ details.intake[open] > summary::before { content: "▾ "; }
       if (t.tag5_oversight.status === "flagged") {
         var ok = window.confirm(
           "You're saving a trial flagged on " + t.tag5_oversight.criteria_met_count +
-          " of 8 oversight criteria. Save anyway?"
+          " of 7 oversight criteria. Save anyway?"
         );
         if (!ok) return;
       }
@@ -823,7 +823,7 @@ details.intake[open] > summary::before { content: "▾ "; }
     if (o.status === "flagged") {
       card.appendChild(el("div", { class: "note flag" }, [
         el("b", {}, [text("Worth a closer look: ")]),
-        text("this trial meets " + o.criteria_met_count + " of 8 factors on our oversight checklist. " +
+        text("this trial meets " + o.criteria_met_count + " of 7 factors on our oversight checklist. " +
           "Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. "),
         el("span", { class: "tips-link" }, [el("a", { href: "#tips-warnings" }, [text("What should I look out for?")])])
       ]));
@@ -885,7 +885,6 @@ details.intake[open] > summary::before { content: "▾ "; }
       if (metKeys.length) {
         var ul = el("ul", {});
         var CRIT_TEXT = {
-          private_sponsor: "Run by a private clinic or individual, not a university, hospital, or government agency",
           no_fda_regulation: "Not regulated by the FDA",
           single_site: "Takes place at only one location",
           no_dmc: "No independent committee watching over participant safety",

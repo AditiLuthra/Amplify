@@ -673,3 +673,53 @@ reverted before committing — both corpora's committed tagged JSON carry
 `ai_summary: null` for every trial, since no real generation has run yet.
 
 ---
+
+## D15 — Removed the "private sponsor" oversight criterion
+
+**Finding:** a competitive-positioning brief reviewed against the actual
+codebase (not just the UI) stated a principle our own rubric violated:
+"do not automatically favor large pharmaceutical companies or academic
+institutions over smaller research organizations." `tag5_oversight()`'s
+`private_sponsor` criterion (`leadSponsor.class in {OTHER, INDIV}`)
+scored exactly that — and checking it against real sponsor names, not
+just the enum, showed it wasn't even measuring what its own label
+claimed. `OTHER` is ClinicalTrials.gov's catch-all: a random sample of
+"OTHER"-class sponsors in this corpus turned up UCSF, Brigham and
+Women's Hospital, the Cleveland Clinic, Istanbul University, and Samsung
+Medical Center — not solo operators. The criterion's real meaning was
+"not NIH/FED/INDUSTRY/NETWORK," which happens to be the majority class
+(62% of uterine fibroids, 75% of endometriosis).
+
+**Measured impact, not estimated:** before removal, 501-record uterine
+fibroids had 138 trials flagged, with `private_sponsor` contributing to
+126 of them (91%) and solely responsible for 72 (52% of all flagged
+trials). Endometriosis: 483 flagged, 451 (93%) with the criterion
+contributing, 268 (55%) solely because of it. After removal: 66 and 215
+flagged respectively — confirmed by rerunning the real pipeline, not
+projected from the "solely responsible" count alone, though the two
+numbers matched exactly.
+
+**Fix:** removed outright, not down-weighted or replaced with a smarter
+heuristic. A name-pattern heuristic ("University"/"Hospital" in the
+sponsor name) was considered and rejected — it would have been exactly
+the kind of invented, unverified behavior `CLAUDE.md`'s working agreement
+prohibits, and it would still misclassify a legitimately small
+non-institutional sponsor whose name doesn't happen to contain those
+words. `sponsor_class` stays in the always-shown facts panel (real,
+true, just not a reliable oversight signal alone) — removed only from
+the scored criteria. Rubric is now 7 criteria (was 8), same absolute
+threshold of 4 — the spec is explicit this was a conscious choice, not a
+proportional rescale: dropping one possible point can only make the
+threshold harder to reach, never easier, so this change could only ever
+remove false flags, never add new ones. See `TAGGING_SPEC_v0.5.md` TAG 5
+and `reports/milestone_11_status.md` for the full before/after.
+
+**Scope boundary:** did not touch `CLAUDE.md`'s "do not simplify safety
+rules without asking" threshold protection — the 4-criteria bar itself
+is untouched; only an input that didn't measure what it claimed to was
+removed. Did not attempt sections of the same brief that ask for
+sponsor-verification or publication-history enrichment (`TAGGING_SPEC_v0.5.md`
+§9 already named that as a known, deliberately deferred Phase 2 gap,
+unrelated to this fix).
+
+---
