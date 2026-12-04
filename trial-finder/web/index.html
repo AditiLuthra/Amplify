@@ -112,6 +112,12 @@ h1, h2 { font-family: "Literata", Georgia, serif; font-weight: 700; margin: 0; t
 .card h2 a { color: var(--ink); text-decoration: none; }
 .card h2 a:hover { color: var(--accent); }
 .snippet { color: var(--muted); font-size: 0.93rem; margin: 0 0 14px; }
+.ai-summary { color: var(--ink); font-size: 0.95rem; margin: 0 0 6px; }
+.ai-badge {
+  display: inline-block; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.04em;
+  color: var(--accent); border: 1px solid var(--accent); border-radius: 4px;
+  padding: 1px 5px; margin-right: 2px; vertical-align: middle;
+}
 
 .save-btn {
   font: inherit; font-size: 0.8rem; font-weight: 700; white-space: nowrap; flex-shrink: 0;
@@ -782,6 +788,18 @@ details.intake[open] > summary::before { content: "▾ "; }
       saveBtn.textContent = "✓ Saved";
     });
     card.appendChild(el("div", { class: "card-head" }, [h2, saveBtn]));
+    // AI-generated plain-language rewrite (Milestone 10) - only when one has
+    // been generated for this trial's current title+description (see
+    // scripts/summarize_trials.py). Always labeled "AI" and shown alongside
+    // the verbatim snippet below, never instead of it - CLAUDE.md P4
+    // ("generated text must be marked as generated... keep the original
+    // trial text available alongside it").
+    if (t.ai_summary) {
+      card.appendChild(el("p", { class: "ai-summary" }, [
+        el("span", { class: "ai-badge" }, [text("AI")]),
+        text(" " + t.ai_summary.text)
+      ]));
+    }
     if (d.summary_snippet) card.appendChild(el("p", { class: "snippet" }, [text(d.summary_snippet)]));
 
     var facts = el("div", { class: "facts" });

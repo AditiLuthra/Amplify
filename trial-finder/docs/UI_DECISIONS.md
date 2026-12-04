@@ -595,3 +595,81 @@ completed.length` equals the full visible set, so nothing is dropped,
 only re-sectioned.
 
 ---
+
+## D14 — AI plain-language trial summaries, cached by source-text hash
+
+**Request:** the product owner wants every trial's intimidating title and
+description simplified, but explicitly does not want that to mean an LLM
+call per page view — "most of these trials will remain static," with new
+or sponsor-edited trials the only ones that should ever spend a credit.
+Upload-a-report (a separate idea from the same conversation) stays fully
+client-side and needs no privacy-architecture change: it just becomes a
+second way to fill the same local `patientProfile` the manual intake form
+already populates, never transmitted anywhere — covered here only to
+record that it does *not* interact with the summarization work below.
+
+**Why hash, not a calendar refresh:** the product owner's own proposal was
+a 3-4/12-month recompute cadence. A hash of the trial's own `brief_title` +
+`brief_summary` text (`scripts/summarize_trials.py`'s `source_hash()`) does
+strictly better on both axes a calendar can't: a trial whose text never
+changes is summarized exactly once, ever — not once a year — and a trial
+whose sponsor *does* edit it is caught the very next pipeline run, not
+whenever the next scheduled refresh happens to land. New trials (no cache
+entry) always generate on first sight, which is what "new ones can use
+credits" asked for. A long calendar check is still worth keeping as a
+cheap safety net against a silently-skipped fetch, just not as the main
+trigger.
+
+**Architecture:** `data/ai_summaries/<slug>.json` is the durable,
+checked-in cache (`{nct_id: {text, source_hash, model, generated_at}}`).
+`scripts/summarize_trials.py <condition>` loads it, compares each trial's
+current hash against the cached one, and only calls the API for what's
+missing or changed — then merges the result into the same per-condition
+`data/tagged/<slug>.json` that `tag_trials.py` already produces, as a new
+`ai_summary` field (`null` until a valid, hash-matching entry exists). The
+API key lives only wherever this script runs — never in `web/index.html`
+or anything shipped to a browser, same boundary `tag6_cost.py`'s
+`ANTHROPIC_API_KEY`-gated step already draws.
+
+**Grounding and the generated-text rule:** the prompt is given only that
+trial's own title and description and is explicitly told not to use
+outside knowledge and not to offer any opinion on safety, effectiveness,
+or whether to join — the same boundary that got the general "ask
+questions about this trial" chatbot idea parked earlier, narrowed here to
+something defensible: restating what the trial already says, not
+answering new questions about it. Per `CLAUDE.md`'s P4, the result is
+always marked `"generated": true` and rendered with a visible "AI" badge
+(`web/index.html`'s `.ai-summary`/`.ai-badge`) directly above — never in
+place of — the existing verbatim `summary_snippet`, which is untouched.
+
+**Model choice:** the script defaults to `claude-opus-5-5`, per the
+no-downgrade-without-being-asked rule — this is a simple, single-paragraph
+rewrite with no multi-step reasoning, so `--model claude-haiku-5-5` is
+genuinely worth considering given how explicitly cost-driven this whole
+feature is, but that's the product owner's call to make via the flag, not
+something to default to.
+
+**Bug caught by testing, fixed before shipping:** the first version
+unconditionally merged whatever was in the cache into the tagged JSON,
+including a *stale* entry — one whose cached `source_hash` no longer
+matched the trial's current text because a dry run (or a failed
+generation) hadn't refreshed it yet. That would have shown an old
+AI-generated summary next to text it was never actually generated from.
+Fixed by re-checking the hash at merge time, not just at plan time:
+`ai_summary` is only populated when the cached entry's `source_hash`
+still matches, `null` otherwise — caught with a seeded cache entry holding
+a deliberately wrong hash, not found by reading the code.
+
+**Verified:** a full dry run against the real 501-record uterine fibroids
+corpus (no `ANTHROPIC_API_KEY` in this sandbox, so no live call was
+tested) correctly identified all 501 as needing generation; a seeded
+cache entry with a matching hash was correctly treated as up to date and
+its text flowed into the tagged JSON, while a seeded entry with a
+mismatched hash was correctly excluded (post-fix) rather than shown as
+current. Playwright confirmed the "AI" badge and summary render on a card
+carrying a (test-seeded) `ai_summary` and don't render on any other card,
+with the verbatim snippet still present either way; the test data was
+reverted before committing — both corpora's committed tagged JSON carry
+`ai_summary: null` for every trial, since no real generation has run yet.
+
+---

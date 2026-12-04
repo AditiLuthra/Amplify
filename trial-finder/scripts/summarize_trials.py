@@ -1,0 +1,238 @@
+"""Milestone 10: AI plain-language trial summaries, cached by source-content
+hash so a mature corpus is almost never re-summarized.
+
+Problem this solves: the product owner wants every trial's title+description
+simplified for a reader without clinical training, but doesn't want every
+page view (or even every pipeline run) to spend LLM credits re-summarizing
+text that hasn't changed - most trials sit untouched for months or years.
+
+Design (see docs/UI_DECISIONS.md D14 for the full rationale):
+  - Hash each trial's own title+brief_summary text. Only call the LLM when
+    that hash doesn't match what's cached (new trial, or the sponsor edited
+    the text) - never on a calendar schedule alone. A trial whose text never
+    changes is summarized exactly once, ever, no matter how many pipeline
+    runs or years pass.
+  - The cache (data/ai_summaries/<slug>.json) is the durable, checked-in
+    asset. This script reads it, decides what's stale, and - only if
+    ANTHROPIC_API_KEY is set - calls the API for the stale/missing ones,
+    then writes the cache back and merges the result into the per-condition
+    tagged JSON (the same file tag_trials.py produces) as "ai_summary", so
+    web/index.html has one place to read from.
+  - Grounded strictly in that trial's own title+brief_summary - never asked
+    to use outside medical knowledge, never asked for an opinion on
+    efficacy/safety/recommendation (same boundary as the "ask about this
+    trial" chatbot idea that was parked for exactly that reason). Always
+    marked "generated": true (CLAUDE.md P4 - generated text must say so,
+    verbatim original stays available alongside it in display.brief_title/
+    display.brief_summary, untouched by this script).
+  - The API key lives wherever this script runs (your machine, a cron job,
+    CI) - never in web/index.html or any file shipped to a visitor's
+    browser. This mirrors scripts/tag6_cost.py's existing
+    ANTHROPIC_API_KEY-gated Stage 2 step; same boundary, same reason.
+
+Usage:
+    pip install anthropic   # only needed to actually call the API
+    export ANTHROPIC_API_KEY=...
+    python3 scripts/summarize_trials.py "uterine fibroids"
+    python3 scripts/summarize_trials.py "uterine fibroids" --dry-run
+    python3 scripts/summarize_trials.py "uterine fibroids" --limit 20
+    python3 scripts/summarize_trials.py "uterine fibroids" --model claude-haiku-5-5
+
+No ANTHROPIC_API_KEY set -> automatically runs as a dry run: computes and
+reports what would be sent, touches no network, and still writes
+"ai_summary": null for any trial with no cached entry (so the tagged JSON's
+shape stays the same whether or not summaries exist yet).
+"""
+
+import argparse
+import datetime
+import hashlib
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+SYSTEM_PROMPT = (
+    "You rewrite a single clinical trial's title and description into plain "
+    "language for a patient with no clinical training. Rules, all mandatory:\n"
+    "1. Use only the title and description given to you. Do not add outside "
+    "medical knowledge about the drug, device, or condition.\n"
+    "2. Give no opinion on whether the trial is safe, effective, or a good "
+    "idea. State only what it is testing and, if given, who it enrolls.\n"
+    "3. One or two short sentences. Plain words a non-specialist would use "
+    "out loud, not clinical terminology.\n"
+    "4. Output only the plain-language sentences. No preamble, no "
+    "quotation marks, no restating these rules."
+)
+
+# Keep this well under the request's max_tokens - this is a short, simple
+# rewrite task, not something that benefits from a large thinking budget
+# (see claude-api skill's cost-optimization guidance: classification/
+# summarization tasks hold quality fine at low effort).
+MAX_OUTPUT_TOKENS = 300
+
+
+def slugify(condition: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "_", condition.lower()).strip("_")
+    return slug or "condition"
+
+
+def source_hash(brief_title, brief_summary) -> str:
+    """Hash of the exact text a summary would be generated from. Changing
+    either field changes this hash, which is the only thing that triggers
+    regeneration - see the module docstring."""
+    normalized = (brief_title or "").strip() + "\n\n" + (brief_summary or "").strip()
+    return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+
+
+def load_cache(cache_path: Path) -> dict:
+    if not cache_path.exists():
+        return {}
+    return json.loads(cache_path.read_text())
+
+
+def save_cache(cache_path: Path, cache: dict) -> None:
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    cache_path.write_text(json.dumps(cache, indent=2, sort_keys=True) + "\n")
+
+
+def plan(tagged: list[dict], cache: dict) -> tuple[list[dict], list[dict]]:
+    """Splits trials into (up_to_date, needs_generation) by comparing each
+    trial's current source_hash against its cache entry, if any."""
+    up_to_date = []
+    needs_generation = []
+    for t in tagged:
+        d = t["display"]
+        h = source_hash(d.get("brief_title"), d.get("brief_summary"))
+        cached = cache.get(t["nct_id"])
+        if cached and cached.get("source_hash") == h:
+            up_to_date.append(t)
+        else:
+            needs_generation.append(t)
+    return up_to_date, needs_generation
+
+
+def generate_one(client, model: str, brief_title, brief_summary) -> str:
+    user_content = (
+        f"Title: {brief_title or '(none given)'}\n\n"
+        f"Description: {brief_summary or '(none given)'}"
+    )
+    response = client.messages.create(
+        model=model,
+        max_tokens=MAX_OUTPUT_TOKENS,
+        system=SYSTEM_PROMPT,
+        output_config={"effort": "low"},
+        messages=[{"role": "user", "content": user_content}],
+    )
+    text = next((b.text for b in response.content if b.type == "text"), "").strip()
+    if not text:
+        raise RuntimeError(f"empty response, stop_reason={response.stop_reason!r}")
+    return text
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("condition")
+    parser.add_argument("--tagged", default=None, help="path to the tagged JSON (default: data/tagged/<slug>.json)")
+    parser.add_argument("--cache", default=None, help="path to the summary cache (default: data/ai_summaries/<slug>.json)")
+    parser.add_argument(
+        "--model", default="claude-opus-5-5",
+        help="Defaults to claude-opus-5-5 (Anthropic's own guidance: never pick a "
+             "cheaper model on the tool's own judgment). This is a short, simple "
+             "rewrite task with no multi-step reasoning, so claude-haiku-5-5 is "
+             "worth considering here if you want to spend less - your call, not "
+             "this script's.")
+    parser.add_argument("--limit", type=int, default=None,
+                         help="cap how many summaries to generate in this run (a safety valve for a first backfill over a large corpus)")
+    parser.add_argument("--dry-run", action="store_true",
+                         help="report what would be sent without calling the API, even if a key is set")
+    args = parser.parse_args()
+
+    repo_root = Path(__file__).resolve().parent.parent
+    slug = slugify(args.condition)
+    tagged_path = Path(args.tagged) if args.tagged else repo_root / "data" / "tagged" / f"{slug}.json"
+    cache_path = Path(args.cache) if args.cache else repo_root / "data" / "ai_summaries" / f"{slug}.json"
+
+    if not tagged_path.exists():
+        raise SystemExit(f"No tagged data at {tagged_path}. Run scripts/tag_trials.py {args.condition!r} first.")
+
+    tagged = json.loads(tagged_path.read_text())
+    cache = load_cache(cache_path)
+
+    up_to_date, needs_generation = plan(tagged, cache)
+    to_generate = needs_generation[:args.limit] if args.limit is not None else needs_generation
+    skipped_by_limit = len(needs_generation) - len(to_generate)
+
+    have_key = bool(os.environ.get("ANTHROPIC_API_KEY"))
+    dry_run = args.dry_run or not have_key
+
+    print(f"[plan] {len(tagged)} trials total: {len(up_to_date)} up to date (cache hit), "
+          f"{len(needs_generation)} need generation (new or changed text)")
+    if skipped_by_limit:
+        print(f"[plan] --limit {args.limit}: generating {len(to_generate)} now, "
+              f"{skipped_by_limit} left for a later run")
+    if not have_key:
+        print("[dry-run] ANTHROPIC_API_KEY is not set - no API calls will be made. "
+              "This matches the current sandbox: run this for real on a machine that has the key.")
+    elif args.dry_run:
+        print("[dry-run] --dry-run passed - no API calls will be made even though a key is set.")
+
+    if to_generate:
+        print("[plan] trials that would be sent for generation:")
+        for t in to_generate[:20]:
+            print(f"       {t['nct_id']}: {t['display'].get('brief_title')!r}")
+        if len(to_generate) > 20:
+            print(f"       ... and {len(to_generate) - 20} more")
+
+    if not dry_run:
+        import anthropic  # local import: not required for the dry-run path
+        client = anthropic.Anthropic()
+        generated = 0
+        failed = []
+        for t in to_generate:
+            d = t["display"]
+            h = source_hash(d.get("brief_title"), d.get("brief_summary"))
+            try:
+                text = generate_one(client, args.model, d.get("brief_title"), d.get("brief_summary"))
+            except Exception as e:  # noqa: BLE001 - report and keep going; one bad record shouldn't kill the run
+                failed.append((t["nct_id"], str(e)))
+                continue
+            cache[t["nct_id"]] = {
+                "text": text,
+                "source_hash": h,
+                "model": args.model,
+                "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            }
+            generated += 1
+        save_cache(cache_path, cache)
+        print(f"[done] generated {generated}/{len(to_generate)} summaries")
+        if failed:
+            print(f"[failed] {len(failed)} record(s) errored and were left for the next run:")
+            for nct_id, reason in failed[:10]:
+                print(f"         {nct_id}: {reason}")
+
+    # Merge the cache into the tagged JSON, whether or not this run
+    # actually called the API - every trial gets an "ai_summary" key, null
+    # if nothing *valid* is cached, so web/index.html always has a
+    # consistent shape to read. "Valid" means the cached source_hash still
+    # matches the trial's current title+description: a stale entry (the
+    # record's text changed since it was generated, and this run hasn't
+    # regenerated it yet - e.g. a dry run, or one that failed) must not be
+    # shown as if it describes the current text.
+    for t in tagged:
+        d = t["display"]
+        h = source_hash(d.get("brief_title"), d.get("brief_summary"))
+        entry = cache.get(t["nct_id"])
+        t["ai_summary"] = (
+            {"text": entry["text"], "generated": True, "model": entry["model"], "generated_at": entry["generated_at"]}
+            if entry and entry.get("source_hash") == h else None
+        )
+
+    tagged_path.write_text(json.dumps(tagged, indent=2) + "\n")
+    with_summary = sum(1 for t in tagged if t["ai_summary"] is not None)
+    print(f"[done] {tagged_path}: {with_summary}/{len(tagged)} trials now carry an ai_summary")
+
+
+if __name__ == "__main__":
+    main()
