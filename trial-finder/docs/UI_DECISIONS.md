@@ -782,3 +782,26 @@ every reveal still fires under reduced motion — confirmed with
 Playwright under both settings, not just read over.
 
 ---
+
+## D17 — AI summary replaces the verbatim snippet on the card, not alongside it
+
+**Finding:** the product owner's actual goal for the AI-summary feature
+(D14) was simplicity — "I want to make it simpler." D14 shipped the AI
+summary stacked directly above the existing verbatim snippet, so a card
+with both showed two descriptions of the same trial back to back: one
+plain-language, one still jargon-heavy. That's the opposite of simpler.
+
+**Fix:** `renderCard()` now shows the verbatim snippet only when no
+`ai_summary` exists for that trial (the fallback case, unchanged). When
+one does exist, it replaces the snippet rather than sitting above it.
+The full verbatim `brief_summary` was already shown in "More about this
+trial" before this change, so nothing is lost — CLAUDE.md P4's
+"original text available alongside it" still holds; it means one tap
+away, not duplicated on every card.
+
+**Verified with Playwright:** a card carrying an `ai_summary` shows zero
+`.snippet` elements; its "More about this trial" section still contains
+the full verbatim text; a card with no `ai_summary` still shows its
+snippet exactly as before (fallback untouched).
+
+---

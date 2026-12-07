@@ -796,17 +796,21 @@ details.intake[open] > summary::before { content: "▾ "; }
     card.appendChild(el("div", { class: "card-head" }, [h2, saveBtn]));
     // AI-generated plain-language rewrite (Milestone 10) - only when one has
     // been generated for this trial's current title+description (see
-    // scripts/summarize_trials.py). Always labeled "AI" and shown alongside
-    // the verbatim snippet below, never instead of it - CLAUDE.md P4
-    // ("generated text must be marked as generated... keep the original
-    // trial text available alongside it").
+    // scripts/summarize_trials.py). Replaces the verbatim snippet on the
+    // collapsed card (not stacked on top of it) - showing both was two
+    // descriptions of the same trial at once, exactly the clutter this
+    // feature was supposed to cut. The full verbatim brief_summary is still
+    // always in "More about this trial" below, so CLAUDE.md P4 ("keep the
+    // original text available alongside it") still holds - "available one
+    // tap away," not "duplicated on every card."
     if (t.ai_summary) {
       card.appendChild(el("p", { class: "ai-summary" }, [
         el("span", { class: "ai-badge" }, [text("AI")]),
         text(" " + t.ai_summary.text)
       ]));
+    } else if (d.summary_snippet) {
+      card.appendChild(el("p", { class: "snippet" }, [text(d.summary_snippet)]));
     }
-    if (d.summary_snippet) card.appendChild(el("p", { class: "snippet" }, [text(d.summary_snippet)]));
 
     var facts = el("div", { class: "facts" });
     var phaseAttrs = { class: "pill" };
