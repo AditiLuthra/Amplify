@@ -723,3 +723,62 @@ sponsor-verification or publication-history enrichment (`TAGGING_SPEC_v0.5.md`
 unrelated to this fix).
 
 ---
+
+## D16 — Scroll-driven Mission/About page, scoped narrowly on purpose
+
+**Source:** a much larger "Master Product, Design & Development Brief"
+proposes a full platform (accounts, Premium, a Research Portal, Research
+Connections, Appointment Booking, medical report management) plus an
+immersive scroll-story Mission/About page. Confirmed with the product
+owner before building anything: build the Mission page only, now; the
+account/portal/premium architecture needs its own backend/auth/payments
+decision first and is explicitly not started here. This entry covers
+only that one page.
+
+**What was built:** `web/mission.html`, a standalone, self-contained
+static page (no dependency on the trial data pipeline) — seven chapters
+(Curiosity → Abundance of Knowledge → Our Belief → The Human Reality →
+Frustration → Possibility → Our Mission), each revealed via
+`IntersectionObserver` as it scrolls into view: oversized Literata
+headlines, an animated underline under emphasized phrases, fade/slide-in
+stat blocks and fragment lists, and — for the brief's named emotional
+climax — a calm italic quote followed by an oversized "BUT HOW?" burst
+on a delayed, bouncier transition. A thin scroll-progress rail, a quiet
+text-only link back to the main app (no built-out nav bar for pages that
+don't exist yet), and a gradual mood shift (the last two chapters pick up
+the existing `--accent-soft` background) carry the brief's "gradually
+calmer and more hopeful" direction. Same font pairing and color tokens as
+`web/index.html` (Literata/Atkinson Hyperlegible, the warm-cream/forest
+palette) for cross-page consistency, pushed much larger per the brief's
+"typography should be the primary visual medium."
+
+**Content as data, separate from the animation mechanics:** every
+chapter's copy lives in one `CHAPTERS` array at the top of the page's
+script, exactly as the brief asked ("keep all content easily configurable
+and independent of the animation architecture") since it says this copy
+will keep being edited. The reveal/observer code never branches on
+chapter identity except for the one-off "resolve the scattered dots into
+a grid" visual in Chapter 3, gated on that chapter's `id`.
+
+**Stats are hedged, not fabricated.** Chapters 2 and 4 ask for integrated
+statistics; the brief gives none. Rather than invent precise-sounding
+numbers, used widely-cited, rounded public figures (clinicaltrials.gov's
+own registration count, commonly-cited biomedical-publication and
+diagnostic-error estimates), phrased approximately ("500,000+," "an
+estimated 1 in 20," "by some estimates") and flagged in a code comment as
+needing a real citation pass before this ships — consistent with this
+project's own "never fabricate" rule (`CLAUDE.md`, and this brief's own
+Core Product Principle 7: "Unknown information must never be
+fabricated").
+
+**Stopped at Chapter 7.** The brief's manifesto text ends mid-sentence
+after Chapter 7 ("Chapter" with nothing following) — built exactly what
+was given and no further, rather than inventing an eighth chapter's
+content to fill the apparent gap.
+
+**Accessibility:** respects `prefers-reduced-motion` (fades in place,
+no transform/scale), has no horizontal overflow at phone width, and
+every reveal still fires under reduced motion — confirmed with
+Playwright under both settings, not just read over.
+
+---

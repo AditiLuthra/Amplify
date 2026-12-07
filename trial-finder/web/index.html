@@ -56,8 +56,13 @@ body {
 h1, h2 { font-family: "Literata", Georgia, serif; font-weight: 700; margin: 0; text-wrap: balance; }
 .wrap { max-width: 720px; margin: 0 auto; }
 
-.intro { margin-bottom: 18px; }
-.intro h1 { font-size: 1.55rem; line-height: 1.25; }
+.intro { margin-bottom: 18px; position: relative; }
+.mission-link {
+  position: absolute; top: 0; right: 0; font-size: 0.82rem; font-weight: 700;
+  color: var(--muted); text-decoration: none;
+}
+.mission-link:hover { color: var(--accent); }
+.intro h1 { font-size: 1.55rem; line-height: 1.25; padding-right: 90px; }
 .intro p { color: var(--muted); margin: 8px 0 0; font-size: 0.97rem; }
 .condition-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
 .condition-row label { font-size: 0.86rem; font-weight: 700; color: var(--muted); }
@@ -270,6 +275,7 @@ details.intake[open] > summary::before { content: "▾ "; }
 <div class="wrap">
 
   <div class="intro">
+    <a href="mission.html" class="mission-link">Our Mission</a>
     <h1>Clinical trials for <span id="condition-label">uterine fibroids</span></h1>
     <div class="condition-row">
       <label for="condition-select">Condition:</label>
