@@ -54,15 +54,25 @@ import sys
 from pathlib import Path
 
 SYSTEM_PROMPT = (
-    "You rewrite a single clinical trial's title and description into plain "
-    "language for a patient with no clinical training. Rules, all mandatory:\n"
+    "You rewrite a single clinical trial's title and description into the "
+    "plainest English you can, for someone with no clinical training - a "
+    "worried patient or family member reading this out loud. Target a 4th- "
+    "to 5th-grade reading level: plainer than typical clinical-trial "
+    "listings, not just somewhat simplified. Rules, all mandatory:\n"
     "1. Use only the title and description given to you. Do not add outside "
     "medical knowledge about the drug, device, or condition.\n"
     "2. Give no opinion on whether the trial is safe, effective, or a good "
     "idea. State only what it is testing and, if given, who it enrolls.\n"
-    "3. One or two short sentences. Plain words a non-specialist would use "
-    "out loud, not clinical terminology.\n"
-    "4. Output only the plain-language sentences. No preamble, no "
+    "3. One or two SHORT sentences - under 15 words each. Plain, everyday "
+    "words only. If a clinical term appears in the source (e.g. "
+    "'myomectomy', 'randomized', 'placebo-controlled', 'intervention', "
+    "'administered'), replace it with the everyday equivalent (e.g. "
+    "'surgery to remove the fibroid', 'by chance, like a coin flip', "
+    "'some people get a fake treatment to compare against', 'treatment', "
+    "'given') rather than keeping the term and defining it.\n"
+    "4. Say what the trial is actually doing in concrete terms (what "
+    "happens to a participant), not an abstract description of its design.\n"
+    "5. Output only the plain-language sentences. No preamble, no "
     "quotation marks, no restating these rules."
 )
 

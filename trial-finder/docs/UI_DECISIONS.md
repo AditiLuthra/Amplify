@@ -805,3 +805,29 @@ the full verbatim text; a card with no `ai_summary` still shows its
 snippet exactly as before (fallback untouched).
 
 ---
+
+## D18 — Target a plainer reading level than the product brief's own bar
+
+**Request:** make the AI summaries plainer than competitor sites, not
+just "plain language" in the generic sense.
+
+**Fix:** sharpened `scripts/summarize_trials.py`'s `SYSTEM_PROMPT` from a
+general "plain language, one or two sentences" instruction to explicit,
+checkable constraints: target a 4th-5th grade reading level (the product
+brief itself only asks for 6th-8th), sentences under 15 words, and -
+critically - replace clinical terms found in the source with concrete
+everyday equivalents ("myomectomy" → "surgery to remove the fibroid",
+"randomized" → "by chance, like a coin flip") rather than keeping the
+term and defining it, which was the old failure mode risk. Still grounded
+only in that trial's own title/description, still no opinion on
+safety/effectiveness - those constraints are unchanged from D14.
+
+**Not yet run for real.** Generating actual summaries needs an
+`ANTHROPIC_API_KEY`, which can't be provisioned for `api.anthropic.com`
+through this environment's usual secure-credential flow (that only
+covers third-party hosts) - it has to be added as an environment
+variable in the cloud environment's own settings. Plan once it's set: a
+small validation batch (5-10 trials) first to confirm tone before
+spending real credits summarizing the full corpus.
+
+---
