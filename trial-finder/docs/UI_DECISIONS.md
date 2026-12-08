@@ -892,3 +892,107 @@ shows the old snippet fallback). Not yet verified against a real API
 call — same `ANTHROPIC_API_KEY` blocker as D14/D18.
 
 ---
+
+## D20 — D19 follow-ups: readability, a categorization gap, and dropping the "AI" badge
+
+Three fixes made against D19's structured summaries after seeing them
+rendered on a real card, all in the same uncommitted pass.
+
+**Readability — one consistent body size, not four competing treatments.**
+The card stacked a serif heading, an italic subtitle, a bolded Goal line,
+and a separate why-it-matters paragraph in its first ~150px — reported as
+genuinely hard to read, not a style nitpick. Fixed by dropping the italic
+from `.official-subtitle`, merging `goal` and `why_important` into one
+paragraph at one size/weight (no bold — they're one continuous thought:
+what's being tested, and why it matters), and keeping `significance` at
+the same body size, bold only because it's the rare exception. The old
+`.ai-why` class is gone; `.ai-summary` and `.ai-significance` now share
+one font-size.
+
+**A real categorization gap: non-invasive options mislabeled "Surgery."**
+A hand-seeded test card (MR-Guided Focused Ultrasound vs. myomectomy for
+uterine fibroids) was categorized plain "Surgery" with no subcategory.
+MRgFUS itself is non-invasive — no incision — so a patient scrolling past
+a card headed "Surgery" might skip it specifically to avoid an operation,
+never realizing the experimental option being tested is the one that
+*avoids* surgery. That's exactly the false-negative this platform exists
+not to cause (same "never hide, never cause a patient to skip something
+that could help them" principle behind TAG 2/3 in `TAGGING_SPEC_v0.5.md`).
+Fixed in `scripts/summarize_trials.py`'s `SYSTEM_PROMPT`: when a trial
+compares a non-invasive option against actual surgery, the model must
+make that explicit in `subcategory` (e.g. "Surgery — Non-invasive
+alternative") and in `patient_title`, instead of defaulting to a bare
+"Surgery" label. None of the brief's 12 reference examples covered this
+case, so the rule is new, not a restatement of the brief.
+
+**Dropped the per-card "AI" badge — explain once elsewhere, not on every
+card, and not now.** D19 put an `.ai-badge` span on the Goal line; a first
+pass moved it onto the heading instead, since the heading (category +
+patient_title) is equally AI-composed and a badge on just the Goal line
+made it look like only that one sentence was generated. But the real
+objection was more basic: when literally every summary on the page is
+AI-generated, badging each card is pure repeated noise, not useful
+disclosure. The badge is gone entirely now — from both the heading and
+the paragraph — and `.ai-badge`'s CSS is deleted as dead code. CLAUDE.md's
+P4 ("generated text must be marked as generated") still has to be
+satisfied, but by a one-time explanation elsewhere (e.g. the About/Mission
+page), not a per-card marker — out of scope for this pass, left for
+whenever that content is next worked on.
+
+**Verified:** JS syntax check; Playwright against the same hand-seeded
+uterine-fibroids test card, corrected to the new subcategory/patient_title
+(reverted before committing): confirms zero `.ai-badge` elements anywhere
+in the DOM, the merged paragraph reads as one block, and the heading
+states the non-invasive nature plainly rather than defaulting to bare
+"Surgery."
+
+---
+
+## D21 — Card facts: destyling the placebo sentence, dropping the "undetermined" oversight note
+
+Two more fixes from the same round of reviewing a real rendered card,
+unrelated to D19/D20's `ai_summary` work — these touch TAG 2 (placebo
+exposure) and TAG 5 (oversight) display instead.
+
+**The placebo-exposure fact was styled as a pill regardless of length.**
+`.pill` (bold, rounded, colored) is built for a short tag like "Phase
+III." TAG 2's own spec allows a full sentence — the active-comparator
+case is `"All participants receive an active treatment (you may receive
+the standard treatment rather than the new one)"`, 109 characters,
+occurring in ~20% of the uterine fibroids corpus (101 of 501 records; a
+second, rarer wording runs 99 characters). Forcing that into pill chrome
+is what made cards read as oversized "bubbles" eating vertical space.
+Fixed by giving it its own `<p class="placebo-line">` — plain text, same
+ink color as body copy, no bubble — directly under the (now two-pill)
+facts row. No label text changed, and nothing moved out of the facts row
+that still fits it: phase and intervention-category stay real pills.
+
+**Dropped the "undetermined" oversight note from the card preview
+entirely — it's noise, not signal, at its actual frequency.** TAG 5's
+rubric is deliberately asymmetric (`scripts/tag_trials.py`'s
+`met_count`/`max_possible` logic): one criterion (unrelated-conditions)
+is always uncomputable, so a trial can essentially never be confirmed
+"not_flagged" unless the other six are all resolved favorably. Counted
+against the uterine fibroids corpus: 423 of 501 trials (84%) land in
+"undetermined." Showing a yellow `.note.caution` box on 84% of all cards
+made it background noise rather than a meaningful signal, and diluted
+the one status that's actually actionable — "flagged" (this trial meets
+4+ of 7 criteria, worth asking the trial team about). Per the product
+owner: pull the "undetermined" note until there's been more work on
+flagging the right trials in yellow specifically — not a permanent
+call, just not worth displaying as-is right now. "Flagged" is unchanged
+and still shows directly on the card (not gated behind a tap — the D11
+lesson still applies to it). Nothing is hidden: the underlying facts
+(FDA-regulated, safety committee, sponsor type, locations) are exactly
+as reachable as before, in "More about this trial"'s always-rendered
+facts panel, for both "flagged" and "undetermined" trials alike.
+
+**Verified:** JS syntax check; Playwright against the real corpus (no
+hand-seeding needed — both of these are real, common cases): confirms a
+long placebo sentence renders as plain text (not a pill) with the facts
+row still showing two real pills; confirms zero `.note.caution` oversight
+boxes remain anywhere on the page while `.note.flag` boxes still appear
+for actually-flagged trials; confirms "More about this trial" still
+renders the full facts panel on a non-flagged (undetermined) card.
+
+---

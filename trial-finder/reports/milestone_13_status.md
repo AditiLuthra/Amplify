@@ -68,3 +68,29 @@ way.
   blocker as D14/D18 (can't be provisioned through this environment's
   usual secure-credential flow; needs an environment variable in the
   cloud environment's own settings instead).
+
+## Follow-up fixes (same milestone, after seeing a real card rendered)
+
+See `UI_DECISIONS.md` D20 for full detail. Three changes made against the
+above after review:
+
+- **Readability:** Goal + why_important now render as one paragraph at
+  one consistent size/weight, not a bolded headline followed by a
+  separate paragraph under an italic subtitle — the original four
+  competing type treatments were reported as genuinely hard to read.
+- **Categorization gap:** added a `SYSTEM_PROMPT` rule so a trial
+  comparing a non-invasive option against actual surgery (e.g. focused
+  ultrasound ablation vs. myomectomy) states that explicitly in
+  `subcategory`/`patient_title` instead of defaulting to a bare "Surgery"
+  label — caught on a hand-seeded test card, where the bare label could
+  have caused a patient to skip a trial specifically because they wanted
+  to avoid an operation the trial doesn't actually require.
+- **Dropped the per-card "AI" badge:** every summary on the page is
+  AI-generated, so a badge repeated on every card is noise, not
+  disclosure. CLAUDE.md's "generated text must be marked as generated"
+  still needs a one-time explanation somewhere (About/Mission page is the
+  likely home) — deferred, not built this pass.
+
+Verified the same way: JS syntax check, Playwright against the same
+hand-seeded test card (reverted before committing) confirming zero
+`.ai-badge` elements anywhere in the DOM.

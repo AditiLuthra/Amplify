@@ -117,15 +117,13 @@ h1, h2 { font-family: "Literata", Georgia, serif; font-weight: 700; margin: 0; t
 .card h2 a { color: var(--ink); text-decoration: none; }
 .card h2 a:hover { color: var(--accent); }
 .snippet { color: var(--muted); font-size: 0.93rem; margin: 0 0 14px; }
-.official-subtitle { color: var(--muted); font-size: 0.85rem; font-style: italic; margin: -6px 0 10px; }
-.ai-summary { color: var(--ink); font-size: 0.95rem; font-weight: 600; margin: 0 0 6px; }
-.ai-why { color: var(--ink); font-size: 0.93rem; margin: 0 0 6px; }
-.ai-significance { color: var(--ink); font-size: 0.93rem; font-weight: 700; margin: 0 0 10px; }
-.ai-badge {
-  display: inline-block; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.04em;
-  color: var(--accent); border: 1px solid var(--accent); border-radius: 4px;
-  padding: 1px 5px; margin-right: 2px; vertical-align: middle;
-}
+/* One consistent body size/weight for everything under the heading, not
+   four competing type treatments (serif heading, italic subtitle, bold
+   Goal line, separate paragraph) stacked in quick succession - found
+   genuinely hard to read, not just a style nitpick. */
+.official-subtitle { color: var(--muted); font-size: 0.85rem; margin: -6px 0 10px; }
+.ai-summary { color: var(--ink); font-size: 0.95rem; margin: 0 0 6px; }
+.ai-significance { color: var(--ink); font-size: 0.95rem; font-weight: 700; margin: 0 0 10px; }
 
 .save-btn {
   font: inherit; font-size: 0.8rem; font-weight: 700; white-space: nowrap; flex-shrink: 0;
@@ -151,6 +149,7 @@ h1, h2 { font-family: "Literata", Georgia, serif; font-weight: 700; margin: 0; t
   font-size: 0.86rem; font-weight: 700; background: var(--accent-soft); color: var(--accent);
 }
 .pill.plain { background: var(--bg); color: var(--muted); border: 1px solid var(--line); font-weight: 400; }
+.placebo-line { color: var(--ink); font-size: 0.88rem; margin: 2px 0 8px; }
 
 .note { border-radius: 12px; padding: 10px 14px; margin-top: 12px; font-size: 0.89rem; }
 .note.caution { background: var(--caution-bg); color: var(--caution-ink); }
@@ -776,6 +775,8 @@ details.intake[open] > summary::before { content: "▾ "; }
     var aiSummary = t.ai_summary;
     var card = el("div", { class: "card" });
 
+    // No per-card "AI" badge - every heading and summary here is
+    // AI-generated, so badging each one is just repeated noise.
     var h2 = el("h2", {}, [
       el("a", { href: "https://clinicaltrials.gov/study/" + t.nct_id, target: "_blank", rel: "noopener" },
         [text(aiSummary ? patientHeading(aiSummary) : (d.brief_title || t.nct_id))])
@@ -818,11 +819,15 @@ details.intake[open] > summary::before { content: "▾ "; }
     // "duplicated on every card."
     if (aiSummary) {
       card.appendChild(el("p", { class: "official-subtitle" }, [text(d.brief_title || t.nct_id)]));
+      // Goal + why_important flow as one paragraph, not a bolded headline
+      // followed by a separate paragraph - they're one continuous thought
+      // ("what's being tested, and why it matters"), and splitting them
+      // into different weights/sizes was part of what made this hard to
+      // read. significance (rare - most trials have none) is its own
+      // paragraph, same size, bold only for emphasis.
       card.appendChild(el("p", { class: "ai-summary" }, [
-        el("span", { class: "ai-badge" }, [text("AI")]),
-        text(" " + aiSummary.goal)
+        text(aiSummary.goal + " " + aiSummary.why_important)
       ]));
-      card.appendChild(el("p", { class: "ai-why" }, [text(aiSummary.why_important)]));
       if (aiSummary.significance) {
         card.appendChild(el("p", { class: "ai-significance" }, [text(aiSummary.significance)]));
       }
@@ -834,10 +839,16 @@ details.intake[open] > summary::before { content: "▾ "; }
     var phaseAttrs = { class: "pill" };
     if (t.tag1_phase.explanation) phaseAttrs.title = t.tag1_phase.explanation;
     facts.appendChild(el("span", phaseAttrs, [text(t.tag1_phase.label)]));
-    facts.appendChild(el("span", { class: "pill" }, [text(placeboLabel(t))]));
     var iv = interventionLine(t);
     facts.appendChild(el("span", { class: "pill plain" }, [text(iv.category)]));
     card.appendChild(facts);
+    // Placebo exposure is a full sentence for most trials (the
+    // active-comparator case alone runs 109 characters) - pill chrome
+    // (bold, rounded, colored) fits a short tag like "Phase III", not a
+    // sentence, and forcing it into one made the card read as oversized
+    // bubbles. Plain text carries the same safety-relevant fact without
+    // the visual weight.
+    card.appendChild(el("p", { class: "placebo-line" }, [text(placeboLabel(t))]));
 
     var s = t.tag4_status;
     if (s.enrolling_by_invitation) {
@@ -847,17 +858,22 @@ details.intake[open] > summary::before { content: "▾ "; }
         [text("This trial has finished and posted results. See the full results on its registry page.")]));
     }
 
+    // "undetermined" (the overwhelming default - 84% of trials in the
+    // uterine fibroids corpus, since the rubric would rather say "we
+    // don't know" than falsely clear a trial) is deliberately NOT shown
+    // as a note here - repeating a yellow caution box on nearly every
+    // card made it noise, not signal, and diluted the one status that
+    // actually needs a reader's attention. "flagged" (concerning, on its
+    // own criteria) still shows directly on the card, not gated behind a
+    // tap - the D11 lesson. The underlying facts (FDA-regulated, safety
+    // committee, sponsor type, locations) are never hidden either way -
+    // see the always-shown facts panel in "More about this trial" below.
     var o = t.tag5_oversight;
     if (o.status === "flagged") {
       card.appendChild(el("div", { class: "note flag" }, [
         el("b", {}, [text("Worth a closer look: ")]),
         text("this trial meets " + o.criteria_met_count + " of 7 factors on our oversight checklist. " +
           "Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. "),
-        el("span", { class: "tips-link" }, [el("a", { href: "#tips-warnings" }, [text("What should I look out for?")])])
-      ]));
-    } else if (o.status === "undetermined") {
-      card.appendChild(el("div", { class: "note caution" }, [
-        text("We don't have enough information yet to fully check this trial against our oversight checklist. "),
         el("span", { class: "tips-link" }, [el("a", { href: "#tips-warnings" }, [text("What should I look out for?")])])
       ]));
     }
