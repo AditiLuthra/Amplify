@@ -1,0 +1,20 @@
+{
+  "_comment": "Model-agnostic config for the card pipeline. Pipeline code asks for a tier (cheap / strong), never a vendor model name. To trial another vendor, add a model entry with its provider and prices, add a provider class in card_pipeline.PROVIDERS, and point a tier at it.",
+  "prices_as_of": "2026-11-03 (Anthropic first-party list prices, per million tokens)",
+  "tiers": {"cheap": "claude-haiku-5-5", "strong": "claude-sonnet-5-5"},
+  "batch_discount": 0.5,
+  "models": {
+    "claude-haiku-5-5": {
+      "provider": "anthropic",
+      "effort": null,
+      "price_per_mtok": {"input": 0.10, "output": 0.50, "cache_read": 0.005, "cache_write": 0.125},
+      "price_notes": "input/output verified for prompts up to 100K tokens. cache_read and cache_write ASSUMED (0.05x and 1.25x input); confirm against the billing page."
+    },
+    "claude-sonnet-5-5": {
+      "provider": "anthropic",
+      "effort": "low",
+      "price_per_mtok": {"input": 2.00, "output": 10.00, "cache_read": 0.10, "cache_write": 2.50},
+      "price_notes": "input/output/cache_read verified. cache_write ASSUMED (1.25x input)."
+    }
+  }
+}
