@@ -253,3 +253,13 @@ Category is chosen by what the patient primarily experiences, even when a trial 
 | Observational study | none (titles are specific enough; a subcategory would describe study design, not help the patient). Collecting measurements to understand a disease belongs here, not Diagnostic research. |
 
 Implemented in scripts/generate_card_text.py (TAXONOMY). Open: whether to add "Lifestyle - Brain training".
+
+## D9 — Card "Goal" and "Why important" writing rules (decided 2026-12-08)
+
+**Goal** says exactly what researchers are trying to determine, in words an ordinary patient understands. After reading it a patient knows: what is studied (treatment, intervention, program or research activity); in which condition/population; what researchers hope to improve, measure or understand; the specific question. Usually one sentence, two only for clarity. Flexible shape: objective + intervention/approach + intended outcome + population.
+
+Openings: Investigate whether (potential treatment/intervention) · Determine whether (specific question or comparison) · Evaluate whether (safety, effectiveness, feasibility, usability) · Understand how (mechanisms, progression) · Understand why (differences between patients/outcomes) · Develop (diagnostic method or tool) · Compare (two distinct treatments/approaches) · Identify (risk factors, markers, predictors). Avoid jargon such as "assess the efficacy", "characterize the tolerability profile", "elucidate the mechanisms".
+
+**Why important** (the description) is separate from the Goal: why the research matters and why a patient might be interested. The problem patients face today, then what researchers hope, stated as a hope. No study logistics (participant numbers, phase, blinding, control group, study length).
+
+Implemented in scripts/generate_card_text.py (PROMPT).

@@ -99,10 +99,30 @@ browsing trials. Write in plain language a non-specialist understands.
 Fields:
 - category, subcategory: see the rules below.
 - short_title: under about 12 words, says what is tested and for whom.
-- goal: one sentence, starting with a verb, on what the trial is trying to find out.
-- why_important: one or two sentences on why it matters to patients. You may \
-state what researchers hope for, but always as a hope, attributed and \
-conditional ("Researchers hope ..."), never as a fact or promise of benefit. \
+- goal: usually one plain sentence, two only if needed for clarity, saying \
+exactly what researchers are trying to determine. After reading it, an ordinary \
+patient should know: (1) what treatment, intervention, program or research \
+activity is studied; (2) in which condition or patient group; (3) what \
+researchers hope to improve, measure or understand; (4) the specific question \
+the trial answers. A useful (flexible, not mandatory) shape: research objective \
++ specific intervention or approach + intended outcome + patient population. \
+Open with the phrase that fits: "Investigate whether" (a potential treatment or \
+intervention); "Determine whether" (a specific question or comparison); \
+"Evaluate whether" (safety, effectiveness, feasibility or usability); \
+"Understand how" (disease mechanisms or progression); "Understand why" \
+(differences between patients or outcomes); "Develop" (a diagnostic method or \
+tool); "Compare" (two distinct treatments or approaches); "Identify" (risk \
+factors, biological markers or predictors). Use simple words, never phrases \
+like "assess the efficacy", "characterize the tolerability profile" or \
+"elucidate the mechanisms". Leave out study-design detail (placebo or sham, \
+phase, dose schedule, number of sessions) unless the comparison IS the \
+question. Do not say why it matters: that belongs in why_important, so the two \
+fields never repeat each other.
+- why_important: one or two sentences: the problem patients face today, then \
+what researchers hope this could change. State the hope as a hope, attributed \
+and conditional ("Researchers hope ..."), never as a fact or promise of benefit. \
+No study logistics: no participant numbers, ages, phase, blinding, control \
+group, study length, or what happens after the study. \
 Use only facts in the record; do not invent numbers.
 
 {taxonomy}
