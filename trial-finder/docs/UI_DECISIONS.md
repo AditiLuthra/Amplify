@@ -207,3 +207,32 @@ never reach the user. Confirmed directly with the product owner.
   about this trial".
 
 ---
+
+## D7 — Card headline: category first, generated short title, real title as subtitle (raised 2026-12-08)
+
+**Decision (product owner):** each card leads with the patient-friendly
+category, then a short plain-language title, with the trial's real registry
+title as the subtitle. Under it: **Goal** and **Why is this trial
+important?** Twelve hand-written examples are pinned as fixtures in
+`data/fixtures/display_examples.json` and are the target for generated
+output.
+
+**State the researchers' hope, framed as a hope.** No trial *knows* it
+will work, but patients need to know what it's aiming for in order to judge
+whether it's worth their time. So "why important" may say what researchers
+hope for, always attributed and conditional ("Researchers hope this could
+restore lost movement, rather than only manage symptoms"), never as a
+fact or a promise ("this restores lost function"). This is how Non-goal §4.2
+(no implied benefit) applies here.
+
+**Constraints from the working agreement:** title, goal and why-important
+are generated text, so they are marked as generated, and the real title
+(subtitle) and the sponsor's own summary stay available. Category labels
+stay separate from credibility (TAG 5), eligibility and status.
+
+**Open, for the spec (TAG 7):**
+- Final category list. Examples use "Supplement", "Therapy" and "Observational study" as top-level labels; see `reports/taxonomy_audit.md` §6.
+- Which category leads when a trial has several (the Parkinson's stem-cell example leads with "Surgery": the patient's experience).
+- Subtitle from `briefTitle` or `officialTitle`.
+
+---
