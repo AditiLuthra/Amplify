@@ -245,7 +245,7 @@ Category is chosen by what the patient primarily experiences, even when a trial 
 |---|---|
 | Medicine | Psychedelic, Vaccine, Immunotherapy, Hormone therapy, Gene therapy, Cell therapy, Stem cell therapy (only without surgery), Antibiotic, Antiviral. Plain or repurposed drug = just "Medicine". |
 | Surgery | none |
-| Procedure | the specific procedure name (fecal transplant, IVF, dialysis, plasma exchange, cardioversion, nerve block); the card shows that name instead of "Procedure", which stays a backend/filter category |
+| Procedure | optional: the specific procedure name when it is recognizable and helps discovery (e.g. "Procedure - Dialysis", "Procedure - IVF"); otherwise just "Procedure". Treated like Medicine: broad category, optional specificity. Examples: fecal transplant, IVF, dialysis, plasma exchange, cardioversion, nerve block |
 | Supplement | the recognizable supplement name (e.g. Melatonin) |
 | Therapy | Physical therapy, Virtual reality, Talk therapy, Occupational therapy, Brain stimulation, Acupuncture |
 | Lifestyle | Nutrition, Exercise, Sleep, Meditation. Brain-training practice counts as Lifestyle, not Therapy. |

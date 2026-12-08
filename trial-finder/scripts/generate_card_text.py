@@ -57,7 +57,8 @@ Antibiotic, Antiviral. Otherwise null.
 - Procedure: a specific non-surgical medical intervention that does not fit \
 Medicine, Surgery or Therapy (e.g. fecal transplant, IVF, dialysis, plasma \
 exchange, electrical cardioversion, nerve block). Subcategory = the specific \
-procedure name; it is shown on the card in place of the word Procedure.
+procedure name only when it is recognizable and helps a patient find the trial \
+(e.g. "Dialysis", "IVF"); otherwise null.
 - Supplement: subcategory = the recognizable supplement name (e.g. Melatonin).
 - Therapy: therapeutic treatment or structured therapeutic activities. \
 Subcategory only if one fits: Physical therapy, Virtual reality, Talk therapy, \
@@ -76,8 +77,6 @@ Never force a subcategory; null is better than a poor fit."""
 
 
 def display_label(category, sub):
-    if category == "Procedure" and sub:
-        return sub
     return f"{category} - {sub}" if sub else category
 
 
