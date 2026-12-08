@@ -107,7 +107,7 @@ def classify_cost_sentence(sentence: str) -> dict:
                 "ANTHROPIC_API_KEY is set but the 'anthropic' package isn't installed. "
                 "Run: pip install anthropic"
             )
-        client = anthropic.Anthropic(api_key=api_key)
+        client = anthropic.Anthropic(api_key=api_key, default_headers=({'anthropic-workspace-id': os.environ['AMPLIFY_ANTHROPIC_WORKSPACE_ID']} if os.environ.get('AMPLIFY_ANTHROPIC_WORKSPACE_ID') else None))
         prompt = (
             "Classify this sentence from a clinical trial record for whether "
             "it says the participant pays, is compensated, or incurs no cost.\n\n"

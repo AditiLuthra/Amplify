@@ -223,7 +223,7 @@ def main():
         if not key:
             raise SystemExit("--stage3 needs ANTHROPIC_API_KEY or AMPLIFY_ANTHROPIC_API_KEY in the environment.")
         import anthropic
-        client = anthropic.Anthropic(api_key=key)
+        client = anthropic.Anthropic(api_key=key, default_headers=({'anthropic-workspace-id': os.environ['AMPLIFY_ANTHROPIC_WORKSPACE_ID']} if os.environ.get('AMPLIFY_ANTHROPIC_WORKSPACE_ID') else None))
         todo = [r for r in results if not r["split_failed"]]
         if args.limit is not None:
             todo = todo[: args.limit]

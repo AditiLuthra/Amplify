@@ -142,7 +142,7 @@ def main():
     if not get_key():
         raise SystemExit("Needs ANTHROPIC_API_KEY or AMPLIFY_ANTHROPIC_API_KEY in the environment.")
     import anthropic
-    client = anthropic.Anthropic(api_key=get_key())
+    client = anthropic.Anthropic(api_key=get_key(), default_headers=({'anthropic-workspace-id': os.environ['AMPLIFY_ANTHROPIC_WORKSPACE_ID']} if os.environ.get('AMPLIFY_ANTHROPIC_WORKSPACE_ID') else None))
 
     examples = json.loads(FIXTURES.read_text())["examples"]
     studies = {s["protocolSection"]["identificationModule"]["nctId"]: s

@@ -1,0 +1,122 @@
+[
+ {
+  "nct_id": "NCT06617273",
+  "generated": {
+   "category_label": "Surgery",
+   "short_title": "Gentler, lower-pressure cataract surgery for people with diabetic eye disease",
+   "goal": "Determine whether keeping eye pressure close to normal during cataract surgery reduces surgical trauma in people with diabetic retinopathy.",
+   "why_important": "People with diabetes face a higher risk of swelling in the eye after cataract surgery, and high, fluctuating eye pressure during the operation is one cause of surgical trauma. Researchers hope that operating at a lower, steadier pressure with a pressure-sensing surgical device could make the procedure gentler on the eye.\n\nEach participant has both eyes operated on, one at near-normal pressure and one at standard higher pressure, so the two approaches can be compared directly."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT06944522",
+  "generated": {
+   "category_label": "Cell therapy - Stem cell",
+   "short_title": "Stem cell-derived brain cell transplant for adults with Parkinson's disease",
+   "goal": "Determine whether transplanting dopamine-producing brain cells grown from human embryonic stem cells is safe and increases the time people with Parkinson's have good symptom control without troublesome involuntary movements, compared with a sham (placebo) surgery.",
+   "why_important": "Parkinson's disease involves the loss of brain cells that make dopamine, which leads to movement problems. Researchers hope that replacing these lost cells could improve daily symptom control. This late-stage trial in about 102 adults aged 45 to 75 compares the cell therapy with a sham surgery, and neither participants nor doctors will know which one each person received."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT05452772",
+  "generated": {
+   "category_label": "Drug",
+   "short_title": "Psilocybin to help adults quit smoking",
+   "goal": "Determine whether two sessions of psilocybin, the active compound in \"magic mushrooms,\" taken one week apart, can help adults with tobacco use disorder quit smoking compared with niacin (a vitamin used as a comparison).",
+   "why_important": "Many people who smoke find it hard to quit, even with existing treatments. Researchers hope psilocybin, given in a small number of supervised sessions, could offer a new approach to help people stop smoking."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT06093477",
+  "generated": {
+   "category_label": "Supplement - Melatonin",
+   "short_title": "Melatonin to support sleep and recovery in teens after major bone surgery",
+   "goal": "Find out whether it is practical and acceptable for teens having major bone, spine or joint surgery to take a daily melatonin pill, and how best to measure its effects on sleep, pain and quality of life.",
+   "why_important": "Recovering from major surgery such as spine, hip or chest wall procedures can disrupt sleep in teens, and melatonin is a widely available supplement that may promote longer, better-quality sleep. This early-stage trial lays the groundwork for a larger study, and researchers hope it will show whether melatonin could one day become a simple tool to support teens' recovery."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT06682429",
+  "generated": {
+   "category_label": "Therapy - Rehabilitation",
+   "short_title": "At-home online rehabilitation for arm weakness after stroke",
+   "goal": "Determine whether adding home-based telerehabilitation (games, exercises, education and video calls with therapists on an internet-connected computer) to usual care improves arm function and reduces disability after stroke, compared to usual care alone.",
+   "why_important": "Many stroke survivors are left with arm weakness, and getting regular therapy can be difficult once they are back home. This trial explores whether delivering intensive arm rehabilitation at home through a computer, with therapist support by video, could help people regain arm function and independence.\n\nParticipants in the usual care group will be offered the telerehabilitation program once the study is done."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT05573490",
+  "generated": {
+   "category_label": "Lifestyle - Exercise and Brain Training",
+   "short_title": "Brain training app and Tai Chi for early-onset Alzheimer's disease",
+   "goal": "Find out whether a computerized brain training program combined with Tai Chi-Qi Gong exercise can improve memory, thinking, daily functioning and mood in people with early-onset Alzheimer's disease, compared with brain games and stretching.",
+   "why_important": "Early-onset Alzheimer's affects people at a younger age, often during their working and family years, and there are few research studies focused on this group. Researchers hope that structured mental training and gentle movement practice done over 14 weeks might help protect memory and thinking skills, offering a low-risk option people can do alongside their usual care."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT07188623",
+  "generated": {
+   "category_label": "Therapy",
+   "short_title": "Virtual reality headsets to support depression therapy for adults 65 and older",
+   "goal": "Determine whether older adults with major depression can comfortably use a virtual reality headset for daily activities as part of behavioral activation therapy, and explore whether it helps reduce depression symptoms.",
+   "why_important": "Behavioral activation is a therapy that helps people with depression re-engage in meaningful activities, but this can be difficult for older adults with limited mobility or opportunities. Researchers hope that immersive virtual reality experiences, such as 360-degree videos on a loaned headset, could make this therapy more engaging and accessible."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT03694626",
+  "generated": {
+   "category_label": "Testing",
+   "short_title": "Measuring light sensitivity objectively in people with migraine or brain injury",
+   "goal": "Determine whether recording facial reactions, pupil and eye responses, and body signals to light can objectively diagnose light sensitivity and track how well treatments work.",
+   "why_important": "Light sensitivity is common after traumatic brain injury and with migraine, but it is usually judged only by what patients report. Researchers hope these non-invasive tests, including face video, eye imaging and wrist sensors, could provide a more objective way to diagnose the problem and monitor treatment."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT00001372",
+  "generated": {
+   "category_label": "Observational study",
+   "short_title": "Studying how lupus develops and changes over time in patients and relatives",
+   "goal": "Learn how systemic lupus erythematosus (lupus) develops and changes over time, and identify genetic factors that make some people more likely to get it, by following patients and their relatives.",
+   "why_important": "Lupus can affect many parts of the body, and much is still unknown about why some people develop it and how it progresses. Researchers hope that following patients over years and studying genes in families will improve understanding of the disease. Participants receive regular check-ups, and treatment recommendations are shared with their doctors."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT06784323",
+  "generated": {
+   "category_label": "Lifestyle - Nutrition",
+   "short_title": "Anti-inflammatory diet of familiar American foods for ulcerative colitis",
+   "goal": "Determine whether an 8-week anti-inflammatory diet built around whole, everyday American foods, with home-delivered meals and dietitian support, can reduce ulcerative colitis symptoms and help bring the disease into remission.",
+   "why_important": "Many people with ulcerative colitis wonder whether what they eat affects their disease, but clear, practical diet guidance is limited. Researchers hope that a diet based on familiar foods could reduce symptoms, and they also aim to find biological markers that show who is most likely to respond to diet therapy.\n\nThe innovation is tailoring an anti-inflammatory diet to the foods Americans already eat, which may make it easier to follow."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT06423118",
+  "generated": {
+   "category_label": "Observational study",
+   "short_title": "Exploring links between sleep apnea and memory in adults aged 55\u201385",
+   "goal": "Find out whether breathing problems during sleep, measured with a wearable sensor, are linked to memory and thinking performance in older adults.",
+   "why_important": "Sleep apnea, where breathing repeatedly pauses or becomes shallow during sleep, is common in older adults, and its connection to memory and thinking is not fully understood. Researchers hope that a better understanding of this link, using simple wearable sensors instead of an overnight lab stay, could help guide future care for sleep and brain health."
+  },
+  "model": "claude-opus-5-5"
+ },
+ {
+  "nct_id": "NCT07472712",
+  "generated": {
+   "category_label": "Lifestyle - Nutrition",
+   "short_title": "Free fresh produce and cooking classes to help adults with prediabetes",
+   "goal": "Test whether adding free fresh fruits and vegetables, cooking demonstrations and help with social needs to a 12-month diabetes prevention program is practical and helps adults with prediabetes improve blood sugar, weight and physical activity.",
+   "why_important": "Diabetes prevention programs teach people at risk of type 2 diabetes healthier eating and activity habits, but access to healthy food and other resources can make these changes harder for some people. Researchers hope that providing fresh produce and practical support alongside the program could help address these health inequities and make healthy habits easier to keep."
+  },
+  "model": "claude-opus-5-5"
+ }
+]
