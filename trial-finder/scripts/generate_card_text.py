@@ -40,29 +40,34 @@ SUBCATEGORIES = {
     "Medicine": ["Psychedelic", "Vaccine", "Immunotherapy", "Hormone therapy", "Gene therapy",
                  "Cell therapy", "Stem cell therapy", "Antibiotic", "Antiviral"],
     "Therapy": ["Physical therapy", "Virtual reality", "Talk therapy", "Occupational therapy",
-                "Brain stimulation", "Acupuncture"],
+                "Acupuncture"],
     "Lifestyle": ["Nutrition", "Exercise", "Sleep", "Meditation"],
     "Diagnostic research": ["Blood test", "Genetic testing", "Imaging"],
 }
 FREE_SUB = {"Procedure", "Supplement"}  # specific name, not a fixed list
 
 TAXONOMY = """Pick ONE category by what the patient primarily experiences, even if \
-the trial fits two:
+the trial fits two. Categorize what is being TESTED, not who it is for: the \
+patient population never decides the category (e.g. a rehab program for people \
+on dialysis is Therapy - Physical therapy, not Procedure - Dialysis).
 - Medicine: receiving a medicinal treatment (new or repurposed drug). \
 Subcategory only if one fits: Psychedelic, Vaccine, Immunotherapy, Hormone therapy, \
 Gene therapy, Cell therapy, Stem cell therapy (only when no surgery is involved), \
 Antibiotic, Antiviral. Otherwise null.
 - Surgery: undergoing an operation. Cells or devices implanted by an operation \
-(e.g. stem cells transplanted into the brain) are Surgery, not Medicine. Subcategory null.
+(e.g. stem cells transplanted into the brain) are Surgery, not Medicine. \
+Gene therapy is Surgery only if brain (or other) surgery is needed to deliver \
+it; otherwise Medicine - Gene therapy. Subcategory null.
 - Procedure: a specific non-surgical medical intervention that does not fit \
 Medicine, Surgery or Therapy (e.g. fecal transplant, IVF, dialysis, plasma \
-exchange, electrical cardioversion, nerve block). Subcategory = the specific \
+exchange, electrical cardioversion, nerve block, magnetic or electrical brain \
+stimulation such as TMS). Subcategory = the specific \
 procedure name only when it is recognizable and helps a patient find the trial \
 (e.g. "Dialysis", "IVF"); otherwise null.
 - Supplement: subcategory = the recognizable supplement name (e.g. Melatonin).
 - Therapy: therapeutic treatment or structured therapeutic activities. \
 Subcategory only if one fits: Physical therapy, Virtual reality, Talk therapy, \
-Occupational therapy, Brain stimulation, Acupuncture. Otherwise null.
+Occupational therapy, Acupuncture. Otherwise null.
 - Lifestyle: changes to daily life. Subcategory only if one fits: Nutrition, \
 Exercise, Sleep, Meditation. Brain-training games or apps done as daily practice \
 are Lifestyle, not Therapy.

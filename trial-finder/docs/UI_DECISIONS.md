@@ -247,10 +247,12 @@ Category is chosen by what the patient primarily experiences, even when a trial 
 | Surgery | none |
 | Procedure | optional: the specific procedure name when it is recognizable and helps discovery (e.g. "Procedure - Dialysis", "Procedure - IVF"); otherwise just "Procedure". Treated like Medicine: broad category, optional specificity. Examples: fecal transplant, IVF, dialysis, plasma exchange, cardioversion, nerve block |
 | Supplement | the recognizable supplement name (e.g. Melatonin) |
-| Therapy | Physical therapy, Virtual reality, Talk therapy, Occupational therapy, Brain stimulation, Acupuncture |
+| Therapy | Physical therapy, Virtual reality, Talk therapy, Occupational therapy, Acupuncture |
 | Lifestyle | Nutrition, Exercise, Sleep, Meditation. Brain-training practice counts as Lifestyle, not Therapy. |
 | Diagnostic research | Blood test, Genetic testing, Imaging. Developing/evaluating a test or device with no new insight about the participant. Was "Testing" (renamed: felt strange to patients). |
 | Observational study | none (titles are specific enough; a subcategory would describe study design, not help the patient). Collecting measurements to understand a disease belongs here, not Diagnostic research. |
+
+Revisions (2026-12-08): brain stimulation (TMS etc.) moved from Therapy to Procedure (felt unnecessarily scary under Therapy; display wording open). Gene therapy = Surgery only when surgery is needed to deliver it, else Medicine - Gene therapy. Category reflects what is tested, never the target population (rehab for dialysis patients = Therapy - Physical therapy).
 
 Implemented in scripts/generate_card_text.py (TAXONOMY). Open: whether to add "Lifestyle - Brain training".
 
