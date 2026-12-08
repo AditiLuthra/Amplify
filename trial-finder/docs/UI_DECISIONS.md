@@ -267,3 +267,10 @@ Openings: Investigate whether (potential treatment/intervention) · Determine wh
 Goal is a broad summary, not every aim: big-picture question and general hoped-for benefit; drop secondary aims, feasibility questions and full outcome lists; Revised same day to option A: short and broad, ~10-18 words, what is tried + for whom + general hope (e.g. "Investigate whether virtual reality can help older adults with depression."); owner's fixture goals are the upper limit on detail. Earlier model: "Investigate whether taking melatonin can improve sleep and recovery in teenagers undergoing major musculoskeletal surgery." Also: name treatments by what they are, not code/brand names; list at most three parts of a program or sum it up. Short title: when surgery delivers a treatment, say what the treatment is and that it is given during surgery (owner's example: "Gene therapy injected into the brain during surgery for advanced Parkinson's disease").
 
 Implemented in scripts/generate_card_text.py (PROMPT).
+
+## D10 — Scope, cost and contacting researchers (decided 2026-12-08)
+
+- **Contact:** messages go straight to the researcher (the registry's listed contact), not relayed through Amplify, for now. Contact details come only from ClinicalTrials.gov; many completed trials have none.
+- **Plain-language cards:** recruiting and not-yet-recruiting trials. Terminated, withdrawn and completed-with-results trials show registry text with a "summaries coming soon" note. Cancer trials show registry text plus an NCI link (and OncoKB for known mutations; check its license first).
+- **Geography:** international audience (US and India); default filter by the user's location. Indian trials are often only in CTRI, not ClinicalTrials.gov.
+- **Open:** statuses "active, not recruiting" and "enrolling by invitation"; model routing by trial type (Haiku for observational/supplement, Sonnet otherwise; to be measured); bulk vs on-demand generation; prompt caching.
