@@ -116,7 +116,7 @@ def classify_cost_sentence(sentence: str) -> dict:
             '"confidence": "high|low"}'
         )
         resp = client.messages.create(
-            model="claude-haiku-4-5-20251001", max_tokens=100,
+            model="claude-haiku-5-5", max_tokens=100,
             messages=[{"role": "user", "content": prompt}],
         )
         return json.loads(resp.content[0].text)

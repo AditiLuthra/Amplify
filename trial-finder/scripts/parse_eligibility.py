@@ -28,8 +28,74 @@ Usage:
 """
 import argparse
 import json
+import os
 import re
 from pathlib import Path
+
+STAGE3_MODEL = "claude-opus-5-5"
+STAGE3_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "criteria": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "verbatim": {"type": "string"},
+                    "concept": {"type": "string"},
+                    "qualifier": {"type": ["string", "null"]},
+                    "threshold": {"type": ["string", "null"]},
+                },
+                "required": ["verbatim", "concept", "qualifier", "threshold"],
+                "additionalProperties": False,
+            },
+        }
+    },
+    "required": ["criteria"],
+    "additionalProperties": False,
+}
+STAGE3_PROMPT = """You structure exclusion criteria from a clinical trial record \
+(ClinicalTrials.gov). For each numbered criterion below, return one object:
+- verbatim: the criterion text exactly as given, unchanged
+- concept: the underlying condition, treatment, or state, short and lowercase \
+(e.g. "diabetes", "prior uterine surgery", "pregnancy")
+- qualifier: the word(s) narrowing the concept (e.g. "uncontrolled", "active", \
+"within 5 years"), or null if none. Do not invent one.
+- threshold: a numeric or lab cut-off stated in the text (e.g. "HbA1c > 9%"), or null
+Return exactly one object per criterion, in the same order. Do not judge \
+whether any person is excluded; that is decided later per user.
+
+Criteria:
+{numbered}"""
+
+
+def stage3_structure(criteria, client, model=STAGE3_MODEL):
+    """Stage 3 (spec sec. 6): one API call per trial. Tier is NOT assigned
+    here - it depends on the user's answers (sec. 5), while this step runs
+    once per trial at ingest and must be user-independent. Returns None on
+    refusal, length cut-off or a count mismatch, so the caller logs it
+    instead of keeping half-structured output."""
+    if not criteria:
+        return []
+    numbered = "\n".join(f"{i}. {c}" for i, c in enumerate(criteria, 1))
+    resp = client.messages.create(
+        model=model,
+        max_tokens=16000,
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": STAGE3_SCHEMA}},
+        messages=[{"role": "user", "content": STAGE3_PROMPT.format(numbered=numbered)}],
+    )
+    if resp.stop_reason != "end_turn":
+        return None
+    text = next(b.text for b in resp.content if b.type == "text")
+    out = json.loads(text)["criteria"]
+    if len(out) != len(criteria):
+        return None
+    # Keep the registry's text as the verbatim string even if the model
+    # altered it - the sec. 5 display rule quotes the original.
+    for item, original in zip(out, criteria):
+        item["verbatim_matches"] = item["verbatim"] == original
+        item["verbatim"] = original
+    return out
 
 HEADER_RE = re.compile(r"(exclusion\s*criteria\s*(?:include)?s?\s*:?|key\s*exclusion\s*criteria\s*:?)", re.IGNORECASE)
 BULLET_RE = re.compile(r"^\s*(?:\\?[*\-•]|\\?\[\d+\\?\]|\d+[.)])\s*")
@@ -117,6 +183,10 @@ def main():
     parser.add_argument("condition")
     parser.add_argument("--raw-dir", default=None)
     parser.add_argument("--out", default=None)
+    parser.add_argument("--stage3", action="store_true",
+                        help="Run Stage 3 through the Claude API (needs ANTHROPIC_API_KEY)")
+    parser.add_argument("--limit", type=int, default=None,
+                        help="Stage 3 on only the first N split records (for a cheap trial run)")
     args = parser.parse_args()
 
     repo_root = Path(__file__).resolve().parent.parent
@@ -146,6 +216,29 @@ def main():
         total_criteria += len(atomized)
         results.append({"nct_id": nct_id, "split_failed": False, "exclusion_criteria": atomized})
 
+    stage3_failures = []
+    stage3_done = 0
+    if args.stage3:
+        if not os.environ.get("ANTHROPIC_API_KEY"):
+            raise SystemExit("--stage3 needs ANTHROPIC_API_KEY in the environment.")
+        import anthropic
+        client = anthropic.Anthropic()
+        todo = [r for r in results if not r["split_failed"]]
+        if args.limit is not None:
+            todo = todo[: args.limit]
+        for r in todo:
+            try:
+                structured = stage3_structure(r["exclusion_criteria"], client)
+            except anthropic.APIError as e:
+                print(f"[stage3] {r['nct_id']}: API error {e}")
+                structured = None
+            if structured is None:
+                stage3_failures.append(r["nct_id"])
+            else:
+                r["structured"] = structured
+                r["stage3_model"] = STAGE3_MODEL
+                stage3_done += 1
+
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(results, indent=2) + "\n")
 
@@ -153,9 +246,12 @@ def main():
     print(f"[stage1] split failed (logged, not force-split): {len(split_failures)}/{len(results)}")
     print(f"[stage2] {total_criteria} atomic exclusion criteria extracted across "
           f"{len(results) - len(split_failures)} successfully-split records")
-    print(f"[stage3] NOT run at full scale - no ANTHROPIC_API_KEY in this sandbox. "
-          f"See reports/milestone_7_status.md and data/llm_cache/eligibility_structuring.json "
-          f"for the hand-structured 10-record demonstration sample.")
+    if args.stage3:
+        print(f"[stage3] structured {stage3_done} records with {STAGE3_MODEL}; "
+              f"failed (logged, not kept): {len(stage3_failures)}"
+              + (f" - {', '.join(stage3_failures)}" if stage3_failures else ""))
+    else:
+        print("[stage3] not run - pass --stage3 (needs ANTHROPIC_API_KEY).")
     if split_failures:
         print(f"         split-failed NCT IDs: {', '.join(split_failures)}")
 
