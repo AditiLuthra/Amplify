@@ -223,6 +223,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int)
     ap.add_argument("--model", default=MODEL)
+    ap.add_argument("--nct", nargs="+", help="unseen trials: fetch from ClinicalTrials.gov, "
+                    "use all 12 fixtures as examples, write reports/card_text_unseen.md")
     args = ap.parse_args()
     if not get_key():
         raise SystemExit("Needs ANTHROPIC_API_KEY or AMPLIFY_ANTHROPIC_API_KEY in the environment.")
@@ -230,6 +232,8 @@ def main():
     client = anthropic.Anthropic(api_key=get_key(), default_headers=({'anthropic-workspace-id': os.environ['AMPLIFY_ANTHROPIC_WORKSPACE_ID']} if os.environ.get('AMPLIFY_ANTHROPIC_WORKSPACE_ID') else None))
 
     examples = json.loads(FIXTURES.read_text())["examples"]
+    if args.nct:
+        return run_unseen(client, args.model, examples, args.nct)
     studies = {s["protocolSection"]["identificationModule"]["nctId"]: s
                for s in json.loads(RAW.read_text())["studies"]}
     rows = []
@@ -246,6 +250,34 @@ def main():
                                     for e, g in rows], indent=1))
     write_report(rows, args.model)
     print(f"wrote {OUT_MD.relative_to(ROOT)} and {OUT_JSON.relative_to(ROOT)}")
+
+
+def fetch_study(nct):
+    import urllib.request
+    with urllib.request.urlopen(f"https://clinicaltrials.gov/api/v2/studies/{nct}") as r:
+        return json.load(r)
+
+
+def run_unseen(client, model, examples, ncts):
+    lines = ["# Generated card text for trials the generator has not seen", "",
+             f"Model: `{model}`, all 12 owner examples as few-shot. For review; not shown to users.", ""]
+    for nct in ncts:
+        study = fetch_study(nct)
+        gen = generate(client, model, examples, {"nct_id": None}, study)
+        print(f"{nct}: {'ok' if gen else 'FAILED'}")
+        title = study["protocolSection"]["identificationModule"]["briefTitle"]
+        lines += [f"## {nct}", "", f"Registry title: {title}", ""]
+        if not gen:
+            lines += ["_Generation failed._", ""]
+            continue
+        flag = " **(subcategory not on list)**" if off_list(gen) else ""
+        lines += [f"- **Category:** {gen['category_label']}{flag}",
+                  f"- **Short title:** {gen['short_title']}",
+                  f"- **Goal:** {gen['goal']}",
+                  f"- **Why important:** {gen['why_important']}", ""]
+    out = ROOT / "reports/card_text_unseen.md"
+    out.write_text("\n".join(lines))
+    print(f"wrote {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
