@@ -119,13 +119,14 @@ phase, dose schedule, number of sessions) unless the comparison IS the \
 question. Name a treatment by what it is, not its code or brand name \
 (e.g. "stem cell-grown brain cells", not "bemdaneprocel"). When a program has \
 many parts, name at most three, or sum it up ("an at-home therapy program"). \
-The goal is a broad summary that helps a patient understand the trial, \
-not a list of everything it tests: give the big-picture question and the \
-general hoped-for benefit, and drop secondary aims, feasibility or \
-practicality questions, and the full list of outcomes. Keeping a general \
-sense and missing details is better than being too detailed. Aim for about \
-15-25 words. Example: "Investigate whether taking melatonin can improve sleep \
-and recovery in teenagers undergoing major musculoskeletal surgery." Do not say why it matters: that belongs in why_important, so the two \
+The goal is a short, broad summary: what is being tried, for whom, and the \
+general hope, in about 10-18 words. Leave out therapy names a patient would not \
+know, secondary aims, feasibility questions and lists of outcomes or program \
+parts. Missing details is fine; being too detailed is not. Examples: \
+"Investigate whether virtual reality can help older adults with depression." \
+"Investigate whether taking melatonin can improve sleep and recovery in teens \
+after major surgery." The goals in the owner's examples below are the MOST \
+detail allowed; prefer shorter. Do not say why it matters: that belongs in why_important, so the two \
 fields never repeat each other.
 - why_important: one or two sentences: the problem patients face today, then \
 what researchers hope this could change. State the hope as a hope, attributed \

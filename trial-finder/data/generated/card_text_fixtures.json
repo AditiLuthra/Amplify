@@ -4,9 +4,9 @@
   "generated": {
    "category": "Surgery",
    "subcategory": null,
-   "short_title": "Lower eye pressure during cataract surgery for people with diabetic eye disease",
-   "goal": "Compare cataract surgery at near-normal eye pressure with surgery at standard higher pressure to see whether it reduces surgical trauma and inflammation in people with diabetic retinopathy.",
-   "why_important": "People with diabetes face a higher risk of swelling in the retina and cornea after cataract surgery, partly because of high and fluctuating eye pressure during the operation. Researchers hope that keeping eye pressure stable and close to normal could make surgery gentler on the eye and lower these risks.",
+   "short_title": "Gentler eye-pressure cataract surgery for people with diabetic eye disease",
+   "goal": "Determine whether keeping eye pressure near normal during cataract surgery reduces surgical damage to the eye in people with diabetic retinopathy.",
+   "why_important": "People with diabetes face a higher risk of swelling in the retina and cornea after cataract surgery, partly because of the high, changing eye pressure used during the operation. Researchers hope that operating at a steadier, near-normal pressure could make surgery gentler on the eye and lower the risk of these complications.",
    "category_label": "Surgery"
   },
   "model": "claude-opus-5-5"
@@ -17,8 +17,8 @@
    "category": "Surgery",
    "subcategory": null,
    "short_title": "Transplanting stem cell-grown brain cells for Parkinson's disease",
-   "goal": "Investigate whether surgically transplanting stem cell-grown dopamine-producing brain cells can increase the time people with Parkinson's disease have good symptom control without troublesome involuntary movements.",
-   "why_important": "Parkinson's disease gradually destroys the brain cells that make dopamine, and current medicines can only temporarily ease symptoms, often wearing off or causing unwanted movements over time. Researchers hope that replacing the lost cells could restore dopamine production and provide longer-lasting symptom control.",
+   "goal": "Investigate whether transplanting stem cell-grown brain cells into the brain can improve movement control in adults with Parkinson's disease.",
+   "why_important": "Parkinson's disease gradually destroys the brain cells that make dopamine, and current medicines can wear off or cause troublesome involuntary movements over time. Researchers hope that replacing these lost cells could give people more hours each day of good symptom control.",
    "category_label": "Surgery"
   },
   "model": "claude-opus-5-5"
@@ -28,9 +28,9 @@
   "generated": {
    "category": "Medicine",
    "subcategory": "Psychedelic",
-   "short_title": "Psilocybin to help people quit smoking",
-   "goal": "Investigate whether psilocybin, the active compound in 'magic mushrooms', can help people with tobacco addiction quit smoking.",
-   "why_important": "Many people who smoke want to quit but find it very hard, and current quit-smoking treatments often do not lead to lasting success. Researchers hope psilocybin could offer a new way to help people break free from tobacco addiction.",
+   "short_title": "Psilocybin to help adults quit smoking",
+   "goal": "Investigate whether psilocybin, a psychedelic drug, can help people with tobacco addiction quit smoking.",
+   "why_important": "Many people who smoke want to quit but find it very hard to stop, even with existing treatments. Researchers hope a few guided psilocybin sessions could help more people quit smoking for good.",
    "category_label": "Medicine - Psychedelic"
   },
   "model": "claude-opus-5-5"
@@ -41,8 +41,8 @@
    "category": "Supplement",
    "subcategory": "Melatonin",
    "short_title": "Melatonin to improve sleep and recovery in teens after major bone surgery",
-   "goal": "Investigate whether taking melatonin can improve sleep and recovery in teenagers undergoing major musculoskeletal surgery, such as spine, chest or hip surgery.",
-   "why_important": "Teens recovering from major bone and spine surgery often face disrupted sleep and pain, which can slow recovery and affect quality of life. Researchers hope that melatonin, a widely available supplement, could offer a simple way to support healthier sleep and better recovery after surgery.",
+   "goal": "Investigate whether taking melatonin can improve sleep and recovery in teens after major bone or spine surgery.",
+   "why_important": "Teens recovering from major surgery on their spine, chest or hips often struggle with poor sleep, which can affect pain and quality of life. Researchers hope that melatonin, a widely available supplement, could offer a simple way to help them sleep better and recover more comfortably.",
    "category_label": "Supplement - Melatonin"
   },
   "model": "claude-opus-5-5"
@@ -53,8 +53,8 @@
    "category": "Therapy",
    "subcategory": "Physical therapy",
    "short_title": "At-home online rehabilitation for arm weakness after stroke",
-   "goal": "Investigate whether adding an at-home, internet-based rehabilitation program with games, exercises and therapist video calls to usual care can improve arm function and reduce disability after stroke.",
-   "why_important": "Many people are left with arm weakness after a stroke, and getting enough rehabilitation can be hard once they are home. Researchers hope that delivering therapy over the internet could make more intensive rehabilitation easier to access and help people regain use of their arm.",
+   "goal": "Investigate whether an at-home, internet-based rehabilitation program can improve arm function and reduce disability after stroke.",
+   "why_important": "Many people are left with arm weakness after a stroke, and getting enough rehabilitation can be hard once they return home. Researchers hope that therapy delivered at home through games, exercises and video calls with therapists could help people regain more use of their arm.",
    "category_label": "Therapy - Physical therapy"
   },
   "model": "claude-opus-5-5"
@@ -64,9 +64,9 @@
   "generated": {
    "category": "Lifestyle",
    "subcategory": null,
-   "short_title": "Brain training and Tai Chi for people with early-onset Alzheimer's disease",
-   "goal": "Investigate whether computer-based brain training combined with Tai Chi-Qi Gong can improve memory, thinking, daily functioning and mood in people with early-onset Alzheimer's disease.",
-   "why_important": "People who develop Alzheimer's disease at a younger age face declining memory and thinking skills during what are often their working and family-raising years, and options to slow this decline are limited. Researchers hope that structured mental and physical activities could offer a practical, drug-free way to help protect thinking skills and wellbeing.",
+   "short_title": "Brain training and tai chi for early-onset Alzheimer's disease",
+   "goal": "Investigate whether computer brain training combined with tai chi can improve memory and thinking in people with early-onset Alzheimer's disease.",
+   "why_important": "People who develop Alzheimer's at a younger age face memory and thinking problems during working and family years, with few options to slow this decline. Researchers hope that simple activities done at home, such as brain-training games and gentle movement, could help protect memory, daily functioning and mood.",
    "category_label": "Lifestyle"
   },
   "model": "claude-opus-5-5"
@@ -76,9 +76,9 @@
   "generated": {
    "category": "Therapy",
    "subcategory": "Virtual reality",
-   "short_title": "Virtual reality activities to help older adults with depression",
-   "goal": "Evaluate whether adding daily virtual reality activities to behavioral activation therapy, a talk therapy that encourages rewarding activities, can reduce depression in older adults.",
-   "why_important": "Older adults with depression may find it hard to take part in the enjoyable and meaningful activities that help recovery, especially if health or mobility limits them. Researchers hope immersive virtual reality could make these activities easier to reach and help lift mood.",
+   "short_title": "Virtual reality activities to ease depression in older adults",
+   "goal": "Investigate whether daily virtual reality activities added to talk therapy can help older adults with depression.",
+   "why_important": "Depression in older adults can make it hard to stay engaged in enjoyable, meaningful activities, which can deepen low mood. Researchers hope that immersive virtual reality experiences could make it easier for older adults to stay active and feel better.",
    "category_label": "Therapy - Virtual reality"
   },
   "model": "claude-opus-5-5"
@@ -88,9 +88,9 @@
   "generated": {
    "category": "Diagnostic research",
    "subcategory": null,
-   "short_title": "Developing an objective test for light sensitivity in migraine and brain injury",
-   "goal": "Develop an objective way to diagnose and track light sensitivity by measuring facial, eye and nerve responses to light in people with migraine or brain injury.",
-   "why_important": "Light sensitivity is common after brain injury and in migraine, but today it is judged mainly by what patients report, with no objective test. Researchers hope measuring the body's natural reactions to light could make diagnosis and treatment monitoring more reliable.",
+   "short_title": "Developing an objective test for light sensitivity after brain injury or migraine",
+   "goal": "Develop a test that uses face, eye and body responses to light to measure light sensitivity in people with migraine or brain injury.",
+   "why_important": "Light sensitivity is common after brain injury and with migraine, but today it is judged mostly by what patients report, which makes it hard to diagnose and track. Researchers hope objective measurements could make it easier to diagnose light sensitivity and see whether treatments are working.",
    "category_label": "Diagnostic research"
   },
   "model": "claude-opus-5-5"
@@ -101,8 +101,8 @@
    "category": "Observational study",
    "subcategory": null,
    "short_title": "Following people with lupus and their relatives to understand the disease",
-   "goal": "Understand how systemic lupus develops and changes over time, and which genetic factors make some people more likely to get it.",
-   "why_important": "Lupus is a complex immune disease that can affect many organs, and it is still not fully understood why some people develop it or how it progresses. Researchers hope that closely following patients and studying their families' genes could lead to better ways to predict, monitor and treat lupus.",
+   "goal": "Understand how lupus develops and changes over time, and which genes make people more likely to get it.",
+   "why_important": "Lupus is a complex autoimmune disease that varies widely between people, and it is still unclear why some people develop it or how it progresses. Researchers hope that long-term follow-up and genetic studies could lead to better ways to understand and manage the disease.",
    "category_label": "Observational study"
   },
   "model": "claude-opus-5-5"
@@ -112,9 +112,9 @@
   "generated": {
    "category": "Lifestyle",
    "subcategory": "Nutrition",
-   "short_title": "An anti-inflammatory diet based on familiar American foods for ulcerative colitis",
-   "goal": "Investigate whether an anti-inflammatory diet built around everyday American foods can reduce symptoms and help bring ulcerative colitis into remission.",
-   "why_important": "Many people with ulcerative colitis live with flares of bowel inflammation, and clear diet advice that fits their usual eating habits is limited. Researchers hope a diet made of familiar whole foods could offer a practical way to help calm the disease alongside usual care.\n\nThe innovation is adapting an anti-inflammatory diet to foods patients already know and eat.",
+   "short_title": "An anti-inflammatory diet of everyday American foods for ulcerative colitis",
+   "goal": "Investigate whether an anti-inflammatory diet built around familiar American foods can calm symptoms of ulcerative colitis.",
+   "why_important": "Many people with ulcerative colitis struggle with flare-ups and get little practical guidance on what to eat, and diet plans are often hard to follow if they don't match familiar foods. Researchers hope a diet based on everyday American staples could help people manage their disease and reach remission.",
    "category_label": "Lifestyle - Nutrition"
   },
   "model": "claude-opus-5-5"
@@ -124,9 +124,9 @@
   "generated": {
    "category": "Observational study",
    "subcategory": null,
-   "short_title": "Linking sleep apnea and memory in older adults",
-   "goal": "Understand how breathing problems during sleep, measured with wearable sensors, relate to memory and thinking skills in older adults.",
-   "why_important": "Sleep apnea is common in older adults, and its connection to memory and thinking problems is not fully understood. Researchers hope that clarifying this link could help identify sleep problems that may affect brain health as people age.",
+   "short_title": "Sleep apnea and memory in older adults",
+   "goal": "Understand how breathing problems during sleep, such as sleep apnea, relate to memory and thinking in older adults.",
+   "why_important": "Sleep apnea is common in older adults, and its links to memory and thinking problems are not fully understood. Researchers hope that measuring sleep with a simple wearable sensor could help clarify this connection and point to ways of protecting brain health.",
    "category_label": "Observational study"
   },
   "model": "claude-opus-5-5"
@@ -137,8 +137,8 @@
    "category": "Lifestyle",
    "subcategory": "Nutrition",
    "short_title": "Free fresh produce added to a diabetes prevention program for prediabetes",
-   "goal": "Investigate whether adding free fresh fruits and vegetables and cooking demonstrations to a diabetes prevention program can improve blood sugar, weight and activity in adults with prediabetes.",
-   "why_important": "Many adults with prediabetes are at risk of developing type 2 diabetes, and cost and access to healthy food can make lasting diet changes hard. Researchers hope that pairing lifestyle coaching with free produce and support for social needs could make healthy eating easier and help reduce health inequities.",
+   "goal": "Investigate whether adding free fruits and vegetables and cooking classes to a diabetes prevention program helps adults with prediabetes improve their health.",
+   "why_important": "Many adults with prediabetes face barriers like cost and access to healthy food that make lasting diet changes hard, raising their risk of type 2 diabetes. Researchers hope that pairing lifestyle coaching with fresh produce could help more people lower blood sugar and weight and stay on track.",
    "category_label": "Lifestyle - Nutrition"
   },
   "model": "claude-opus-5-5"
