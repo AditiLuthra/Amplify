@@ -233,7 +233,7 @@ stay separate from credibility (TAG 5), eligibility and status.
 **Open, for the spec (TAG 7):**
 - Final category list. Examples use "Supplement", "Therapy" and "Observational study" as top-level labels; see `reports/taxonomy_audit.md` §6.
 - Which category leads when a trial has several (the Parkinson's stem-cell example leads with "Surgery": the patient's experience).
-- ~~Subtitle from `briefTitle` or `officialTitle`.~~ Decided 2026-12-08: subtitle is the full formal title (`officialTitle`); fall back to `briefTitle` only when officialTitle is missing.
+- ~~Subtitle from `briefTitle` or `officialTitle`.~~ Decided 2026-12-08: subtitle is the full formal title (`officialTitle`); fall back to `briefTitle` only when officialTitle is missing. Shown in smaller text under the short title (official titles can run ~50 words); shown in full, not truncated.
 
 ---
 
