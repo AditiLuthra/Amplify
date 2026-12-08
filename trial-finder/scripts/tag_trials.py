@@ -392,7 +392,7 @@ def tag3_intervention(study_type: str, interventions: list) -> dict:
 # --- TAG 5: Oversight facts panel and rubric ------------------------------
 
 CONTROL_ARM_TYPES = {"ACTIVE_COMPARATOR", "PLACEBO_COMPARATOR", "SHAM_COMPARATOR", "NO_INTERVENTION"}
-PRIVATE_SPONSOR_CLASSES = {"OTHER", "INDIV"}
+PRIVATE_SPONSOR_CLASSES = {"INDIV"}  # spec v0.6: OTHER is mostly universities/hospitals
 
 # As of Milestone 7, only one of the spec's eight published criteria
 # (TAGGING_SPEC_v0.5.md sec. 3 TAG 5) is structurally uncomputable:
@@ -428,7 +428,11 @@ def tag5_oversight(protocol: dict, tag6_result: dict) -> dict:
     sponsor_class = sponsor.get("class")
     n_sites = len(locations)
     arm_types = [a.get("type") for a in arm_groups]
-    has_control_group = any(t in CONTROL_ARM_TYPES for t in arm_types)
+    # spec v0.6: no arm data (or every arm type missing) is unknown, not
+    # "no control group" - missing data is never presented as a fact (P5).
+    known_arm_types = [t for t in arm_types if t]
+    has_control_group = (any(t in CONTROL_ARM_TYPES for t in known_arm_types)
+                         if known_arm_types else None)
     is_unapproved_device = oversight.get("isUnapprovedDevice")
 
     fda_regulated = None
@@ -465,7 +469,7 @@ def tag5_oversight(protocol: dict, tag6_result: dict) -> dict:
         ),
         "single_site": n_sites == 1,
         "no_dmc": (has_dmc is False) if has_dmc is not None else None,
-        "no_control_group": not has_control_group,
+        "no_control_group": (not has_control_group) if has_control_group is not None else None,
         "unapproved_device": bool(is_unapproved_device) if is_unapproved_device is not None else None,
         "participant_pays": participant_pays,
     }
@@ -528,6 +532,11 @@ def parse_age_to_years(age_str):
     return float(value) * factor
 
 
+def _fmt_age(age: float) -> str:
+    """30.0 -> "30"; keeps a fraction only if there is one."""
+    return str(int(age)) if float(age).is_integer() else f"{age:g}"
+
+
 def tier_a_exclusion(eligibility_module: dict, patient: dict) -> dict:
     """Structured-field-only exclusion per TAGGING_SPEC_v0.5.md sec. 5 Tier
     A. `patient`: {"age_years": float|None, "sex": "MALE"|"FEMALE"|None,
@@ -543,9 +552,9 @@ def tier_a_exclusion(eligibility_module: dict, patient: dict) -> dict:
     patient_age = patient.get("age_years")
     if patient_age is not None:
         if min_age is not None and patient_age < min_age:
-            reasons.append(f"Age outside range: trial requires at least {min_age_str}; you told us {patient_age}.")
+            reasons.append(f"This trial is for people aged {min_age_str.lower()} or older. You told us you're {_fmt_age(patient_age)}.")
         if max_age is not None and patient_age > max_age:
-            reasons.append(f"Age outside range: trial requires at most {max_age_str}; you told us {patient_age}.")
+            reasons.append(f"This trial is for people aged {max_age_str.lower()} or younger. You told us you're {_fmt_age(patient_age)}.")
 
     trial_sex = eligibility_module.get("sex")
     patient_sex = patient.get("sex")

@@ -28,7 +28,26 @@ python3 scripts/render_trial_review.py NCT00332033 NCT00496067 NCT00702702 NCT00
 | → Tier D (no penalty) | 178 |
 | → **pending: no spec tier exists** (see finding E1) | 14 |
 
-## Findings to review
+## Update: spec v0.6 decisions applied (2026-12-08, same day)
+
+Decided with the product owner after this review. The per-trial section below has been **regenerated** under the new rules. The findings further down are kept as originally written, as the record of why each change was made.
+
+| Finding | Decision | Effect on the full corpus (501 trials) |
+|---|---|---|
+| L1: `OTHER` sponsor counted as private | Criterion 2 now counts `INDIV` only. "Who runs this trial" is parked as PRD Open question 10.11. | 310 trials lose a met criterion. Flagged trials drop from **138 to 24**. Both visible trials this batch called out are no longer flagged (3 of 8). |
+| L2: missing arm data shown as "nothing to compare it against" | Missing arm data is now unknown, not met. | 147 trials affected. NCT00332033 no longer contradicts its own summary. |
+| L3: "you told us 30.0" | Now: "This trial is for people aged 35 years or older. You told us you're 30." | 21 reasons reworded. |
+| L4: raw sponsor codes | Plain labels in spec TAG 5, e.g. "A university, hospital, or other organization". | Page and review script. |
+| E1: no tier for criteria the user's answer rules out | Tier D: no penalty, nothing on the card. | 14 `pending` criteria here, plus 2 earlier criteria (NCT01504308) that were wrongly B, now D. |
+| E2: "You told us: (not asked)" | The "Worth checking" note for C quotes the trial only (D6). | Gone. |
+| E3: "or" criteria | Rule adopted as proposed (spec §5 "Compound criteria"). | No re-tiering needed; this batch already followed it. |
+| Tier names shown to users | Tiers are internal only (`UI_DECISIONS.md` D6). | The section below shows only what the user would see; tier names appear in small print, for review only. |
+
+**New side effect to watch.** With fewer criteria confirmed, more trials land in "undetermined". 122 of the 136 trials in the main list now carry the "We don't have enough information yet to fully check this trial" note (before: 355/501 undetermined corpus-wide; now 465/501). When a note appears on almost every card, people stop reading it. The main remaining cause is criterion 7 (unrelated conditions), which can never be computed until the spec defines a body-system taxonomy. That's worth revisiting next.
+
+**Still open:** L5 (placebo pill "Not stated" for treatment-vs-nothing designs), E4 (anemia thresholds; an intake question would help), E5/E6 (Stage 2 splitting errors and a misfiled criterion), E7 (whether to show criteria that are only found during the procedure).
+
+## Findings to review (as originally written)
 
 ### On the live page today
 
@@ -64,7 +83,7 @@ python3 scripts/render_trial_review.py NCT00332033 NCT00496067 NCT00702702 NCT00
 **Where:** hidden from the main list, shown only in the *Excluded trials* drawer.
 
 > **Development of a Non-Invasive Treatment for Uterine Leiomyoma (Fibroids)**  
-> Age outside range: trial requires at least 35 Years; you told us 30.0.  
+> This trial is for people aged 35 years or older. You told us you're 30.  
 > [This doesn't apply to me — show it anyway]
 
 _If restored, the user sees the full card below._
@@ -84,43 +103,36 @@ _If restored, the user sees the full card below._
 >
 > **What we found:**
 > - Takes place at only one location
-> - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** Not stated · **Safety committee:** Not stated · **Sponsor type:** NIH · **Locations:** 1
+> **FDA-regulated:** Not stated · **Safety committee:** Not stated · **Sponsor type:** A government agency · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: undetermined (2 met, max possible 7)</sub>
+<sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: undetermined (1 met, max possible 7)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 1 Tier C, 1 pending, 13 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"Severe anemia (hct. Less than 30). Mild anemia is common in women with fibroids."*.
 
-> **This trial's exclusion criteria include:**  
-> *"Severe anemia (hct. Less than 30). Mild anemia is common in women with fibroids."*  
-> You told us: Moderate anemia. If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: anemia severity · qualifier: severe; user said 'moderate'; unresolved against this record's numeric threshold · threshold: hct <30</sub>
 
-<sub>concept: anemia severity · qualifier: severe; user said 'moderate'; unresolved against this record's numeric threshold · threshold: hct <30</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
-
-- *"BMI greater than 33kg/m(2)"* (concept: BMI)
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Inability to comply with study visits and requirements."*
-- *"History of a serious adverse reaction to study medication."*
-- *"Inability to tolerate MRI and 3D ultrasound procedures (i.e. presence of an intra-uterine device (IUD), pacemakers, aneurismal clips or other metallic devices that are not compatible with magnetic resonance imaging)."*
-- *"Medical problems including: genetic diseases that cause fibroids, history of thromboembolic (blood clot) events or need for anticoagulation (Coumadin, Heparin, etc.)."*
-- *"A history of cancer within the past 5 years."*
-- *"Abnormal liver function tests (typically, will be greater than 20% elevation). Mild elevations will be at the discretion of the investigators, but undiagnosed liver conditions will represent an exclusion criterion."*
-- *"Pregnancy or lactation. Pregnancy will be evaluated by (Beta)hCG test every 30 days. Patients will be asked to use non-hormonal contraception methods while on study drug."*
-- *"Recent rapid growth of fibroids (i.e. doubling in size within one-six months)."*
-- *"Use any of the following medications:"* ⚙️ stage-2 artifact: list header split from its items (items 11-13)
-- *"Oral, injectable, or inhaled steroids or megesterol within the past year"*
-- *"Estrogen or progesterone-containing compounds (including oral contraceptives, hormone replacement therapy, transdermal/injectable/vaginal/oral preparations, herbal medications with estrogenic or anti-estrogenic effects) within the past 8-12 weeks; or GnRH analogs (Danazol) or other compounds that affect menstrual cyclicity"*
-- *"Agents like Imidazoles, due to possible interference with metabolism."*
-- *"Unevaluated gynecologic abnormalities (unexplained vaginal bleeding, cervical dysplasia, or abnormal adnexal/ovarian mass)."*
+- Inability to comply with study visits and requirements.
+- BMI greater than 33kg/m(2)
+- History of a serious adverse reaction to study medication.
+- Inability to tolerate MRI and 3D ultrasound procedures (i.e. presence of an intra-uterine device (IUD), pacemakers, aneurismal clips or other metallic devices that are not compatible with magnetic resonance imaging).
+- Medical problems including: genetic diseases that cause fibroids, history of thromboembolic (blood clot) events or need for anticoagulation (Coumadin, Heparin, etc.).
+- A history of cancer within the past 5 years.
+- Abnormal liver function tests (typically, will be greater than 20% elevation). Mild elevations will be at the discretion of the investigators, but undiagnosed liver conditions will represent an exclusion criterion.
+- Pregnancy or lactation. Pregnancy will be evaluated by (Beta)hCG test every 30 days. Patients will be asked to use non-hormonal contraception methods while on study drug.
+- Severe anemia (hct. Less than 30). Mild anemia is common in women with fibroids.
+- Recent rapid growth of fibroids (i.e. doubling in size within one-six months).
+- Use any of the following medications: ⚙️ stage-2 artifact: list header split from its items (items 11-13)
+- Oral, injectable, or inhaled steroids or megesterol within the past year
+- Estrogen or progesterone-containing compounds (including oral contraceptives, hormone replacement therapy, transdermal/injectable/vaginal/oral preparations, herbal medications with estrogenic or anti-estrogenic effects) within the past 8-12 weeks; or GnRH analogs (Danazol) or other compounds that affect menstrual cyclicity
+- Agents like Imidazoles, due to possible interference with metabolism.
+- Unevaluated gynecologic abnormalities (unexplained vaginal bleeding, cervical dysplasia, or abnormal adnexal/ovarian mass).
 
 ---
 
@@ -152,43 +164,39 @@ _If restored, the user sees the full card below._
 > **What we found:**
 > - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** Not stated · **Safety committee:** Yes · **Sponsor type:** INDUSTRY · **Locations:** 14
+> **FDA-regulated:** Not stated · **Safety committee:** Yes · **Sponsor type:** A company · **Locations:** 14
 
 <sub>Computed but not displayed: burden rank 2 (sort key only) · cost: not_stated · oversight status: undetermined (1 met, max possible 5)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 2 Tier C, 0 pending, 13 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"Prior endometrial ablation, uterine artery embolization, or uterine artery ligation"*.
 
-> **This trial's exclusion criteria include:**  
-> *"Prior endometrial ablation, uterine artery embolization, or uterine artery ligation"*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: compound: prior endometrial ablation OR UAE OR uterine artery ligation · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: None</sub>
 
-<sub>concept: compound: prior endometrial ablation OR UAE OR uterine artery ligation · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: None</sub>
+> **Worth checking:** this trial excludes *"Poor procedural candidate due to medical conditions as determined by the investigator (e.g. anesthesia class, renal insufficiency, heart disease);"*.
 
-> **This trial's exclusion criteria include:**  
-> *"Poor procedural candidate due to medical conditions as determined by the investigator (e.g. anesthesia class, renal insufficiency, heart disease);"*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: investigator-discretion catch-all · qualifier: as determined by the investigator (inherently subjective) · threshold: None</sub>
 
-<sub>concept: investigator-discretion catch-all · qualifier: as determined by the investigator (inherently subjective) · threshold: None</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Pregnancy as confirmed by positive urine or blood pregnancy test"*
-- *"Menopausal as defined by elevated follicle-stimulating hormone (FSH) and decreased oestradiol hormone levels as determined by the hospital local laboratory reference range criteria"*
-- *"Presence of any pedunculated sub-mucosal or pedunculated sub-serosal fibroid(s) as determined by MRI, ultrasound or hysteroscopy"*
-- *"Presence of an intra-uterine device (IUD)"*
-- *"Any hydronephrosis as determined on renal ultrasound prior to the procedure"*
-- *"Clinical history of any thrombo-embolic disease or known thrombophilia"*
-- *"Blood Urine Nitrogen (BUN) greater than 7.2mmol/L\* and/or serum creatinine greater than 106μmol/L\* unresolved with change in diet or hydration"*
-- *"History or current evidence of gynecologic malignancy (confirmed by hysteroscopy or endometrial biopsy), atypical endometrial hyperplasia, or chronic pelvic inflammatory disease"*
-- *"Pelvic mass outside the uterus other than uterine fibroids"*
-- *"Any current acute or chronic systemic infection or localized pelvic infection, including a urinary tract infection"*
-- *"Use of Gonadotropin-Releasing Hormone (GnRH) agonist, danozol or mifepristone within 6-months prior to the start of the study procedure"*
-- *"Using anticoagulation therapy (except over the counter treatments (e.g. aspirin)), or have an underlying bleeding disorder"*
-- *"Unsuitable for MRI examination (e.g. severe claustrophobia, non-MRI-compatible implanted metalloid devices)"*
+- Pregnancy as confirmed by positive urine or blood pregnancy test
+- Menopausal as defined by elevated follicle-stimulating hormone (FSH) and decreased oestradiol hormone levels as determined by the hospital local laboratory reference range criteria
+- Presence of any pedunculated sub-mucosal or pedunculated sub-serosal fibroid(s) as determined by MRI, ultrasound or hysteroscopy
+- Presence of an intra-uterine device (IUD)
+- Any hydronephrosis as determined on renal ultrasound prior to the procedure
+- Clinical history of any thrombo-embolic disease or known thrombophilia
+- Blood Urine Nitrogen (BUN) greater than 7.2mmol/L\* and/or serum creatinine greater than 106μmol/L\* unresolved with change in diet or hydration
+- History or current evidence of gynecologic malignancy (confirmed by hysteroscopy or endometrial biopsy), atypical endometrial hyperplasia, or chronic pelvic inflammatory disease
+- Pelvic mass outside the uterus other than uterine fibroids
+- Any current acute or chronic systemic infection or localized pelvic infection, including a urinary tract infection
+- Use of Gonadotropin-Releasing Hormone (GnRH) agonist, danozol or mifepristone within 6-months prior to the start of the study procedure
+- Using anticoagulation therapy (except over the counter treatments (e.g. aspirin)), or have an underlying bleeding disorder
+- Unsuitable for MRI examination (e.g. severe claustrophobia, non-MRI-compatible implanted metalloid devices)
+- Prior endometrial ablation, uterine artery embolization, or uterine artery ligation
+- Poor procedural candidate due to medical conditions as determined by the investigator (e.g. anesthesia class, renal insufficiency, heart disease);
 
 ---
 
@@ -217,38 +225,32 @@ _If restored, the user sees the full card below._
 >
 > **What's involved:** Proellex 25 mg, 1 - 25 mg capsule and 1 placebo capsule daily for 3 months
 >
-> **FDA-regulated:** Not stated · **Safety committee:** Yes · **Sponsor type:** INDUSTRY · **Locations:** 30
+> **FDA-regulated:** Not stated · **Safety committee:** Yes · **Sponsor type:** A company · **Locations:** 30
 
 <sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: undetermined (0 met, max possible 4)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 1 Tier C, 2 pending, 9 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"Females who have undergone a uterine arterial embolization, or endometrial ablation therapy (previous myomectomy is acceptable) for any cause;"*.
 
-> **This trial's exclusion criteria include:**  
-> *"Females who have undergone a uterine arterial embolization, or endometrial ablation therapy (previous myomectomy is acceptable) for any cause;"*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: compound: prior UAE OR endometrial ablation · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved; prior myomectomy explicitly allowed · threshold: None</sub>
 
-<sub>concept: compound: prior UAE OR endometrial ablation · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved; prior myomectomy explicitly allowed · threshold: None</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
-
-- *"Prior hysterectomy, or"* (concept: prior hysterectomy (child of item 0; parent context lost in Stage 2))
-- *"Prior bilateral oophorectomy (unilateral oophorectomy is not exclusionary if regular menstruation is occurring);"* (concept: prior bilateral oophorectomy (child of item 0))
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Post-menopausal women or women likely to become post-menopausal during the study, defined as one or more of the following:"*
-- *"Six months or more (immediately prior to Screening Visit) without a menstrual period, or"*
-- *"Documented endometriosis or active pelvic inflammatory disease (PID);"*
-- *"Having a diagnosis, or suspected diagnosis, of carcinoma of the breast or reproductive organs;"*
-- *"Known active infection with HIV, Hepatitis A, B or C, Gonorrhea, or Chlamydia;"*
-- *"Use of prohibited concomitant medications:"* ⚙️ stage-2 artifact: list header split from its items (items 9-11)
-- *"Depo-Provera use must cease ten months prior to first dose of study drug, or"*
-- *"GnRH agonists use (e.g. Lupron Depot) must cease six months prior to first dose of study drug, or"*
-- *"Oral contraceptive or other hormonal treatments use must cease for 30 days prior to the start of the study"*
+- Post-menopausal women or women likely to become post-menopausal during the study, defined as one or more of the following:
+- Six months or more (immediately prior to Screening Visit) without a menstrual period, or
+- Prior hysterectomy, or
+- Prior bilateral oophorectomy (unilateral oophorectomy is not exclusionary if regular menstruation is occurring);
+- Females who have undergone a uterine arterial embolization, or endometrial ablation therapy (previous myomectomy is acceptable) for any cause;
+- Documented endometriosis or active pelvic inflammatory disease (PID);
+- Having a diagnosis, or suspected diagnosis, of carcinoma of the breast or reproductive organs;
+- Known active infection with HIV, Hepatitis A, B or C, Gonorrhea, or Chlamydia;
+- Use of prohibited concomitant medications: ⚙️ stage-2 artifact: list header split from its items (items 9-11)
+- Depo-Provera use must cease ten months prior to first dose of study drug, or
+- GnRH agonists use (e.g. Lupron Depot) must cease six months prior to first dose of study drug, or
+- Oral contraceptive or other hormonal treatments use must cease for 30 days prior to the start of the study
 
 ---
 
@@ -277,56 +279,45 @@ _If restored, the user sees the full card below._
 >
 > **What's involved:** MRgFUS treatment will take place in a MRI machine and powerful ultrasound waves go through the abdominal wall to destroy the fibroid or fibroids. No incision is made during this treatment and light sedation is required. There are certain fibroids that may not be treated with this technique and there is no treatment of normal uterine tissue.ough the abdominal wall to destroy the fibroid.
 >
-> **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
->
-> **FDA-regulated:** Not stated · **Safety committee:** Yes · **Sponsor type:** OTHER · **Locations:** 3
+> **FDA-regulated:** Not stated · **Safety committee:** Yes · **Sponsor type:** A university, hospital, or other organization · **Locations:** 3
 
-<sub>Computed but not displayed: burden rank 5 (sort key only) · cost: not_stated · oversight status: undetermined (1 met, max possible 5)</sub>
+<sub>Computed but not displayed: burden rank 5 (sort key only) · cost: not_stated · oversight status: undetermined (0 met, max possible 4)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 3 Tier C, 1 pending, 13 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"Women actively trying for pregnancy or currently pregnant"*.
 
-> **This trial's exclusion criteria include:**  
-> *"Women actively trying for pregnancy or currently pregnant"*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: compound: actively trying to conceive OR currently pregnant · qualifier: 'actively trying' - persona wants children in the future but did not say whether she is trying now · threshold: None</sub>
 
-<sub>concept: compound: actively trying to conceive OR currently pregnant · qualifier: 'actively trying' - persona wants children in the future but did not say whether she is trying now · threshold: None</sub>
+> **Worth checking:** this trial excludes *"Prior myomectomy, UAE, or MRgFUS. Previous hysteroscopic or laparoscopic myomectomy for the removal of only pedunculated leiomyomas (as described in #17, below) will be allowed and evaluated on an individual basis to determine eligibility for treatment."*.
 
-> **This trial's exclusion criteria include:**  
-> *"Prior myomectomy, UAE, or MRgFUS. Previous hysteroscopic or laparoscopic myomectomy for the removal of only pedunculated leiomyomas (as described in #17, below) will be allowed and evaluated on an individual basis to determine eligibility for treatment."*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: compound: prior myomectomy OR UAE OR MRgFUS · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: None</sub>
 
-<sub>concept: compound: prior myomectomy OR UAE OR MRgFUS · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: None</sub>
+> **Worth checking:** this trial excludes *"BMI which prohibits subject from fitting in MRI device"*.
 
-> **This trial's exclusion criteria include:**  
-> *"BMI which prohibits subject from fitting in MRI device"*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: BMI / body size vs MRI bore · qualifier: no numeric threshold given · threshold: None</sub>
 
-<sub>concept: BMI / body size vs MRI bore · qualifier: no numeric threshold given · threshold: None</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
-
-- *"Severe abdominal scarring precluding safe MRgFUS treatment"* (concept: abdominal surgical scarring)
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Uterine size \> 20 weeks"*
-- *"More than 6 fibroids \> than 3 centimeters in maximal diameter"*
-- *"Allergy to either gadolinium or iodinated contrast"*
-- *"Implanted metallic device prohibiting MRI"*
-- *"Severe claustrophobia"*
-- *"Active pelvic infection"*
-- *"Intrauterine contraceptive device in place at the time of treatment"*
-- *"Current use of GnRH agonists or antagonists"*
-- *"Unstable medical conditions requiring additional monitoring during the procedure"*
-- *"Bleeding diathesis requiring medical treatment"*
-- *"Imaging suggestive of malignant disease of uterus, ovary, or cervix"*
-- *"Imaging suggestive of only adenomyosis"*
-- *"Pedunculated submucosal or subserosal myoma with a stalk less than 25% of the maximal fibroid diameter"*
+- Women actively trying for pregnancy or currently pregnant
+- Uterine size \> 20 weeks
+- Prior myomectomy, UAE, or MRgFUS. Previous hysteroscopic or laparoscopic myomectomy for the removal of only pedunculated leiomyomas (as described in #17, below) will be allowed and evaluated on an individual basis to determine eligibility for treatment.
+- More than 6 fibroids \> than 3 centimeters in maximal diameter
+- Allergy to either gadolinium or iodinated contrast
+- Implanted metallic device prohibiting MRI
+- Severe claustrophobia
+- BMI which prohibits subject from fitting in MRI device
+- Severe abdominal scarring precluding safe MRgFUS treatment
+- Active pelvic infection
+- Intrauterine contraceptive device in place at the time of treatment
+- Current use of GnRH agonists or antagonists
+- Unstable medical conditions requiring additional monitoring during the procedure
+- Bleeding diathesis requiring medical treatment
+- Imaging suggestive of malignant disease of uterus, ovary, or cervix
+- Imaging suggestive of only adenomyosis
+- Pedunculated submucosal or subserosal myoma with a stalk less than 25% of the maximal fibroid diameter
 
 ---
 
@@ -359,42 +350,38 @@ _If restored, the user sees the full card below._
 > - No independent committee watching over participant safety
 > - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** Not stated · **Safety committee:** No · **Sponsor type:** INDUSTRY · **Locations:** 4
+> **FDA-regulated:** Not stated · **Safety committee:** No · **Sponsor type:** A company · **Locations:** 4
 
 <sub>Computed but not displayed: burden rank 2 (sort key only) · cost: not_stated · oversight status: undetermined (2 met, max possible 6)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 2 Tier C, 0 pending, 12 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"Prior endometrial ablation, uterine artery embolization, or uterine artery ligation."*.
 
-> **This trial's exclusion criteria include:**  
-> *"Prior endometrial ablation, uterine artery embolization, or uterine artery ligation."*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: compound: prior endometrial ablation OR UAE OR uterine artery ligation · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: None</sub>
 
-<sub>concept: compound: prior endometrial ablation OR UAE OR uterine artery ligation · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: None</sub>
+> **Worth checking:** this trial excludes *"In the investigator's opinion, any medical condition or psychiatric illness that could potentially be life threatening or affect their ability to complete the study visits according to this protocol."*.
 
-> **This trial's exclusion criteria include:**  
-> *"In the investigator's opinion, any medical condition or psychiatric illness that could potentially be life threatening or affect their ability to complete the study visits according to this protocol."*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: investigator-discretion catch-all · qualifier: in the investigator's opinion (inherently subjective) · threshold: None</sub>
 
-<sub>concept: investigator-discretion catch-all · qualifier: in the investigator's opinion (inherently subjective) · threshold: None</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Pregnancy (As confirmed by a urine pregnancy test at screening and immediately prior to procedure)."*
-- *"One or more lower uterine segment fibroids determined through pelvic exam which in the examiner's opinion would prevent proper clamp application."*
-- *"Any known contraindications to the contrast agent to be used for the CE-MRI as determined by the study radiologist (for Group 2 and 3 patients only)."*
-- *"Pelvic mass outside the uterus suggesting other disease processes."*
-- *"An intrauterine device (IUD) in place during the day of procedure."*
-- *"Hydronephrosis as determined by interpretation of a pre-procedure renal ultrasound."*
-- *"No ureteral jets observed on ultrasound prior to clamping."*
-- *"Presence of a pedunculated fibroid determined by ultrasound, hysteroscopy, or saline infused sonography or CE MRI."*
-- *"Any current acute or chronic systemic infection or localized pelvic infection, including an unresolved urinary tract infection."*
-- *"Clinical history of any thromboembolic disease."*
-- *"History of gynecologic malignancy, atypical endometrial hyperplasia, or pelvic inflammatory disease."*
-- *"Using anticoagulation therapy (except OTC treatments, e.g. aspirin), or has a known underlying bleeding disorder."*
+- Prior endometrial ablation, uterine artery embolization, or uterine artery ligation.
+- Pregnancy (As confirmed by a urine pregnancy test at screening and immediately prior to procedure).
+- One or more lower uterine segment fibroids determined through pelvic exam which in the examiner's opinion would prevent proper clamp application.
+- Any known contraindications to the contrast agent to be used for the CE-MRI as determined by the study radiologist (for Group 2 and 3 patients only).
+- Pelvic mass outside the uterus suggesting other disease processes.
+- An intrauterine device (IUD) in place during the day of procedure.
+- Hydronephrosis as determined by interpretation of a pre-procedure renal ultrasound.
+- No ureteral jets observed on ultrasound prior to clamping.
+- Presence of a pedunculated fibroid determined by ultrasound, hysteroscopy, or saline infused sonography or CE MRI.
+- Any current acute or chronic systemic infection or localized pelvic infection, including an unresolved urinary tract infection.
+- Clinical history of any thromboembolic disease.
+- History of gynecologic malignancy, atypical endometrial hyperplasia, or pelvic inflammatory disease.
+- Using anticoagulation therapy (except OTC treatments, e.g. aspirin), or has a known underlying bleeding disorder.
+- In the investigator's opinion, any medical condition or psychiatric illness that could potentially be life threatening or affect their ability to complete the study visits according to this protocol.
 
 ---
 
@@ -424,21 +411,19 @@ _If restored, the user sees the full card below._
 > **What's involved:** The term 'high intensity focused ultrasound' means using ultrasound to causes coagulation necrosis to destroy the targeted tissue, in this case, uterine fibroids.
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Takes place at only one location
-> - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** Not stated · **Safety committee:** Yes · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** Not stated · **Safety committee:** Yes · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 5 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 7)</sub>
+<sub>Computed but not displayed: burden rank 5 (sort key only) · cost: not_stated · oversight status: undetermined (1 met, max possible 6)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 0 Tier C, 0 pending, 1 Tier D
+*Nothing on the card. No effect on sorting.*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"Cervical fibroids; Subserosal fibroids with pedicle, the width of pedicle≤ 2cm; Type 0 submucosal fibroids according to European Gynecologic Endoscopy classification; Combined with acute reproductive inflammation, or other benign and malignant gynecological diseases such as endometriosis, ovarian cancer; Pregnant (pregnancy test is positive), and lactating women; Allergy to MRI contrast agent; The history of collagen connective tissue, radiotherapy, especially abdominal radiotherapy; Surgical and anesthetic contraindications such as serious cardiac, vascular and other systemic diseases; Poor compliance; Patients who are not subject to experimental design."* ⚙️ stage-2 artifact: ~10 separate criteria in one unsplit semicolon list
+- Cervical fibroids; Subserosal fibroids with pedicle, the width of pedicle≤ 2cm; Type 0 submucosal fibroids according to European Gynecologic Endoscopy classification; Combined with acute reproductive inflammation, or other benign and malignant gynecological diseases such as endometriosis, ovarian cancer; Pregnant (pregnancy test is positive), and lactating women; Allergy to MRI contrast agent; The history of collagen connective tissue, radiotherapy, especially abdominal radiotherapy; Surgical and anesthetic contraindications such as serious cardiac, vascular and other systemic diseases; Poor compliance; Patients who are not subject to experimental design. ⚙️ stage-2 artifact: ~10 separate criteria in one unsplit semicolon list
 
 ---
 
@@ -449,7 +434,7 @@ Tally: 0 Tier B, 0 Tier C, 0 pending, 1 Tier D
 **Where:** hidden from the main list, shown only in the *Excluded trials* drawer.
 
 > **Influence of Aromatase Inhibitors and GnRH Analogs to Treat Uterine Leiomyoma by Vaginal Hysterectomy**  
-> Age outside range: trial requires at least 40 Years; you told us 30.0.  
+> This trial is for people aged 40 years or older. You told us you're 30.  
 > [This doesn't apply to me — show it anyway]
 
 _If restored, the user sees the full card below._
@@ -468,20 +453,19 @@ _If restored, the user sees the full card below._
 > **What's involved:** GOSERELINE ACETATE 10.8 MG FOR THREE MONTHS; ANASTROZOL ACETATE FOR THREE MONTHS
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - No independent committee watching over participant safety
 >
-> **FDA-regulated:** Not stated · **Safety committee:** No · **Sponsor type:** OTHER · **Locations:** 0
+> **FDA-regulated:** Not stated · **Safety committee:** No · **Sponsor type:** A university, hospital, or other organization · **Locations:** 0
 
-<sub>Computed but not displayed: burden rank 5 (sort key only) · cost: not_stated · oversight status: undetermined (2 met, max possible 6)</sub>
+<sub>Computed but not displayed: burden rank 5 (sort key only) · cost: not_stated · oversight status: undetermined (1 met, max possible 5)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 0 Tier C, 0 pending, 1 Tier D
+*Nothing on the card. No effect on sorting.*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"ACTIVE GYNECOLOGIC MALIGNANCY"*
+- ACTIVE GYNECOLOGIC MALIGNANCY
 
 ---
 
@@ -514,65 +498,61 @@ _If restored, the user sees the full card below._
 > - No independent committee watching over participant safety
 > - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** Not stated · **Safety committee:** No · **Sponsor type:** INDUSTRY · **Locations:** 10
+> **FDA-regulated:** Not stated · **Safety committee:** No · **Sponsor type:** A company · **Locations:** 10
 
 <sub>Computed but not displayed: burden rank 1 (sort key only) · cost: not_stated · oversight status: undetermined (2 met, max possible 6)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 1 Tier B, 3 Tier C, 0 pending, 21 Tier D
+*Trial is sorted lower in the list. On the card:*
 
-**Tier B: downranked, shown inline**
-
-> **This trial's exclusion criteria include:**  
+> **This trial may not be open to you.** Its exclusion criteria include:  
 > *"Desire for current or future fertility"*  
 > You told us: I want to have children in the future. If this doesn't describe your situation, this trial may still be an option.
 
-<sub>concept: fertility/future pregnancy intent · qualifier: current or future · threshold: None</sub>
+<sub>[review only] B · concept: fertility/future pregnancy intent</sub>
 
-**Tier C: shown, flagged**
+*No effect on sorting. On the card:*
 
-> **This trial's exclusion criteria include:**  
-> *"Hemoglobin \< 6 g/dl"*  
-> You told us: Moderate anemia. If this doesn't describe your situation, this trial may still be an option.
+> **Worth checking:** this trial excludes *"Hemoglobin \< 6 g/dl"*.
 
-<sub>concept: anemia severity · qualifier: user said 'moderate'; unresolved against this record's numeric threshold (WHO 'moderate' is roughly 8-10.9 g/dL, so likely not met) · threshold: Hb <6 g/dL</sub>
+<sub>[review only] C · concept: anemia severity · qualifier: user said 'moderate'; unresolved against this record's numeric threshold (WHO 'moderate' is roughly 8-10.9 g/dL, so likely not met) · threshold: Hb <6 g/dL</sub>
 
-> **This trial's exclusion criteria include:**  
-> *"Previous uterine artery embolization"*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+> **Worth checking:** this trial excludes *"Previous uterine artery embolization"*.
 
-<sub>concept: prior UAE · qualifier: UAE is a radiology procedure; unclear whether 'no prior surgery' covers it · threshold: None</sub>
+<sub>[review only] C · concept: prior UAE · qualifier: UAE is a radiology procedure; unclear whether 'no prior surgery' covers it · threshold: None</sub>
 
-> **This trial's exclusion criteria include:**  
-> *"Previous surgical or ablative treatment for fibroids or menorrhagia within 12 months prior to screening"*  
-> You told us: No prior surgery. If this doesn't describe your situation, this trial may still be an option.
+> **Worth checking:** this trial excludes *"Previous surgical or ablative treatment for fibroids or menorrhagia within 12 months prior to screening"*.
 
-<sub>concept: compound: prior surgical OR ablative fibroid/bleeding treatment · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: within 12 months</sub>
+<sub>[review only] C · concept: compound: prior surgical OR ablative fibroid/bleeding treatment · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: within 12 months</sub>
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"Presence of type 0 intracavitary fibroids"*
-- *"Target fibroid \> 10cm in maximum diameter"*
-- *"Abnormality of the endometrial cavity that obstructs access of the treatment device"*
-- *"Postmenopausal"*
-- *"Evidence of disorders of hemostasis"*
-- *"Use of GnRH agonist or depomedroxyprogesterone acetate or other implantable or injectable progestin and/or estrogen, SERM or SPRM within the last 6 months prior to screening"*
-- *"Evidence for current cervical dysplasia (CIN II or greater)"*
-- *"Endometrial hyperplasia"*
-- *"Confirmed abdominal / pelvic malignancy within previous five years"*
-- *"Active pelvic infection or positive screen for pelvic gonorrhea or chlamydia"*
-- *"Clinically significant adenomyosis"*
-- *"Current use of anticoagulant therapy"*
-- *"Major medical or psychiatric illness affecting general health or ability to adhere to follow-up"*
-- *"Contraindication to MRI"*
-- *"Renal insufficiency"*
-- *"Uncontrolled hypertension lasting 2 years or more"*
-- *"Calcified fibroids"*
-- *"Presence of extrauterine pelvic mass"*
-- *"Presence of tubal implant for sterilization"*
-- *"Previous pelvic irradiation"*
-- *"Endometrial cavity length \< 4.5 cm"*
+- Presence of type 0 intracavitary fibroids
+- Target fibroid \> 10cm in maximum diameter
+- Abnormality of the endometrial cavity that obstructs access of the treatment device
+- Postmenopausal
+- Desire for current or future fertility
+- Hemoglobin \< 6 g/dl
+- Evidence of disorders of hemostasis
+- Use of GnRH agonist or depomedroxyprogesterone acetate or other implantable or injectable progestin and/or estrogen, SERM or SPRM within the last 6 months prior to screening
+- Evidence for current cervical dysplasia (CIN II or greater)
+- Endometrial hyperplasia
+- Confirmed abdominal / pelvic malignancy within previous five years
+- Active pelvic infection or positive screen for pelvic gonorrhea or chlamydia
+- Clinically significant adenomyosis
+- Previous uterine artery embolization
+- Previous surgical or ablative treatment for fibroids or menorrhagia within 12 months prior to screening
+- Current use of anticoagulant therapy
+- Major medical or psychiatric illness affecting general health or ability to adhere to follow-up
+- Contraindication to MRI
+- Renal insufficiency
+- Uncontrolled hypertension lasting 2 years or more
+- Calcified fibroids
+- Presence of extrauterine pelvic mass
+- Presence of tubal implant for sterilization
+- Previous pelvic irradiation
+- Endometrial cavity length \< 4.5 cm
 
 ---
 
@@ -593,41 +573,36 @@ _If restored, the user sees the full card below._
 >
 > `No FDA phase` `Not stated` `No treatment given`
 >
-> 🚩 **Worth a closer look:** this trial meets 4 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
+> ⚠️ We don't have enough information yet to fully check this trial against our oversight checklist. [What should I look out for?]
 >
 > ▸ *More about this trial* (collapsed by default; expands to:)
 >
 > The purpose of this study is to learn how uterine fibroids may be connected to heart disease and high blood pressure. It is not known what causes fibroids, but they frequently occur in women who also have high blood pressure, heart disease, and stroke. The investigators of this study want to learn if certain changes in the blood vessels or nerve activity can put women at risk for these diseases and for fibroids.
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Takes place at only one location
 > - No independent committee watching over participant safety
-> - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** Not stated · **Safety committee:** No · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** Not stated · **Safety committee:** No · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 0 (sort key only) · cost: not_stated · oversight status: flagged (4 met, max possible 8)</sub>
+<sub>Computed but not displayed: burden rank 0 (sort key only) · cost: not_stated · oversight status: undetermined (2 met, max possible 7)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 0 Tier C, 1 pending, 9 Tier D
+*Nothing on the card. No effect on sorting.*
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"BMI higher than 30"* (concept: BMI)
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Postmenopausal"*
-- *"Pregnant or currently breastfeeding"*
-- *"Using blood pressure medications or anti-depression medications"*
-- *"High blood pressure"*
-- *"Diabetes"*
-- *"Disease in the kidneys, lungs, or blood vessels"*
-- *"Chronic diseases (for example: Crohn's disease, rheumatoid arthritis, bipolar mood disorder, etc.)"*
-- *"Smoker"*
-- *"High cholesterol"*
+- Postmenopausal
+- Pregnant or currently breastfeeding
+- Using blood pressure medications or anti-depression medications
+- High blood pressure
+- Diabetes
+- Disease in the kidneys, lungs, or blood vessels
+- Chronic diseases (for example: Crohn's disease, rheumatoid arthritis, bipolar mood disorder, etc.)
+- Smoker
+- High cholesterol
+- BMI higher than 30
 
 ---
 
@@ -653,25 +628,22 @@ Tally: 0 Tier B, 0 Tier C, 1 pending, 9 Tier D
 
 <sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: not_flagged (0 met, max possible 3)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 1 Tier C, 0 pending, 5 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"Has a weight that exceeds the weight limit of the DXA scanner or has a condition that precludes an adequate DXA measurement at the lumbar spine and proximal femur."*.
 
-> **This trial's exclusion criteria include:**  
-> *"Has a weight that exceeds the weight limit of the DXA scanner or has a condition that precludes an adequate DXA measurement at the lumbar spine and proximal femur."*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: body weight vs DXA scanner limit · qualifier: scanner-specific limit, no number; persona gave BMI not weight · threshold: None</sub>
 
-<sub>concept: body weight vs DXA scanner limit · qualifier: scanner-specific limit, no number; persona gave BMI not weight · threshold: None</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Has transvaginal and/or transabdominal ultrasound during the screening period demonstrating pathology other than uterine fibroids that could be responsible for or contributing to the participant's heavy menstrual bleeding."*
-- *"Has known rapidly enlarging uterine fibroids in the opinion of the investigator."*
-- *"Has a history of or currently has osteoporosis, or other metabolic bone disease, hyperparathyroidism, hyperprolactinemia, hyperthyroidism, anorexia nervosa, or low traumatic (from the standing position) or atraumatic fracture (toe, finger, skull, face and ankle fractures are allowed). A history of successfully treated hyperparathyroidism, hyperprolactinemia, or hyperthyroidism is allowed if the participant's bone mineral density is within normal limits."*
-- *"Has a history of the use of bisphosphonates, calcitonin, calcitriol, ipriflavone, teriparatide, denosumab, or any medication other than calcium and vitamin D preparations to treat bone mineral density loss."*
-- *"Has been a participant in an investigational drug or device study within the 1 month prior to the first screening visit."*
+- Has transvaginal and/or transabdominal ultrasound during the screening period demonstrating pathology other than uterine fibroids that could be responsible for or contributing to the participant's heavy menstrual bleeding.
+- Has known rapidly enlarging uterine fibroids in the opinion of the investigator.
+- Has a weight that exceeds the weight limit of the DXA scanner or has a condition that precludes an adequate DXA measurement at the lumbar spine and proximal femur.
+- Has a history of or currently has osteoporosis, or other metabolic bone disease, hyperparathyroidism, hyperprolactinemia, hyperthyroidism, anorexia nervosa, or low traumatic (from the standing position) or atraumatic fracture (toe, finger, skull, face and ankle fractures are allowed). A history of successfully treated hyperparathyroidism, hyperprolactinemia, or hyperthyroidism is allowed if the participant's bone mineral density is within normal limits.
+- Has a history of the use of bisphosphonates, calcitonin, calcitriol, ipriflavone, teriparatide, denosumab, or any medication other than calcium and vitamin D preparations to treat bone mineral density loss.
+- Has been a participant in an investigational drug or device study within the 1 month prior to the first screening visit.
 
 ---
 
@@ -705,87 +677,79 @@ _If restored, the user sees the full card below._
 > - Everyone gets the new treatment — nothing to compare it against
 > - Uses a device that hasn't been FDA-approved
 >
-> **FDA-regulated:** Yes · **Safety committee:** No · **Sponsor type:** INDUSTRY · **Locations:** 0
+> **FDA-regulated:** Yes · **Safety committee:** No · **Sponsor type:** A company · **Locations:** 0
 
 <sub>Computed but not displayed: burden rank 4 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 5)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 1 Tier B, 4 Tier C, 2 pending, 32 Tier D
+*Trial is sorted lower in the list. On the card:*
 
-**Tier B: downranked, shown inline**
-
-> **This trial's exclusion criteria include:**  
+> **This trial may not be open to you.** Its exclusion criteria include:  
 > *"Patients who are pregnant, suspected to be pregnant, or wish to become pregnant."*  
 > You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
 
-<sub>concept: compound: pregnant OR suspected pregnant OR wish to become pregnant · qualifier: persona meets the 'wish to become pregnant' part - one met part is enough · threshold: None</sub>
+<sub>[review only] B · concept: compound: pregnant OR suspected pregnant OR wish to become pregnant</sub>
 
-**Tier C: shown, flagged**
+*No effect on sorting. On the card:*
 
-> **This trial's exclusion criteria include:**  
-> *"Patients who within 6 months prior to enrollment had procedures or surgery for the fibroid(s) to be treated as part of this clinical study."*  
-> You told us: No prior surgery. If this doesn't describe your situation, this trial may still be an option.
+> **Worth checking:** this trial excludes *"Patients who within 6 months prior to enrollment had procedures or surgery for the fibroid(s) to be treated as part of this clinical study."*.
 
-<sub>concept: compound: recent fibroid procedure OR surgery · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: within 6 months</sub>
+<sub>[review only] C · concept: compound: recent fibroid procedure OR surgery · qualifier: persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved · threshold: within 6 months</sub>
 
-> **This trial's exclusion criteria include:**  
-> *"Patients with anemia (hematocrit \< 30)."*  
-> You told us: Moderate anemia. If this doesn't describe your situation, this trial may still be an option.
+> **Worth checking:** this trial excludes *"Patients with anemia (hematocrit \< 30)."*.
 
-<sub>concept: anemia severity · qualifier: user said 'moderate'; unresolved against this record's numeric threshold · threshold: hct <30</sub>
+<sub>[review only] C · concept: anemia severity · qualifier: user said 'moderate'; unresolved against this record's numeric threshold · threshold: hct <30</sub>
 
-> **This trial's exclusion criteria include:**  
-> *"Patients with known or suspected adhesions in the HIFU beam path. This includes patients who have had abdominoplasty, multiple abdominal surgeries, documented abdominal or pelvic adhesions observed during any prior laparotomy or laparoscopy, surgical mesh placement in the lower abdomen, abdominal abscess such as ruptured appendicitis and tubo-ovarian abscess, or multiple liposuction procedures of the lower abdomen."*  
-> You told us: No prior surgery. If this doesn't describe your situation, this trial may still be an option.
+> **Worth checking:** this trial excludes *"Patients with known or suspected adhesions in the HIFU beam path. This includes patients who have had abdominoplasty, multiple abdominal surgeries, documented abdominal or pelvic adhesions observed during any prior laparotomy or laparoscopy, surgical mesh placement in the lower abdomen, abdominal abscess such as ruptured appendicitis and tubo-ovarian abscess, or multiple liposuction procedures of the lower abdomen."*.
 
-<sub>concept: compound: adhesions in beam path (multiple surgeries OR documented adhesions OR mesh OR abdominal abscess OR liposuction) · qualifier: surgical parts not met per persona; abscess-related adhesions not asked · threshold: None</sub>
+<sub>[review only] C · concept: compound: adhesions in beam path (multiple surgeries OR documented adhesions OR mesh OR abdominal abscess OR liposuction) · qualifier: surgical parts not met per persona; abscess-related adhesions not asked · threshold: None</sub>
 
-> **This trial's exclusion criteria include:**  
-> *"Any other reason for which the individual patient is not appropriate or suitable for participation."*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+> **Worth checking:** this trial excludes *"Any other reason for which the individual patient is not appropriate or suitable for participation."*.
 
-<sub>concept: investigator-discretion catch-all · qualifier: 'any other reason' (inherently subjective) · threshold: None</sub>
+<sub>[review only] C · concept: investigator-discretion catch-all · qualifier: 'any other reason' (inherently subjective) · threshold: None</sub>
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"Patients with visible or suspected scars that are likely to be in the potential HIFU beam path."* (concept: abdominal surgical scarring in beam path)
-- *"Patients with a history of abdominoplasty or liposuction in the potential HIFU beam path."* (concept: prior abdominoplasty or liposuction in beam path (cosmetic surgery))
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Patients unable or unwilling to use only the sanitary products provided by Sponsor during their participation in the study."*
-- *"Patients with fibroids that are deeper than the maximal treatment depth of the Mirabilis System."*
-- *"Patients with fibroids that have certain MRI characteristics including:"* ⚙️ stage-2 artifact: list header split from its items (items 4-7)
-- *"A hyper-intense appearance on T2-weighted MRI where the fibroid tissue appears brighter than surrounding myometrium"*
-- *"Features consistent with high perfusion, low perfusion, non-perfusion, infarct, or ischemia on gadolinium-enhanced MRI"*
-- *"Features consistent with extensive degeneration"*
-- *"Fibroids are not quantifiable on MRI"*
-- *"Any endometrial polyp 1 cm or larger"*
-- *"Type 0 fibroids (pedunculated intracavitary)"*
-- *"Patients with known endometrial hyperplasia."*
-- *"Patients planning or seeking additional therapies for the treatment of fibroids and/or abnormal uterine bleeding."*
-- *"Patients with other pelvic masses of unknown etiology."*
-- *"Patients who are postmenopausal."*
-- *"Patients with an active diagnosis of cancer of any type."*
-- *"Patients on hormone therapy such as Depo-Provera, Lupron, etc."*
-- *"Patients with known or suspected bleeding disorders."*
-- *"Patients currently taking anticoagulant therapy."*
-- *"Patients with known or suspected endometriosis, adenomyosis, endometrial hyperplasia, and/or active pelvic infection."*
-- *"Patients with an IUD or other implants that cannot be removed from the potential HIFU beam path prior to treatment."*
-- *"Patients who have sensory loss or dysesthesia in the area to be treated."*
-- *"Patients who currently use illicit drug(s) or abuse alcohol (defined as regular consumption of ≥ 4 alcoholic drinks per day)."*
-- *"Patients participating in other clinical studies, except observational or registry studies."*
-- *"Patients unable to tolerate gadolinium enhanced MRI procedures."*
-- *"Patients with significant systemic disease."*
-- *"Patients who cannot or are unlikely to adhere to the study schedule."*
-- *"Patients with a significant psychiatric condition."*
-- *"Patients who lack the capacity to self-consent."*
-- *"Patients with chronic steroid use."*
-- *"Patients on immunosuppressive therapy."*
-- *"Inadequate ultrasound image quality during pre-treatment planning or treatment delivery."*
-- *"The uterus size does not allow the Safety Margin to fit entirely within the uterus while the Target Volume is positioned on the fibroid to be treated."*
-- *"Bowel, bladder, bone, or other sensitive tissue cannot be removed from or avoided by the HIFU beam path."*
+- Patients who are pregnant, suspected to be pregnant, or wish to become pregnant.
+- Patients unable or unwilling to use only the sanitary products provided by Sponsor during their participation in the study.
+- Patients with fibroids that are deeper than the maximal treatment depth of the Mirabilis System.
+- Patients with fibroids that have certain MRI characteristics including: ⚙️ stage-2 artifact: list header split from its items (items 4-7)
+- A hyper-intense appearance on T2-weighted MRI where the fibroid tissue appears brighter than surrounding myometrium
+- Features consistent with high perfusion, low perfusion, non-perfusion, infarct, or ischemia on gadolinium-enhanced MRI
+- Features consistent with extensive degeneration
+- Fibroids are not quantifiable on MRI
+- Any endometrial polyp 1 cm or larger
+- Type 0 fibroids (pedunculated intracavitary)
+- Patients with known endometrial hyperplasia.
+- Patients planning or seeking additional therapies for the treatment of fibroids and/or abnormal uterine bleeding.
+- Patients with other pelvic masses of unknown etiology.
+- Patients who are postmenopausal.
+- Patients with an active diagnosis of cancer of any type.
+- Patients on hormone therapy such as Depo-Provera, Lupron, etc.
+- Patients who within 6 months prior to enrollment had procedures or surgery for the fibroid(s) to be treated as part of this clinical study.
+- Patients with known or suspected bleeding disorders.
+- Patients currently taking anticoagulant therapy.
+- Patients with anemia (hematocrit \< 30).
+- Patients with known or suspected endometriosis, adenomyosis, endometrial hyperplasia, and/or active pelvic infection.
+- Patients with visible or suspected scars that are likely to be in the potential HIFU beam path.
+- Patients with an IUD or other implants that cannot be removed from the potential HIFU beam path prior to treatment.
+- Patients who have sensory loss or dysesthesia in the area to be treated.
+- Patients with a history of abdominoplasty or liposuction in the potential HIFU beam path.
+- Patients who currently use illicit drug(s) or abuse alcohol (defined as regular consumption of ≥ 4 alcoholic drinks per day).
+- Patients participating in other clinical studies, except observational or registry studies.
+- Patients unable to tolerate gadolinium enhanced MRI procedures.
+- Patients with significant systemic disease.
+- Patients with known or suspected adhesions in the HIFU beam path. This includes patients who have had abdominoplasty, multiple abdominal surgeries, documented abdominal or pelvic adhesions observed during any prior laparotomy or laparoscopy, surgical mesh placement in the lower abdomen, abdominal abscess such as ruptured appendicitis and tubo-ovarian abscess, or multiple liposuction procedures of the lower abdomen.
+- Patients who cannot or are unlikely to adhere to the study schedule.
+- Patients with a significant psychiatric condition.
+- Patients who lack the capacity to self-consent.
+- Patients with chronic steroid use.
+- Patients on immunosuppressive therapy.
+- Inadequate ultrasound image quality during pre-treatment planning or treatment delivery.
+- The uterus size does not allow the Safety Margin to fit entirely within the uterus while the Target Volume is positioned on the fibroid to be treated.
+- Bowel, bladder, bone, or other sensitive tissue cannot be removed from or avoided by the HIFU beam path.
+- Any other reason for which the individual patient is not appropriate or suitable for participation.
 
 ---
 
@@ -806,7 +770,7 @@ _If restored, the user sees the full card below._
 >
 > `No FDA phase` `Everyone receives the treatment` `Device`
 >
-> 🚩 **Worth a closer look:** this trial meets 5 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
+> 🚩 **Worth a closer look:** this trial meets 4 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
 >
 > ▸ *More about this trial* (collapsed by default; expands to:)
 >
@@ -815,30 +779,26 @@ _If restored, the user sees the full card below._
 > **What's involved:** Consented women will attend 2+ sessions where they will be imaged using the Supersonic Imagine Aixplorer for Shear Wave Elastography imaging.
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - Takes place at only one location
 > - No independent committee watching over participant safety
 > - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 1 (sort key only) · cost: not_stated · oversight status: flagged (5 met, max possible 8)</sub>
+<sub>Computed but not displayed: burden rank 1 (sort key only) · cost: not_stated · oversight status: flagged (4 met, max possible 7)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 0 Tier C, 2 pending, 3 Tier D
+*Nothing on the card. No effect on sorting.*
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"history of caesarean delivery"* (concept: prior caesarean delivery (surgery))
-- *"previous uterine surgery"* (concept: prior uterine surgery)
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"confirmed or suspected uterine cancer"*
-- *"pregnancy"*
-- *"\<6months post-partum"*
+- confirmed or suspected uterine cancer
+- pregnancy
+- \<6months post-partum
+- history of caesarean delivery
+- previous uterine surgery
 
 ---
 
@@ -868,29 +828,25 @@ _If restored, the user sees the full card below._
 > **What's involved:** The paracervical injection with 10 mL of 0.5% bupivacaine plus 1:200,000 epinephrine or normal saline was administrated by the second assistant surgeon into the cervicovaginal junction at 3 and 9 o'clock with a depth of 1 cm after intubation but before fixation of uterine manipulator onto the cervix.
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - No independent committee watching over participant safety
 >
-> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** OTHER · **Locations:** 2
+> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** A university, hospital, or other organization · **Locations:** 2
 
-<sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 6)</sub>
+<sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: undetermined (2 met, max possible 5)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 0 Tier C, 1 pending, 5 Tier D
+*Nothing on the card. No effect on sorting.*
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"history of cervical surgery such as conization or cerclage"* (concept: prior cervical surgery (conization, cerclage))
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"inability to perform the paracervical block due to anatomical abnormalities (i.e., very atrophic or small cervix)"*
-- *"allergy to bupivacaine, planned concomitant surgical procedures involving extensive additional tissue manipulation such as pelvic lymph node dissection"* ⚙️ stage-2 artifact: two criteria merged - bupivacaine allergy, planned extensive concomitant surgery
-- *"any concomitant surgery of pelvic floor repair (uterosacral ligament suspension or sacrocolpopexy) or vaginal procedure (anterior or posterior colporrhaphy or mid-urethral slings)"*
-- *"previously taking opioids for chronic pain"*
-- *"inability to accurately express their pain"*
+- history of cervical surgery such as conization or cerclage
+- inability to perform the paracervical block due to anatomical abnormalities (i.e., very atrophic or small cervix)
+- allergy to bupivacaine, planned concomitant surgical procedures involving extensive additional tissue manipulation such as pelvic lymph node dissection ⚙️ stage-2 artifact: two criteria merged - bupivacaine allergy, planned extensive concomitant surgery
+- any concomitant surgery of pelvic floor repair (uterosacral ligament suspension or sacrocolpopexy) or vaginal procedure (anterior or posterior colporrhaphy or mid-urethral slings)
+- previously taking opioids for chronic pain
+- inability to accurately express their pain
 
 ---
 
@@ -911,47 +867,42 @@ _If restored, the user sees the full card below._
 >
 > `No FDA phase` `Not stated` `No treatment given`
 >
-> 🚩 **Worth a closer look:** this trial meets 5 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
+> ⚠️ We don't have enough information yet to fully check this trial against our oversight checklist. [What should I look out for?]
 >
 > ▸ *More about this trial* (collapsed by default; expands to:)
 >
 > We aim to explore some of the molecular factors that reduce fertility for women with leiomyomas, taking into account leiomyoma location, size, number and vascularity. Tissue samples from the endometrium and leiomyomas will be obtained during the mid secretory phase before and 3-6 months after surgical excision for a comprehensive search for key molecular derangements.
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - Takes place at only one location
 > - No independent committee watching over participant safety
-> - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 0 (sort key only) · cost: not_stated · oversight status: flagged (5 met, max possible 8)</sub>
+<sub>Computed but not displayed: burden rank 0 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 7)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 1 Tier C, 0 pending, 10 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"No treatment indication (no symptoms and/or no desire for fertility)"*.
 
-> **This trial's exclusion criteria include:**  
-> *"No treatment indication (no symptoms and/or no desire for fertility)"*  
-> You told us: I want to have children in the future. If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: compound: no treatment indication - no symptoms AND/OR no desire for fertility · qualifier: persona wants fertility so that part is not met; symptoms not asked; 'and/or' makes the logic ambiguous · threshold: None</sub>
 
-<sub>concept: compound: no treatment indication - no symptoms AND/OR no desire for fertility · qualifier: persona wants fertility so that part is not met; symptoms not asked; 'and/or' makes the logic ambiguous · threshold: None</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Contraindication for surgery"*
-- *"Known endometriosis"*
-- *"Known PCOS"*
-- *"Untreated hydrosalpinx"*
-- *"Malignancy; gynaecological or other location"*
-- *"Pre-malignant or malignant pap smear or endometrial biopsy"*
-- *"Hormonal treatment including ulipristal acetat and levonorgestrel intrauterine device last three months before inclusion in the study"*
-- *"Ongoing treatment with GnRH analogue"*
-- *"Pregnancy last 3 months"*
-- *"Ongoing lactation"*
+- No treatment indication (no symptoms and/or no desire for fertility)
+- Contraindication for surgery
+- Known endometriosis
+- Known PCOS
+- Untreated hydrosalpinx
+- Malignancy; gynaecological or other location
+- Pre-malignant or malignant pap smear or endometrial biopsy
+- Hormonal treatment including ulipristal acetat and levonorgestrel intrauterine device last three months before inclusion in the study
+- Ongoing treatment with GnRH analogue
+- Pregnancy last 3 months
+- Ongoing lactation
 
 ---
 
@@ -972,40 +923,35 @@ _If restored, the user sees the full card below._
 >
 > `No FDA phase` `Everyone receives the treatment` `No treatment given`
 >
-> 🚩 **Worth a closer look:** this trial meets 5 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
+> ⚠️ We don't have enough information yet to fully check this trial against our oversight checklist. [What should I look out for?]
 >
 > ▸ *More about this trial* (collapsed by default; expands to:)
 >
 > Remimazolam is a novel drug approved for induction and maintenance of general anesthesia. This study aims to check the appropriate dose and patient response by administering remimazolam and remifentanil in surgery that does not require a neuromuscular blocking agents.
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - Takes place at only one location
 > - No independent committee watching over participant safety
-> - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 0 (sort key only) · cost: not_stated · oversight status: flagged (5 met, max possible 8)</sub>
+<sub>Computed but not displayed: burden rank 0 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 7)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 0 Tier C, 1 pending, 7 Tier D
+*Nothing on the card. No effect on sorting.*
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"Patients with BMI greater than 30 and less than 18.5"* (concept: BMI)
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Underlying diseases: liver, kidney, brain nervous system, glaucoma"*
-- *"Patients diagnosed with sleep apnea"*
-- *"Alcohol or drug dependent patients"*
-- *"Patients with severe or acute respiratory failure"*
-- *"Lactose intolerance"*
-- *"Dextran 40 hypersensitivity"*
-- *"Patients in shock or coma"*
+- Underlying diseases: liver, kidney, brain nervous system, glaucoma
+- Patients with BMI greater than 30 and less than 18.5
+- Patients diagnosed with sleep apnea
+- Alcohol or drug dependent patients
+- Patients with severe or acute respiratory failure
+- Lactose intolerance
+- Dextran 40 hypersensitivity
+- Patients in shock or coma
 
 ---
 
@@ -1028,7 +974,7 @@ _If restored, the user sees the full card below._
 >
 > `Large-scale confirmation` `Not stated` `Drug`
 >
-> 🚩 **Worth a closer look:** this trial meets 4 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
+> ⚠️ We don't have enough information yet to fully check this trial against our oversight checklist. [What should I look out for?]
 >
 > ▸ *More about this trial* (collapsed by default; expands to:)
 >
@@ -1037,31 +983,27 @@ _If restored, the user sees the full card below._
 > **What's involved:** 400ug misoprostol will be administered through rectal route, 1 hour before surgery to assess its effect on intra-operative blood loss during myomectomy
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - Takes place at only one location
 > - No independent committee watching over participant safety
 >
-> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: flagged (4 met, max possible 7)</sub>
+<sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 6)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 1 Tier C, 0 pending, 2 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"Pre-operative Hemoglobin \< 10 g/dl"*.
 
-> **This trial's exclusion criteria include:**  
-> *"Pre-operative Hemoglobin \< 10 g/dl"*  
-> You told us: Moderate anemia. If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: anemia severity · qualifier: user said 'moderate'; unresolved against this record's numeric threshold (WHO 'moderate' ~8-10.9 g/dL overlaps this threshold - likely met) · threshold: Hb <10 g/dL</sub>
 
-<sub>concept: anemia severity · qualifier: user said 'moderate'; unresolved against this record's numeric threshold (WHO 'moderate' ~8-10.9 g/dL overlaps this threshold - likely met) · threshold: Hb <10 g/dL</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Patient who received Danazol or GnRH analogues before surgery"*
-- *"No other systemic or metabolic disease"* ⚙️ misfiled criterion: 'No other systemic or metabolic disease' reads as an inclusion criterion
+- Pre-operative Hemoglobin \< 10 g/dl
+- Patient who received Danazol or GnRH analogues before surgery
+- No other systemic or metabolic disease ⚙️ misfiled criterion: 'No other systemic or metabolic disease' reads as an inclusion criterion
 
 ---
 
@@ -1091,31 +1033,27 @@ _If restored, the user sees the full card below._
 > **What's involved:** prostaglandin (PG) E2 analog
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - Takes place at only one location
 >
-> **FDA-regulated:** No · **Safety committee:** Not stated · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** No · **Safety committee:** Not stated · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 7)</sub>
+<sub>Computed but not displayed: burden rank 3 (sort key only) · cost: not_stated · oversight status: undetermined (2 met, max possible 6)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 1 Tier C, 0 pending, 3 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"females who had pre-operative mifepristone, GnRH analog or orally contraception drugs, earlier myomectomy."*.
 
-> **This trial's exclusion criteria include:**  
-> *"females who had pre-operative mifepristone, GnRH analog or orally contraception drugs, earlier myomectomy."*  
-> You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: compound: pre-op mifepristone OR GnRH analog OR oral contraceptive OR earlier myomectomy · qualifier: myomectomy part not met per persona; medication parts not asked · threshold: None</sub>
 
-<sub>concept: compound: pre-op mifepristone OR GnRH analog OR oral contraceptive OR earlier myomectomy · qualifier: myomectomy part not met per persona; medication parts not asked · threshold: None</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"contraindications to dinoprostone or misoprostol,"*
-- *"active PID,"*
-- *"history of pelvic/ ovarian endometriosis,"*
+- contraindications to dinoprostone or misoprostol,
+- active PID,
+- history of pelvic/ ovarian endometriosis,
+- females who had pre-operative mifepristone, GnRH analog or orally contraception drugs, earlier myomectomy.
 
 ---
 
@@ -1130,7 +1068,7 @@ Tally: 0 Tier B, 1 Tier C, 0 pending, 3 Tier D
 >
 > `No FDA phase` `Everyone receives the treatment` `Device`
 >
-> 🚩 **Worth a closer look:** this trial meets 4 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
+> ⚠️ We don't have enough information yet to fully check this trial against our oversight checklist. [What should I look out for?]
 >
 > ▸ *More about this trial* (collapsed by default; expands to:)
 >
@@ -1139,36 +1077,32 @@ Tally: 0 Tier B, 1 Tier C, 0 pending, 3 Tier D
 > **What's involved:** The minimum distance of the single-port surgical system from the port is 5-7cm to obtain the instrument bending space. The load capacity of surgical tools is increased from 2N to 5N, which greatly improves the structural reliability. At the same time, it can realize 6 degrees of freedom movement。
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - Takes place at only one location
 > - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** No · **Safety committee:** Not stated · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** No · **Safety committee:** Not stated · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 2 (sort key only) · cost: not_stated · oversight status: flagged (4 met, max possible 8)</sub>
+<sub>Computed but not displayed: burden rank 2 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 7)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 1 Tier C, 0 pending, 7 Tier D
+*No effect on sorting. On the card:*
 
-**Tier C: shown, flagged**
+> **Worth checking:** this trial excludes *"A history of abdominal or diaphragmatic hernia, abnormal umbilical cord development, or umbilical surgery;"*.
 
-> **This trial's exclusion criteria include:**  
-> *"A history of abdominal or diaphragmatic hernia, abnormal umbilical cord development, or umbilical surgery;"*  
-> You told us: No prior surgery. If this doesn't describe your situation, this trial may still be an option.
+<sub>[review only] C · concept: compound: hernia history OR abnormal umbilical development OR umbilical surgery · qualifier: surgery part not met per persona; other parts not asked · threshold: None</sub>
 
-<sub>concept: compound: hernia history OR abnormal umbilical development OR umbilical surgery · qualifier: surgery part not met per persona; other parts not asked · threshold: None</sub>
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Moderate and high-risk patients will be excluded based on ANGEL adhesion risk scoring system;"*
-- *"Subjects with hemorrhagic rupture of ectopic pregnancy and unstable vital signs;"*
-- *"Genital tract infection or in the acute phase of systemic infection;"*
-- *"Subjects on long-term anticoagulant therapy or with coagulation dysfunction;"*
-- *"Subjects have severe heart and lung disease, liver and kidney dysfunction, and cannot tolerate anesthesia;"*
-- *"Not willing to undergo endoscopic surgery;"*
-- *"Participated in other drug and device clinical trials within 3 months before surgery."*
+- Moderate and high-risk patients will be excluded based on ANGEL adhesion risk scoring system;
+- Subjects with hemorrhagic rupture of ectopic pregnancy and unstable vital signs;
+- Genital tract infection or in the acute phase of systemic infection;
+- Subjects on long-term anticoagulant therapy or with coagulation dysfunction;
+- Subjects have severe heart and lung disease, liver and kidney dysfunction, and cannot tolerate anesthesia;
+- A history of abdominal or diaphragmatic hernia, abnormal umbilical cord development, or umbilical surgery;
+- Not willing to undergo endoscopic surgery;
+- Participated in other drug and device clinical trials within 3 months before surgery.
 
 ---
 
@@ -1185,7 +1119,7 @@ In 30% of cases, fibroids are symptomatic (menorrhagia, anaemia, pain), in which
 >
 > `No FDA phase` `You may receive a placebo (about 50%)` `Procedure`
 >
-> 🚩 **Worth a closer look:** this trial meets 4 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
+> ⚠️ We don't have enough information yet to fully check this trial against our oversight checklist. [What should I look out for?]
 >
 > ▸ *More about this trial* (collapsed by default; expands to:)
 >
@@ -1194,34 +1128,30 @@ In 30% of cases, fibroids are symptomatic (menorrhagia, anaemia, pain), in which
 > **What's involved:** myomectomy after administration of placebo (control group)
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - Takes place at only one location
 > - No independent committee watching over participant safety
 >
-> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** No · **Safety committee:** No · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 5 (sort key only) · cost: not_stated · oversight status: flagged (4 met, max possible 7)</sub>
+<sub>Computed but not displayed: burden rank 5 (sort key only) · cost: not_stated · oversight status: undetermined (3 met, max possible 6)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 0 Tier B, 0 Tier C, 2 pending, 8 Tier D
+*Nothing on the card. No effect on sorting.*
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"History of major uterine surgery or myomectomy (excluding hysteroscopic myomectomy)"* (concept: prior major uterine surgery or myomectomy)
-- *"Minors"* (concept: age under 18 (text duplicate of structured age field, Tier A))
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Allergy to misoprostol and lactose"*
-- *"Patients with hypersensitivity to misoprostol and/or other prostaglandins or to any of the product's excipients."*
-- *"Patients taking aspirin or anti-coagulants"*
-- *"Patients with haemostasis disorders"*
-- *"Malnourished patients"*
-- *"Patients with hepatic or renal insufficiency"*
-- *"Pregnancy, suspected ectopic pregnancy and breast-feeding women."*
-- *"Guardianship, curatorship, deprived of liberty, safeguard of justice"*
+- History of major uterine surgery or myomectomy (excluding hysteroscopic myomectomy)
+- Allergy to misoprostol and lactose
+- Patients with hypersensitivity to misoprostol and/or other prostaglandins or to any of the product's excipients.
+- Patients taking aspirin or anti-coagulants
+- Patients with haemostasis disorders
+- Malnourished patients
+- Patients with hepatic or renal insufficiency
+- Pregnancy, suspected ectopic pregnancy and breast-feeding women.
+- Minors
+- Guardianship, curatorship, deprived of liberty, safeguard of justice
 
 ---
 
@@ -1242,42 +1172,36 @@ _If restored, the user sees the full card below._
 >
 > `No FDA phase` `Not stated` `No treatment given`
 >
-> 🚩 **Worth a closer look:** this trial meets 4 of 8 factors on our oversight checklist. Most of these are normal on their own for small academic studies — together, they're worth asking the trial team about before you decide. [What should I look out for?]
+> ⚠️ We don't have enough information yet to fully check this trial against our oversight checklist. [What should I look out for?]
 >
 > ▸ *More about this trial* (collapsed by default; expands to:)
 >
 > This study will focus on evaluation of the uterine cavity after operative hysteroscopy using three dimensional transvaginal ultrasonography and office hysteroscopy to detect and residual or recurrent abnormalities or intrauterine adhesions to optimize the results of operative hysteroscopy in different uterine pathologies such as uterine polyps, fibroids, adhesions in addition to mullerian anomalies especially uterine septum .
 >
 > **What we found:**
-> - Run by a private clinic or individual, not a university, hospital, or government agency
 > - Not regulated by the FDA
 > - Takes place at only one location
-> - Everyone gets the new treatment — nothing to compare it against
 >
-> **FDA-regulated:** No · **Safety committee:** Not stated · **Sponsor type:** OTHER · **Locations:** 1
+> **FDA-regulated:** No · **Safety committee:** Not stated · **Sponsor type:** A university, hospital, or other organization · **Locations:** 1
 
-<sub>Computed but not displayed: burden rank 0 (sort key only) · cost: not_stated · oversight status: flagged (4 met, max possible 8)</sub>
+<sub>Computed but not displayed: burden rank 0 (sort key only) · cost: not_stated · oversight status: undetermined (2 met, max possible 7)</sub>
 
-### Eligibility section: per spec §5, not on the page yet
+### Eligibility: per spec §5 (v0.6), not on the page yet
 
-Tally: 1 Tier B, 0 Tier C, 1 pending, 4 Tier D
+*Trial is sorted lower in the list. On the card:*
 
-**Tier B: downranked, shown inline**
-
-> **This trial's exclusion criteria include:**  
+> **This trial may not be open to you.** Its exclusion criteria include:  
 > *"pregnancy or design of pregnancy"*  
 > You told us: (not asked). If this doesn't describe your situation, this trial may still be an option.
 
-<sub>concept: compound: pregnancy OR planning pregnancy ('design of pregnancy') · qualifier: persona meets the 'planning pregnancy' part · threshold: None</sub>
+<sub>[review only] B · concept: compound: pregnancy OR planning pregnancy ('design of pregnancy')</sub>
 
-**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**
+*Under "More about this trial" → full exclusion criteria (verbatim, every criterion):*
 
-- *"Patients outside the age of reproduction"* (concept: outside reproductive age (text duplicate of structured age field))
-
-**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):
-
-- *"Patients with negative findings at operative hysteroscopy"*
-- *"Patients refused to share in the study"*
-- *"Patients not available for follow up"*
-- *"Infection"*
+- Patients outside the age of reproduction
+- Patients with negative findings at operative hysteroscopy
+- Patients refused to share in the study
+- Patients not available for follow up
+- Infection
+- pregnancy or design of pregnancy
 

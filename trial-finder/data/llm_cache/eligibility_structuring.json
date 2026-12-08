@@ -130,16 +130,16 @@
       {
         "verbatim": "Extensive scarring along anterior lower abdominal wall (\\>50% of area)",
         "concept": "abdominal surgical scarring",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (no prior surgery) - spec v0.6: Tier D, was B",
         "threshold": ">50% of area",
-        "tier": "B"
+        "tier": "D"
       },
       {
         "verbatim": "Surgical clips in the potential path of the HIFU beam",
         "concept": "prior surgical hardware",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (no prior surgery) - spec v0.6: Tier D, was B",
         "threshold": null,
-        "tier": "B"
+        "tier": "D"
       },
       {
         "verbatim": "MRI contraindicated",
@@ -409,9 +409,9 @@
       {
         "verbatim": "BMI greater than 33kg/m(2)",
         "concept": "BMI",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": ">33 kg/m2",
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "History of a serious adverse reaction to study medication.",
@@ -630,16 +630,16 @@
       {
         "verbatim": "Prior hysterectomy, or",
         "concept": "prior hysterectomy (child of item 0; parent context lost in Stage 2)",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Prior bilateral oophorectomy (unilateral oophorectomy is not exclusionary if regular menstruation is occurring);",
         "concept": "prior bilateral oophorectomy (child of item 0)",
-        "qualifier": "unilateral not exclusionary if still menstruating",
+        "qualifier": "unilateral not exclusionary if still menstruating; ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Females who have undergone a uterine arterial embolization, or endometrial ablation therapy (previous myomectomy is acceptable) for any cause;",
@@ -758,9 +758,9 @@
       {
         "verbatim": "Severe abdominal scarring precluding safe MRgFUS treatment",
         "concept": "abdominal surgical scarring",
-        "qualifier": "severe, precluding safe treatment",
+        "qualifier": "severe, precluding safe treatment; ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Active pelvic infection",
@@ -1181,9 +1181,9 @@
       {
         "verbatim": "BMI higher than 30",
         "concept": "BMI",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": ">30",
-        "tier": "pending"
+        "tier": "D"
       }
     ],
     "NCT03103087": [
@@ -1381,9 +1381,9 @@
       {
         "verbatim": "Patients with visible or suspected scars that are likely to be in the potential HIFU beam path.",
         "concept": "abdominal surgical scarring in beam path",
-        "qualifier": "visible or suspected",
+        "qualifier": "visible or suspected; ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Patients with an IUD or other implants that cannot be removed from the potential HIFU beam path prior to treatment.",
@@ -1402,9 +1402,9 @@
       {
         "verbatim": "Patients with a history of abdominoplasty or liposuction in the potential HIFU beam path.",
         "concept": "prior abdominoplasty or liposuction in beam path (cosmetic surgery)",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Patients who currently use illicit drug(s) or abuse alcohol (defined as regular consumption of \u2265 4 alcoholic drinks per day).",
@@ -1530,25 +1530,25 @@
       {
         "verbatim": "history of caesarean delivery",
         "concept": "prior caesarean delivery (surgery)",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "previous uterine surgery",
         "concept": "prior uterine surgery",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       }
     ],
     "NCT04068766": [
       {
         "verbatim": "history of cervical surgery such as conization or cerclage",
         "concept": "prior cervical surgery (conization, cerclage)",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "inability to perform the paracervical block due to anatomical abnormalities (i.e., very atrophic or small cervix)",
@@ -1676,9 +1676,9 @@
       {
         "verbatim": "Patients with BMI greater than 30 and less than 18.5",
         "concept": "BMI",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": ">30 or <18.5",
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Patients diagnosed with sleep apnea",
@@ -1838,9 +1838,9 @@
       {
         "verbatim": "History of major uterine surgery or myomectomy (excluding hysteroscopic myomectomy)",
         "concept": "prior major uterine surgery or myomectomy",
-        "qualifier": "hysteroscopic myomectomy allowed",
+        "qualifier": "hysteroscopic myomectomy allowed; ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Allergy to misoprostol and lactose",
@@ -1894,9 +1894,9 @@
       {
         "verbatim": "Minors",
         "concept": "age under 18 (text duplicate of structured age field, Tier A)",
-        "qualifier": null,
+        "qualifier": "ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": "<18 years",
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Guardianship, curatorship, deprived of liberty, safeguard of justice",
@@ -1910,9 +1910,9 @@
       {
         "verbatim": "Patients outside the age of reproduction",
         "concept": "outside reproductive age (text duplicate of structured age field)",
-        "qualifier": "'reproductive age' not defined in years",
+        "qualifier": "'reproductive age' not defined in years; ruled out by persona answer (spec v0.6: Tier D)",
         "threshold": null,
-        "tier": "pending"
+        "tier": "D"
       },
       {
         "verbatim": "Patients with negative findings at operative hysteroscopy",
@@ -1951,5 +1951,5 @@
       }
     ]
   },
-  "_comment_review_batch_2026_12_08": "20 additional records (seeded random sample, seed 20261208, from the 456 split-OK records not previously mentioned in any report/doc/script) hand-structured by Claude for a product-owner spot check - still no ANTHROPIC_API_KEY. Same persona. tier='pending' is NOT a spec tier: it marks criteria the persona's answer clearly rules out, which spec sec. 5 has no tier for. See reports/eligibility_review_batch_20.md."
+  "_comment_review_batch_2026_12_08": "20 additional records (seeded random sample, seed 20261208, from the 456 split-OK records not previously mentioned in any report/doc/script) hand-structured by Claude for a product-owner spot check - still no ANTHROPIC_API_KEY. Same persona. Criteria the persona's answer rules out were first marked 'pending' (no spec tier existed); spec v0.6 made them Tier D, and the two such NCT01504308 criteria previously tiered B were corrected to D. See reports/eligibility_review_batch_20.md."
 }

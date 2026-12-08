@@ -30,12 +30,17 @@ INTERVENTION_LABELS = {
     "PROCEDURE": "Procedure", "RADIATION": "Radiation", "GENETIC": "Genetic", "OTHER": "Other",
 }
 CRIT_TEXT = {
-    "private_sponsor": "Run by a private clinic or individual, not a university, hospital, or government agency",
+    "private_sponsor": "Run by an individual, not a company, university, hospital, or government agency",
     "no_fda_regulation": "Not regulated by the FDA",
     "single_site": "Takes place at only one location",
     "no_dmc": "No independent committee watching over participant safety",
     "no_control_group": "Everyone gets the new treatment — nothing to compare it against",
     "unapproved_device": "Uses a device that hasn't been FDA-approved",
+}
+SPONSOR_LABELS = {
+    "INDUSTRY": "A company", "NIH": "A government agency", "FED": "A government agency",
+    "OTHER_GOV": "A government agency", "NETWORK": "A research network",
+    "INDIV": "An individual", "OTHER": "A university, hospital, or other organization",
 }
 TIPS = "[What should I look out for?]"
 
@@ -93,31 +98,35 @@ def card_lines(t):
             out += ["> **What we found:**"] + ["> - " + CRIT_TEXT.get(k, k) for k in met] + [">"]
         fp = o["facts_panel"]
         out += ["> **FDA-regulated:** " + yn(fp["fda_regulated"]) + " · **Safety committee:** " + yn(fp["has_dmc"]) +
-                " · **Sponsor type:** " + (fp["sponsor_class"] or "Not stated") + " · **Locations:** " + str(fp["site_count"])]
+                " · **Sponsor type:** " + SPONSOR_LABELS.get(fp["sponsor_class"], "Not stated") + " · **Locations:** " + str(fp["site_count"])]
     return out
 
 
 def eligibility_lines(criteria):
+    """Spec sec. 5 display rule (v0.6): tiers are internal; the user sees
+    plain notes only. Tier shown here in small print for review only."""
     out = []
-    groups = {k: [c for c in criteria if c["tier"] == k] for k in ("B", "C", "pending", "D")}
-    out += ["Tally: " + ", ".join(f"{len(v)} {('Tier ' + k) if k != 'pending' else 'pending'}" for k, v in groups.items()), ""]
-    for tier, heading in (("B", "Tier B: downranked, shown inline"), ("C", "Tier C: shown, flagged")):
-        if groups[tier]:
-            out += [f"**{heading}**", ""]
-        for c in groups[tier]:
-            ans = answer_for_concept(c["concept"]) or "(not asked)"
-            out += ["> **This trial's exclusion criteria include:**  ",
-                    f'> *"{c["verbatim"]}"*  ',
-                    f"> You told us: {ans}. If this doesn't describe your situation, this trial may still be an option.",
-                    "",
-                    f"<sub>concept: {c['concept']} · qualifier: {c['qualifier']} · threshold: {c['threshold']}</sub>", ""]
-    if groups["pending"]:
-        out += ["**Pending: no spec tier (the persona's answer rules these out). Not shown until the spec decides.**", ""]
-        out += [f'- *"{c["verbatim"]}"* (concept: {c["concept"]})' for c in groups["pending"]] + [""]
-    if groups["D"]:
-        out += ["**Tier D: shown with no special framing** (the spec doesn't say *how* yet; the demo shows only a count):", ""]
-        out += [f'- *"{c["verbatim"]}"*' + (" ⚙️ " + c["concept"] if c["concept"].startswith(("stage-2", "misfiled")) else "")
-                for c in groups["D"]] + [""]
+    groups = {k: [c for c in criteria if c["tier"] == k] for k in ("B", "C", "D")}
+    other = [c for c in criteria if c["tier"] not in groups]
+    assert not other, other
+    if groups["B"]:
+        out += ["*Trial is sorted lower in the list. On the card:*", ""]
+    for c in groups["B"]:
+        ans = answer_for_concept(c["concept"]) or "(not asked)"
+        out += ["> **This trial may not be open to you.** Its exclusion criteria include:  ",
+                f'> *"{c["verbatim"]}"*  ',
+                f"> You told us: {ans}. If this doesn't describe your situation, this trial may still be an option.",
+                "", f"<sub>[review only] B · concept: {c['concept']}</sub>", ""]
+    if groups["C"]:
+        out += ["*No effect on sorting. On the card:*", ""]
+    for c in groups["C"]:
+        out += [f'> **Worth checking:** this trial excludes *"{c["verbatim"]}"*.', "",
+                f"<sub>[review only] C · concept: {c['concept']} · qualifier: {c['qualifier']} · threshold: {c['threshold']}</sub>", ""]
+    if not groups["B"] and not groups["C"]:
+        out += ["*Nothing on the card. No effect on sorting.*", ""]
+    out += ["*Under \"More about this trial\" → full exclusion criteria (verbatim, every criterion):*", ""]
+    out += [f'- {c["verbatim"]}' + (" ⚙️ " + c["concept"] if c["concept"].startswith(("stage-2", "misfiled")) else "")
+            for c in criteria] + [""]
     return out
 
 
@@ -133,7 +142,7 @@ def main(argv):
         out += [f"<sub>Computed but not displayed: burden rank {t['tag3_intervention']['burden_rank']} "
                 f"(sort key only) · cost: {cost} · oversight status: {t['tag5_oversight']['status']} "
                 f"({t['tag5_oversight']['criteria_met_count']} met, max possible {t['tag5_oversight']['max_possible_met']})</sub>", ""]
-        out += ["### Eligibility section: per spec §5, not on the page yet", ""]
+        out += ["### Eligibility: per spec §5 (v0.6), not on the page yet", ""]
         out += eligibility_lines(cache[nct]) if nct in cache else ["_No Stage 3 structuring for this trial._", ""]
     print("\n".join(out))
 

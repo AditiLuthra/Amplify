@@ -257,6 +257,13 @@ details.tips[open] > summary::before { content: "▾ "; }
     PROCEDURE: "Procedure", RADIATION: "Radiation", GENETIC: "Genetic", OTHER: "Other"
   };
 
+  // TAGGING_SPEC_v0.5.md TAG 5 facts panel (v0.6): never show the raw registry code.
+  var SPONSOR_LABELS = {
+    INDUSTRY: "A company", NIH: "A government agency", FED: "A government agency",
+    OTHER_GOV: "A government agency", NETWORK: "A research network",
+    INDIV: "An individual", OTHER: "A university, hospital, or other organization"
+  };
+
   function el(tag, attrs, children) {
     var e = document.createElement(tag);
     if (attrs) for (var k in attrs) {
@@ -356,7 +363,7 @@ details.tips[open] > summary::before { content: "▾ "; }
       if (metKeys.length) {
         var ul = el("ul", {});
         var CRIT_TEXT = {
-          private_sponsor: "Run by a private clinic or individual, not a university, hospital, or government agency",
+          private_sponsor: "Run by an individual, not a company, university, hospital, or government agency",
           no_fda_regulation: "Not regulated by the FDA",
           single_site: "Takes place at only one location",
           no_dmc: "No independent committee watching over participant safety",
@@ -371,7 +378,7 @@ details.tips[open] > summary::before { content: "▾ "; }
       var fg = el("div", { class: "facts-grid" });
       fg.appendChild(el("div", {}, [el("b", {}, [text("FDA-regulated: ")]), text(fp.fda_regulated === null ? "Not stated" : (fp.fda_regulated ? "Yes" : "No"))]));
       fg.appendChild(el("div", {}, [el("b", {}, [text("Safety committee: ")]), text(fp.has_dmc === null ? "Not stated" : (fp.has_dmc ? "Yes" : "No"))]));
-      fg.appendChild(el("div", {}, [el("b", {}, [text("Sponsor type: ")]), text(fp.sponsor_class || "Not stated")]));
+      fg.appendChild(el("div", {}, [el("b", {}, [text("Sponsor type: ")]), text(SPONSOR_LABELS[fp.sponsor_class] || "Not stated")]));
       fg.appendChild(el("div", {}, [el("b", {}, [text("Locations: ")]), text(String(fp.site_count))]));
       body.appendChild(fg);
     }

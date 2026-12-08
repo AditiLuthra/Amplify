@@ -343,21 +343,40 @@ TAG 3 do not apply. Suppress rather than display "Not stated" for all of them.
 
 - FDA-regulated: `isFdaRegulatedDrug` OR `isFdaRegulatedDevice`
 - Independent data monitoring committee: `oversightHasDmc`
-- Sponsor type: `leadSponsor.class`
+- Sponsor type: `leadSponsor.class`, shown in plain words (v0.6), never the
+  raw code:
+
+  | `leadSponsor.class` | Display |
+  |---|---|
+  | `INDUSTRY` | A company |
+  | `NIH`, `FED`, `OTHER_GOV` | A government agency |
+  | `NETWORK` | A research network |
+  | `INDIV` | An individual |
+  | `OTHER` | A university, hospital, or other organization |
+  | `AMBIG`, `UNKNOWN`, missing | Not stated |
+
 - Number of sites: `len(locations)`
 - Has a control group: any arm type in `{ACTIVE_COMPARATOR,
-  PLACEBO_COMPARATOR, SHAM_COMPARATOR, NO_INTERVENTION}`
+  PLACEBO_COMPARATOR, SHAM_COMPARATOR, NO_INTERVENTION}`. **Unknown** when
+  the record has no arm groups or every arm type is missing (v0.6) — missing
+  arm data is not evidence of a single-arm design (P5).
 
 #### The Eight Oversight Criteria (published rubric, per P2)
 
 A trial meets a criterion when:
 
 1. **Participants pay to enroll** — TAG 6 returns `participant_pays` at high confidence
-2. **Sponsor is a private clinic or individual** — `leadSponsor.class` in `{OTHER, INDIV}`
+2. **Sponsor is an individual** — `leadSponsor.class == INDIV`. *(v0.6: was
+   `{OTHER, INDIV}`. `OTHER` is the registry's catch-all and is mostly
+   universities and hospitals — 310/501 uterine-fibroids trials, ~267 with an
+   institutional name — so it flagged the sponsors this criterion meant to
+   trust. Telling a private clinic apart from an institution inside `OTHER`
+   is an open problem: PRD Open question §10.11.)*
 3. **No FDA regulation** — both `isFdaRegulatedDrug` and `isFdaRegulatedDevice` are false
 4. **Single site** — `len(locations) == 1`
 5. **No data monitoring committee** — `oversightHasDmc` is false
-6. **No control group** — no arm type in the control set above
+6. **No control group** — arm types are present and none is in the control
+   set above. Unresolved (not met) when arm data is missing (v0.6).
 7. **Unrelated conditions** — `conditions[]` spans three or more unrelated body systems
 8. **Unapproved device** — `oversightModule.isUnapprovedDevice` is true
 
@@ -370,7 +389,7 @@ Fewer than 4: no label. Facts panel still shows.
 
 **Calibration warning — read before changing the threshold.** Most registered
 trials are small, single-site studies with no FDA phase, sponsored by
-universities, hospitals, and foundations (class `OTHER`). Criteria 2, 3, 4, and
+universities, hospitals, and foundations (class `OTHER`). Criteria 3, 4, and
 6 are each **normal in isolation**. Only the composite carries meaning. Lowering
 the threshold below 4 will flag legitimate academic research and destroy user
 trust.
@@ -486,6 +505,26 @@ entire reason Tier C exists.
 ### Tier D — Unknown (show, no penalty)
 
 Trial references something we never asked about.
+
+**Also Tier D (v0.6): the user's answer rules the criterion out.** E.g. the
+trial excludes "BMI greater than 33" and the user told us 20; or excludes
+"history of caesarean delivery" and the user told us they've had no surgery.
+No penalty and nothing on the card — it only appears in the full criteria
+list.
+
+### Compound criteria (v0.6)
+
+When a criterion joins several conditions with "or":
+
+- The user meets **any** part we asked about → **Tier B** (one met part is
+  enough to exclude).
+- Otherwise, if some parts were never asked → **Tier C**.
+- Otherwise (every part asked, none met) → **Tier D**.
+
+A prior-procedure list counts as "asked" only for the parts the question
+covered: "no prior surgery" covers myomectomy, C-section, hysterectomy; it
+does **not** cover non-surgical procedures (uterine artery embolization,
+endometrial ablation, focused ultrasound), so those parts stay unasked.
 
 ### Display rule
 
@@ -620,7 +659,7 @@ Every tag assignment records spec version and computation date.
 | Version | Date | Change |
 |---|---|---|
 | 0.1 | 2026-08-26 | Initial draft |
-| 0.6 | 2026-12-08 | **§5 display rule: tiers are internal only** (`UI_DECISIONS.md` D6). Tier names never shown; per-tier display defined for A/B/C/D. Tier C note quotes the trial only, so it no longer needs a user answer (fixes the "You told us: (not asked)" string found in `reports/eligibility_review_batch_20.md`). File name kept as v0.5 to avoid breaking references. |
+| 0.6 | 2026-12-08 | **TAG 5:** criterion 2 narrowed to `INDIV` only (was `{OTHER, INDIV}`); criterion 6 and the "has a control group" fact are unknown when arm data is missing; sponsor type shown in plain words. **§5:** criteria the user's answer rules out are Tier D; rule for compound "or" criteria added. **§5 display rule: tiers are internal only** (`UI_DECISIONS.md` D6). Tier names never shown; per-tier display defined for A/B/C/D. Tier C note quotes the trial only, so it no longer needs a user answer (fixes the "You told us: (not asked)" string found in `reports/eligibility_review_batch_20.md`). File name kept as v0.5 to avoid breaking references. |
 | 0.5 | 2026-09-25 | **Reverted the v0.1 "nothing stored" claim in §7 — too strong.** A local-only patient profile (PRD R1b) may persist intake answers in browser storage; the actual Phase 1/2 boundary is transmission (nothing leaves the device), not persistence. Struck through, not deleted, matching this doc's convention for retracted claims. |
 | 0.4 | 2026-09-24 | **Reverted the v0.3 TAG 4 correction — it was itself wrong.** Milestone 1's live fetch of 501 "uterine fibroids" records (`trial-finder/reports/milestone_1_status.md`) found `overallStatus == UNKNOWN` on 97/501 records (19.4%), confirmed on `NCT03134157`. `UNKNOWN` is real, stored, and common — added back to the enum. TAG 4 now checks `overallStatus == UNKNOWN` directly (highest confidence, it's the registry's own determination) with the v0.3 derived-staleness heuristic kept as a supplementary signal for records the registry hasn't relabeled yet, gated on `overallStatus != UNKNOWN`. `UNKNOWN` routes to Excluded Trials with `lastKnownStatus` shown as supporting detail. |
 | 0.3 | 2026-08-26 | **API verified against v2 field reference.** ~~Corrected TAG 4: `overallStatus == UNKNOWN` does not exist in API v2 — staleness now derived from `statusVerifiedDate` + status + completion date.~~ (Reverted in 0.4 — this was wrong.) Added `ENROLLING_BY_INVITATION` handling. Added TAG 4b Expanded Access. Added `isUnapprovedDevice` as 8th oversight criterion. Added `COMBINATION_PRODUCT` to burden ladder. Added `referencesModule`, `centralContacts`, `stdAges`, `geoPoint` to data source table. Added API mechanics section (cursor pagination, fields-parameter casing, `query.patient`, `filter.geo`). |

@@ -53,10 +53,12 @@ implying danger (no warning triangles/red — same neutral visual treatment
 as the rest of the facts panel):
 
 ```
-Sponsored by a private clinic or individual
-  Source: leadSponsor.class = "OTHER"
+Sponsored by an individual
+  Source: leadSponsor.class = "INDIV"
   Why this is checked: university, hospital, and government-sponsored
   trials have institutional oversight a private sponsor doesn't.
+  (Spec v0.6: was "OTHER", which is mostly universities and hospitals —
+  it contradicted the reason above. See PRD Open question 10.11.)
 
 No independent data monitoring committee
   Source: oversightModule.oversightHasDmc = false

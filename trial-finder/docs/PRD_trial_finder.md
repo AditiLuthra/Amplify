@@ -490,6 +490,17 @@ trial. Where did it break down?"* Not *"would you use this?"*
     a published, defensible standard (§5.3's reasoning for why facts-only
     wasn't chosen applies in reverse here too).
 
+11. **Who runs this trial?** (raised 2026-12-08). TAG 5's private-sponsor
+    check meant to catch private clinics running "trials" without an
+    institution behind them. The registry can't express that: its `OTHER`
+    sponsor class holds universities, hospitals and private clinics
+    together, so spec v0.6 narrowed the check to `INDIV` (4/501 trials) and
+    this signal is mostly lost for now. Options: match sponsor names
+    against a list of accredited institutions, or use sponsor track record
+    (already a Phase 2 known gap in the spec). Note individual doctors often
+    register academic trials under their own name as sponsor-investigator,
+    so `INDIV` itself is not a clean "private clinic" signal either.
+
 ---
 
 ## 11. Versioning
