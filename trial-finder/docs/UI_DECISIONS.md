@@ -262,4 +262,4 @@ Openings: Investigate whether (potential treatment/intervention) · Determine wh
 
 **Why important** (the description) is separate from the Goal: why the research matters and why a patient might be interested. The problem patients face today, then what researchers hope, stated as a hope. No study logistics (participant numbers, phase, blinding, control group, study length).
 
-Also: name treatments by what they are, not code/brand names; list at most three parts of a program or sum it up. Implemented in scripts/generate_card_text.py (PROMPT).
+Goal is a broad summary, not every aim: big-picture question and general hoped-for benefit; drop secondary aims, feasibility questions and full outcome lists; ~15-25 words. Model: "Investigate whether taking melatonin can improve sleep and recovery in teenagers undergoing major musculoskeletal surgery." Also: name treatments by what they are, not code/brand names; list at most three parts of a program or sum it up. Implemented in scripts/generate_card_text.py (PROMPT).

@@ -119,8 +119,13 @@ phase, dose schedule, number of sessions) unless the comparison IS the \
 question. Name a treatment by what it is, not its code or brand name \
 (e.g. "stem cell-grown brain cells", not "bemdaneprocel"). When a program has \
 many parts, name at most three, or sum it up ("an at-home therapy program"). \
-If the trial asks both whether something is practical and whether it helps, \
-lead with the main question and keep the sentence short. Do not say why it matters: that belongs in why_important, so the two \
+The goal is a broad summary that helps a patient understand the trial, \
+not a list of everything it tests: give the big-picture question and the \
+general hoped-for benefit, and drop secondary aims, feasibility or \
+practicality questions, and the full list of outcomes. Keeping a general \
+sense and missing details is better than being too detailed. Aim for about \
+15-25 words. Example: "Investigate whether taking melatonin can improve sleep \
+and recovery in teenagers undergoing major musculoskeletal surgery." Do not say why it matters: that belongs in why_important, so the two \
 fields never repeat each other.
 - why_important: one or two sentences: the problem patients face today, then \
 what researchers hope this could change. State the hope as a hope, attributed \
