@@ -8,9 +8,10 @@ category_label, short_title, goal, why_important. Uses leave-one-out
 few-shot: the prompt shows the OTHER fixtures as examples, never the one
 being generated, so the comparison is not just copying.
 
-The category list is still open (D7), so the model may use the labels seen
-in the examples ("Top - Sub" form) or propose a new one; new labels are
-flagged in the report for the owner to judge.
+The category list is fixed (UI_DECISIONS D8): the model picks one of the
+eight categories and, optionally, a subcategory from that category's list
+(Procedure and Supplement take a specific name instead). The report flags
+any subcategory outside the list.
 
 Output: reports/card_text_comparison.md (side by side) and
 data/generated/card_text_fixtures.json (raw).
@@ -33,15 +34,63 @@ OUT_JSON = ROOT / "data/generated/card_text_fixtures.json"
 OUT_MD = ROOT / "reports/card_text_comparison.md"
 MODEL = "claude-opus-5-5"
 
+CATEGORIES = ["Medicine", "Surgery", "Procedure", "Supplement", "Therapy",
+              "Lifestyle", "Diagnostic research", "Observational study"]
+SUBCATEGORIES = {
+    "Medicine": ["Psychedelic", "Vaccine", "Immunotherapy", "Hormone therapy", "Gene therapy",
+                 "Cell therapy", "Stem cell therapy", "Antibiotic", "Antiviral"],
+    "Therapy": ["Physical therapy", "Virtual reality", "Talk therapy", "Occupational therapy",
+                "Brain stimulation", "Acupuncture"],
+    "Lifestyle": ["Nutrition", "Exercise", "Sleep", "Meditation"],
+    "Diagnostic research": ["Blood test", "Genetic testing", "Imaging"],
+}
+FREE_SUB = {"Procedure", "Supplement"}  # specific name, not a fixed list
+
+TAXONOMY = """Pick ONE category by what the patient primarily experiences, even if \
+the trial fits two:
+- Medicine: receiving a medicinal treatment (new or repurposed drug). \
+Subcategory only if one fits: Psychedelic, Vaccine, Immunotherapy, Hormone therapy, \
+Gene therapy, Cell therapy, Stem cell therapy (only when no surgery is involved), \
+Antibiotic, Antiviral. Otherwise null.
+- Surgery: undergoing an operation. Cells or devices implanted by an operation \
+(e.g. stem cells transplanted into the brain) are Surgery, not Medicine. Subcategory null.
+- Procedure: a specific non-surgical medical intervention that does not fit \
+Medicine, Surgery or Therapy (e.g. fecal transplant, IVF, dialysis, plasma \
+exchange, electrical cardioversion, nerve block). Subcategory = the specific \
+procedure name; it is shown on the card in place of the word Procedure.
+- Supplement: subcategory = the recognizable supplement name (e.g. Melatonin).
+- Therapy: therapeutic treatment or structured therapeutic activities. \
+Subcategory only if one fits: Physical therapy, Virtual reality, Talk therapy, \
+Occupational therapy, Brain stimulation, Acupuncture. Otherwise null.
+- Lifestyle: changes to daily life. Subcategory only if one fits: Nutrition, \
+Exercise, Sleep, Meditation. Brain-training games or apps done as daily practice \
+are Lifestyle, not Therapy.
+- Diagnostic research: helping researchers develop or evaluate a medical test or \
+device, with no new insight about the participant (e.g. developing a test for \
+light sensitivity). Subcategory only if one fits: Blood test, Genetic testing, \
+Imaging. If researchers only collect measurements to understand a disease, \
+use Observational study instead.
+- Observational study: researchers follow or measure participants to understand \
+a condition; no treatment is given. Subcategory always null.
+Never force a subcategory; null is better than a poor fit."""
+
+
+def display_label(category, sub):
+    if category == "Procedure" and sub:
+        return sub
+    return f"{category} - {sub}" if sub else category
+
+
 SCHEMA = {
     "type": "object",
     "properties": {
-        "category_label": {"type": "string"},
+        "category": {"type": "string", "enum": CATEGORIES},
+        "subcategory": {"type": ["string", "null"]},
         "short_title": {"type": "string"},
         "goal": {"type": "string"},
         "why_important": {"type": "string"},
     },
-    "required": ["category_label", "short_title", "goal", "why_important"],
+    "required": ["category", "subcategory", "short_title", "goal", "why_important"],
     "additionalProperties": False,
 }
 
@@ -49,10 +98,7 @@ PROMPT = """You write the headline of a clinical trial card for patients \
 browsing trials. Write in plain language a non-specialist understands.
 
 Fields:
-- category_label: what the patient would actually experience, e.g. \
-"Surgery", "Therapy", "Testing", "Observational study", "Supplement - Melatonin", \
-"Lifestyle - Exercise". Use "Top - Sub" when a sub-type helps. Prefer labels \
-from the examples; a new one only if none fits.
+- category, subcategory: see the rules below.
 - short_title: under about 12 words, says what is tested and for whom.
 - goal: one sentence, starting with a verb, on what the trial is trying to find out.
 - why_important: one or two sentences on why it matters to patients. You may \
@@ -60,7 +106,10 @@ state what researchers hope for, but always as a hope, attributed and \
 conditional ("Researchers hope ..."), never as a fact or promise of benefit. \
 Use only facts in the record; do not invent numbers.
 
-Examples written by the product owner:
+{taxonomy}
+
+Examples written by the product owner (their category_label is \
+"Category - Subcategory"):
 {examples}
 
 Trial record (ClinicalTrials.gov, trimmed):
@@ -105,14 +154,21 @@ def generate(client, model, examples, target, study):
         model=model,
         max_tokens=4000,
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
-        messages=[{"role": "user", "content": PROMPT.format(examples=others, record=trim_record(study))}],
+        messages=[{"role": "user", "content": PROMPT.format(taxonomy=TAXONOMY, examples=others, record=trim_record(study))}],
     )
     if resp.stop_reason != "end_turn":
         return None
-    return json.loads(next(b.text for b in resp.content if b.type == "text"))
+    out = json.loads(next(b.text for b in resp.content if b.type == "text"))
+    out["category_label"] = display_label(out["category"], out["subcategory"])
+    return out
 
 
-def write_report(rows, known_labels, model):
+def off_list(gen):
+    sub, cat = gen["subcategory"], gen["category"]
+    return bool(sub) and cat not in FREE_SUB and sub not in SUBCATEGORIES.get(cat, [])
+
+
+def write_report(rows, model):
     lines = [
         "# Generated card text vs. product owner's examples",
         "",
@@ -125,7 +181,7 @@ def write_report(rows, known_labels, model):
         if gen is None:
             lines += ["", "_Generation failed (refusal, cut-off or API error)._", ""]
             continue
-        new = "" if gen["category_label"] in known_labels else " **(new label)**"
+        new = " **(subcategory not on list)**" if off_list(gen) else ""
         lines += ["", "| Field | Owner | Generated |", "|---|---|---|"]
         for f in ("category_label", "short_title", "goal", "why_important"):
             g = gen[f] + (new if f == "category_label" else "")
@@ -147,7 +203,6 @@ def main():
     examples = json.loads(FIXTURES.read_text())["examples"]
     studies = {s["protocolSection"]["identificationModule"]["nctId"]: s
                for s in json.loads(RAW.read_text())["studies"]}
-    known = {e["category_label"] for e in examples if e.get("category_label")}
     rows = []
     for ex in examples[: args.limit]:
         try:
@@ -160,7 +215,7 @@ def main():
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
     OUT_JSON.write_text(json.dumps([{"nct_id": e["nct_id"], "generated": g, "model": args.model}
                                     for e, g in rows], indent=1))
-    write_report(rows, known, args.model)
+    write_report(rows, args.model)
     print(f"wrote {OUT_MD.relative_to(ROOT)} and {OUT_JSON.relative_to(ROOT)}")
 
 

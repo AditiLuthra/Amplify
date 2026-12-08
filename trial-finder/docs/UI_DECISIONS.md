@@ -236,3 +236,20 @@ stay separate from credibility (TAG 5), eligibility and status.
 - Subtitle from `briefTitle` or `officialTitle`.
 
 ---
+
+## D8 — Category list and subcategories (decided 2026-12-08)
+
+Category is chosen by what the patient primarily experiences, even when a trial fits two (stem cells implanted by brain surgery = Surgery).
+
+| Category | Subcategories (only when one fits; never forced) |
+|---|---|
+| Medicine | Psychedelic, Vaccine, Immunotherapy, Hormone therapy, Gene therapy, Cell therapy, Stem cell therapy (only without surgery), Antibiotic, Antiviral. Plain or repurposed drug = just "Medicine". |
+| Surgery | none |
+| Procedure | the specific procedure name (fecal transplant, IVF, dialysis, plasma exchange, cardioversion, nerve block); the card shows that name instead of "Procedure", which stays a backend/filter category |
+| Supplement | the recognizable supplement name (e.g. Melatonin) |
+| Therapy | Physical therapy, Virtual reality, Talk therapy, Occupational therapy, Brain stimulation, Acupuncture |
+| Lifestyle | Nutrition, Exercise, Sleep, Meditation. Brain-training practice counts as Lifestyle, not Therapy. |
+| Diagnostic research | Blood test, Genetic testing, Imaging. Developing/evaluating a test or device with no new insight about the participant. Was "Testing" (renamed: felt strange to patients). |
+| Observational study | none (titles are specific enough; a subcategory would describe study design, not help the patient). Collecting measurements to understand a disease belongs here, not Diagnostic research. |
+
+Implemented in scripts/generate_card_text.py (TAXONOMY). Open: whether to add "Lifestyle - Brain training".
