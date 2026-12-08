@@ -996,3 +996,38 @@ for actually-flagged trials; confirms "More about this trial" still
 renders the full facts panel on a non-flagged (undetermined) card.
 
 ---
+
+## D22 — Bug: "Our Mission" link 404s on the deployed site (Vercel rewrite + relative link)
+
+**Reported:** clicking "Our Mission" on the live Vercel preview said the
+page doesn't exist, even though `web/mission.html` is committed and the
+same link worked fine against the local test server.
+
+**Root cause:** `vercel.json` rewrites `/` to `/web/index.html` -
+Vercel serves `web/index.html`'s content at the root path, but (unlike a
+redirect) the browser's address bar still shows `/`, not
+`/web/index.html`. `index.html`'s "Our Mission" link was a *relative*
+`href="mission.html"`, which resolves against whatever the browser
+currently shows - so from `/` it requests `/mission.html`, a path that
+doesn't exist (the real file is at `/web/mission.html`). This never
+showed up against the local test server, because that server is always
+addressed directly as `http://localhost:PORT/web/index.html` - no
+rewrite, so the browser's visible path already matches the file's real
+location and the same relative link happens to resolve correctly there.
+
+**Fix:** changed all three internal nav links to root-absolute paths -
+`index.html`'s "Our Mission" link to `/web/mission.html`, and
+`mission.html`'s two links back ("← Clinical Trial Finder" and "Start
+searching trials →") to `/web/index.html`. The latter two weren't
+actually broken today (nothing rewrites a path to land on
+`/web/mission.html` the way `/` rewrites to `/web/index.html`), but
+they're the same fragile pattern and cost nothing to fix alongside it.
+
+**Verified:** wrote a small local server that replicates Vercel's exact
+rewrite (serves `web/index.html`'s bytes for a request to `/`, without
+changing the visible path - what a rewrite does and a redirect doesn't),
+then used Playwright to load `/` and click "Our Mission": before the
+fix this 404s on `/mission.html`; after the fix it correctly navigates
+to `/web/mission.html` with a 200.
+
+---

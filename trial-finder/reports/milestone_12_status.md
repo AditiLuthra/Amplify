@@ -79,3 +79,16 @@ client-side JSON pipeline by design.
 - `prefers-reduced-motion: reduce`: content still reaches `in-view` (no
   transform/scale, per the CSS media query), so nothing is gated behind
   motion a visitor has disabled.
+
+## Follow-up fix (2026-12-08): "Our Mission" link 404s on the deployed site
+
+The navigation check above was real but incomplete - it only ever hit the
+local test server directly at `/web/index.html`, never through
+`vercel.json`'s `/` → `/web/index.html` rewrite. On the real deployment,
+the browser's visible path stays `/` while `web/index.html`'s content is
+served there, so the *relative* `href="mission.html"` link resolved
+against `/` (not `/web/`) and 404'd on `/mission.html`. Fixed by making
+all three internal nav links (`index.html`'s link to Mission, and
+`mission.html`'s two links back) root-absolute (`/web/mission.html`,
+`/web/index.html`). See `UI_DECISIONS.md` D22 for the full root cause and
+how it was verified against a server that replicates the rewrite.
