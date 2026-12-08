@@ -233,7 +233,7 @@ stay separate from credibility (TAG 5), eligibility and status.
 **Open, for the spec (TAG 7):**
 - Final category list. Examples use "Supplement", "Therapy" and "Observational study" as top-level labels; see `reports/taxonomy_audit.md` §6.
 - Which category leads when a trial has several (the Parkinson's stem-cell example leads with "Surgery": the patient's experience).
-- Subtitle from `briefTitle` or `officialTitle`.
+- ~~Subtitle from `briefTitle` or `officialTitle`.~~ Decided 2026-12-08: subtitle is the full formal title (`officialTitle`); fall back to `briefTitle` only when officialTitle is missing.
 
 ---
 
@@ -264,4 +264,6 @@ Openings: Investigate whether (potential treatment/intervention) · Determine wh
 
 **Why important** (the description) is separate from the Goal: why the research matters and why a patient might be interested. The problem patients face today, then what researchers hope, stated as a hope. No study logistics (participant numbers, phase, blinding, control group, study length).
 
-Goal is a broad summary, not every aim: big-picture question and general hoped-for benefit; drop secondary aims, feasibility questions and full outcome lists; Revised same day to option A: short and broad, ~10-18 words, what is tried + for whom + general hope (e.g. "Investigate whether virtual reality can help older adults with depression."); owner's fixture goals are the upper limit on detail. Earlier model: "Investigate whether taking melatonin can improve sleep and recovery in teenagers undergoing major musculoskeletal surgery." Also: name treatments by what they are, not code/brand names; list at most three parts of a program or sum it up. Implemented in scripts/generate_card_text.py (PROMPT).
+Goal is a broad summary, not every aim: big-picture question and general hoped-for benefit; drop secondary aims, feasibility questions and full outcome lists; Revised same day to option A: short and broad, ~10-18 words, what is tried + for whom + general hope (e.g. "Investigate whether virtual reality can help older adults with depression."); owner's fixture goals are the upper limit on detail. Earlier model: "Investigate whether taking melatonin can improve sleep and recovery in teenagers undergoing major musculoskeletal surgery." Also: name treatments by what they are, not code/brand names; list at most three parts of a program or sum it up. Short title: when surgery delivers a treatment, say what the treatment is and that it is given during surgery (owner's example: "Gene therapy injected into the brain during surgery for advanced Parkinson's disease").
+
+Implemented in scripts/generate_card_text.py (PROMPT).

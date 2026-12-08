@@ -4,90 +4,90 @@ Model: `claude-opus-5-5`, all 12 owner examples as few-shot. For review; not sho
 
 ## NCT06341452
 
-Registry title: Comparison of Individualized Sodium Management Versus Standard Treatment in Hemodialysis
+Subtitle (official title): Comparison of Individualized Sodium Management Versus Standard Treatment in Hemodialysis
 
 - **Category:** Procedure - Dialysis
-- **Short title:** Personalized sodium control during dialysis for kidney failure
-- **Goal:** Compare dialysis that keeps blood sodium levels steady with standard dialysis to see whether it reduces fluid build-up and complications in people with kidney failure.
-- **Why important:** People on dialysis often gain extra fluid between sessions and can have drops in blood pressure or feel unwell during treatment. Researchers hope that automatically matching the sodium level of the dialysis fluid to each patient could make sessions more stable and comfortable.
+- **Short title:** Personalized salt control during dialysis for people with kidney failure
+- **Goal:** Compare dialysis that automatically keeps blood salt levels steady with standard dialysis to see which better reduces fluid buildup and blood pressure problems in people with kidney failure.
+- **Why important:** People on dialysis often gain extra fluid between sessions and can have drops in blood pressure, cramps or feel unwell during treatment, partly because salt levels shift during dialysis. Researchers hope that tailoring salt removal to each patient could make sessions smoother and help control fluid buildup.
 
 ## NCT07762807
 
-Registry title: Colchicine And Dialysis Patients; a Feasibility Study
+Subtitle (official title): Colchicine And Dialysis Patients; a Feasibility Study
 
 - **Category:** Medicine
-- **Short title:** Low-dose colchicine for people on haemodialysis
-- **Goal:** Evaluate whether people on haemodialysis can safely take low-dose colchicine, an old anti-inflammatory drug, and stay on it.
-- **Why important:** People on dialysis face a high risk of heart attacks and strokes, and the vein connections used for dialysis can narrow and stop working. Colchicine has lowered heart attacks and strokes in other patients but is often avoided in dialysis, so researchers hope this study paves the way for larger trials testing whether it could protect the heart and help these connections last longer.
+- **Short title:** Colchicine, an old anti-inflammatory drug, for people on haemodialysis
+- **Goal:** Evaluate whether people on haemodialysis can safely tolerate and keep taking low-dose colchicine.
+- **Why important:** Colchicine has lowered heart attacks and strokes in other patients, but it is often avoided in people on dialysis, who were left out of earlier trials and already take many medicines. Researchers hope this study shows whether larger trials can test if colchicine protects the heart and helps dialysis access in the arm last longer.
 
 ## NCT01905709
 
-Registry title: Fecal Microbiota Transplantation for C Diff Infection
+Subtitle (official title): Fecal Microbiota Transplantation for the Treatment of Recurrent or Refractory Clostridium Difficile Infection (CDI)
 
-- **Category:** Procedure - Fecal microbiota transplant
-- **Short title:** Stool transplant for repeated or hard-to-treat C. diff gut infection
-- **Goal:** Investigate whether transferring stool from a healthy donor into the bowel can stop C. diff infections from coming back.
-- **Why important:** Clostridium difficile (C. diff) is a gut infection that can keep returning or fail to clear with standard treatment. Researchers hope that healthy donor bacteria can fight off C. diff and keep the infection from coming back.
+- **Category:** Procedure - Fecal transplant
+- **Short title:** Stool transplant from healthy donors for repeated or hard-to-treat C. diff infection
+- **Goal:** Investigate whether a stool transplant from a healthy donor can stop C. diff gut infections from coming back.
+- **Why important:** Clostridium difficile (C. diff) is a gut infection that can keep returning or resist standard treatment, leaving patients repeatedly ill. Researchers hope that restoring healthy gut bacteria with fecal microbiota transplantation (FMT) can fight the infection and keep it from coming back.
 
 ## NCT07470021
 
-Registry title: Preop US-Guided Nerve Blocks for Pain & Recovery After Ankle Arthroscopy
+Subtitle (official title): Effects of Preoperative Ultrasound-Guided Popliteal Sciatic and Saphenous Nerve Blocks on Early Pain and Functional Recovery After Ankle Arthroscopy: A Randomized, Double-Blind, Controlled Trial
 
 - **Category:** Procedure - Nerve block
-- **Short title:** Nerve blocks before ankle keyhole surgery to reduce pain
-- **Goal:** Investigate whether numbing the leg nerves before ankle keyhole surgery can reduce early pain and help recovery.
-- **Why important:** Ankle keyhole (arthroscopic) surgery is often done as a same-day procedure but can cause significant pain in the first day, and many patients rely on opioid painkillers. Researchers hope that an ultrasound-guided nerve block given before surgery could ease this early pain without slowing patients' return to walking.
+- **Short title:** Numbing nerve injections before ankle keyhole surgery to ease pain afterward
+- **Goal:** Investigate whether numbing nerve injections in the leg before ankle keyhole surgery can reduce early pain and help recovery.
+- **Why important:** Ankle keyhole surgery is often done as a same-day procedure, but many patients have significant pain in the first day afterward and often need opioid painkillers. Researchers hope that blocking the leg nerves before surgery could ease this early pain while still allowing patients to move and walk well.
 
 ## NCT07413315
 
-Registry title: Benefits of a Renal Rehabilitation Program Adapted to Uremic Patients on Daily Hemodialysis at Low Dialysate Flow Rate.
+Subtitle (official title): Benefits of a Renal Rehabilitation Program Adapted to Uremic Patients on Daily Hemodialysis at Low Dialysate Flow Rate.
 
 - **Category:** Procedure - Dialysis
-- **Short title:** Daily gentler dialysis to boost rehabilitation for people with kidney failure
-- **Goal:** Investigate whether shorter, daily dialysis sessions can help people with kidney failure regain muscle strength during rehabilitation.
-- **Why important:** Many people on dialysis lose muscle mass and strength, which raises their risk of falls, fractures and loss of independence, and standard dialysis sessions leave little time or energy for rehabilitation. Researchers hope that more frequent, better-tolerated dialysis could make rehabilitation programs work better after a hospital stay.
+- **Short title:** Short daily dialysis to boost rehabilitation for kidney patients after a hospital stay
+- **Goal:** Determine whether short daily low-flow dialysis sessions can help people on dialysis get more out of a rehabilitation program.
+- **Why important:** Muscle loss and weakness are common in people on dialysis and are linked to falls, poorer quality of life and higher risk of death, while standard long dialysis sessions leave little time or energy for rehabilitation. Researchers hope that shorter, better-tolerated daily sessions could make rehabilitation more effective without reducing how well dialysis works.
 
 ## NCT06137664
 
-Registry title: Study of Trivalent and Bivalent (Types 1 & 2) Novel Oral Poliomyelitis Vaccines
+Subtitle (official title): A Phase 1/2, Randomized, Observer-Blind, Active-Controlled, Age De-escalation, Dose Combination Ranging Study to Assess the Safety and Immunogenicity of Co-administered Novel Live Attenuated Trivalent Oral Poliomyelitis Vaccine in Healthy Adults, Young Children, and Neonates and Co-administered Novel Live Attenuated Monovalent Oral Poliomyelitis Vaccines 1 and 2 in Neonates in Bangladesh
 
 - **Category:** Medicine - Vaccine
-- **Short title:** New oral polio vaccines for adults, young children and newborns
-- **Goal:** Evaluate whether new combined polio vaccines given by mouth are safe and help newborns build protection against polio.
-- **Why important:** Older oral polio vaccines use weakened virus that can, in rare cases, change and cause polio outbreaks, which slows efforts to end the disease. Researchers hope these newer, more stable vaccines could protect against several types of polio at once while lowering this risk.
+- **Short title:** New oral polio vaccines tested in healthy adults, young children and newborns
+- **Goal:** Evaluate whether new oral polio vaccines covering several polio types are safe and build protection in healthy people, especially newborns.
+- **Why important:** Older oral polio vaccines use weakened live virus that can, in rare cases, change and cause polio outbreaks, which makes wiping out the disease harder. Researchers hope these newer, more stable vaccines could protect children against several polio types while lowering that risk.
 
 ## NCT06844214
 
-Registry title: A Study to Investigate the Safety, Tolerability, and Efficacy of SAR446268, an Adeno-associated Viral Vector-mediated Gene Therapy in Participants Aged 10 to 55 Years of Age With Non-congenital Myotonic Dystrophy Type 1
+Subtitle (official title): A Phase 1/Phase 2 Open-label Single Arm Study With Dose Escalation (Part A), and Dose Expansion (Part B) Parts to Evaluate the Safety, Tolerability, and Efficacy of SAR446268, an Adeno-associated Viral Vector-mediated Gene Therapy in Participants 10 to 55 Years Old With Non-congenital Myotonic Dystrophy Type 1
 
 - **Category:** Medicine - Gene therapy
-- **Short title:** Gene therapy infusion for people with myotonic dystrophy type 1
-- **Goal:** Evaluate whether a one-time gene therapy infusion is safe and can lower a harmful gene's activity in people with myotonic dystrophy type 1.
-- **Why important:** Myotonic dystrophy type 1 is caused by a faulty gene that damages muscles over time, and current care mainly manages symptoms. Researchers hope that quieting this faulty gene with a single treatment could protect muscle function and target the root cause of the disease.
+- **Short title:** One-time gene therapy infusion for myotonic dystrophy type 1
+- **Goal:** Evaluate whether a one-time gene therapy given through a vein is safe and can lower a harmful gene's activity in muscles of people with myotonic dystrophy type 1.
+- **Why important:** Myotonic dystrophy type 1 is caused by a faulty gene that damages muscles, and current care can only manage symptoms. Researchers hope that quieting this gene with a single treatment could one day improve muscle function and slow the disease.
 
 ## NCT07371338
 
-Registry title: Phase 1 Clinical Trial to Evaluate the Safety, Efficacy, and Pharmacokinetics of IPS101A in Parkinson's Disease Patients
+Subtitle (official title): Dose-Escalation, Single-Center, Open-label Phase 1 Clinical Trial to Evaluate the Safety, Efficacy, and Pharmacokinetics of Adeno-associated Virus(AAV) Gene Therapy Product IPS101A in Parkinson's Disease Patients With Hoehn-Yahr Stage 4-5, Diagnosed in More Than 10 Years and Uncontrolled by All Available Monotherapy or Combination Therapy
 
 - **Category:** Surgery - Gene therapy
-- **Short title:** Gene therapy injected into the brain for advanced Parkinson's disease
-- **Goal:** Evaluate whether a gene therapy injected directly into the brain is safe and may help people with advanced Parkinson's disease.
-- **Why important:** People with advanced Parkinson's disease often find their symptoms are no longer controlled by any available medicines, leaving them with severe disability. Researchers hope that delivering gene therapy to the brain area affected by the disease could one day offer a new option when other treatments have stopped working.
+- **Short title:** Gene therapy injected into the brain during surgery for advanced Parkinson's disease
+- **Goal:** Evaluate whether a gene therapy injected into the brain is safe and may improve symptoms in people with advanced Parkinson's disease.
+- **Why important:** People with advanced Parkinson's disease often have severe disability that no longer responds to available medicines, leaving few remaining options. Researchers hope that delivering a gene therapy directly to the affected part of the brain could one day offer a new way to treat the disease when other treatments have stopped working.
 
 ## NCT07369648
 
-Registry title: Repetitive Transcranial Magnetic Stimulation for Motor Recovery After Ischemic Stroke (rTMS-MOTOR)
+Subtitle (official title): Effects of Repetitive Transcranial Magnetic Stimulation Combined With Motor Rehabilitation on Motor and Functional Outcomes in Patients With Ischemic Stroke: A Randomized Sham-Controlled Trial
 
 - **Category:** Procedure - Transcranial magnetic stimulation (TMS)
-- **Short title:** Magnetic brain stimulation with rehab to restore movement after stroke
-- **Goal:** Investigate whether adding repetitive transcranial magnetic stimulation (rTMS) to standard rehabilitation can improve arm and leg movement after a stroke.
-- **Why important:** Many stroke survivors are left with weakness on one side of the body that limits daily activities, and rehabilitation alone does not always restore movement. Researchers hope that gently stimulating the brain with magnets could help it respond better to rehabilitation and support a fuller recovery.
+- **Short title:** Magnetic brain stimulation added to rehab to restore movement after stroke
+- **Goal:** Investigate whether repetitive transcranial magnetic stimulation (rTMS) added to rehabilitation can improve arm and leg movement after a stroke.
+- **Why important:** Many stroke survivors are left with lasting weakness on one side of the body, and rehabilitation alone does not always restore movement. Researchers hope that gently stimulating the brain with magnetic pulses before rehab sessions could help the brain recover and lead to better movement, independence and quality of life.
 
 ## NCT06829238
 
-Registry title: Assessment of Metformin for Restoration of Immune Homeostasis in HIV+ and HIV- Individuals With a History of Injection Drug Use
+Subtitle (official title): Assessment of Metformin for Restoration of Immune Homeostasis in HIV+ and HIV- Individuals With a History of Injection Drug Use (MET-IH)
 
 - **Category:** Medicine
-- **Short title:** Metformin to calm inflammation in people who have injected drugs
-- **Goal:** Investigate whether the diabetes drug metformin can reduce inflammation and improve immune function in people who have injected drugs, with or without HIV.
-- **Why important:** People who have injected drugs, especially those living with HIV, often have ongoing inflammation and a weakened immune system, which can raise the risk of illness and weaken responses to vaccines. Researchers hope a widely available, inexpensive medicine could help restore healthier immune function in this group.
+- **Short title:** Diabetes drug metformin to calm inflammation in people who have injected drugs
+- **Goal:** Investigate whether metformin, a common diabetes drug, can reduce inflammation and strengthen the immune system in people who have injected drugs, with or without HIV.
+- **Why important:** People with a history of injection drug use, especially those living with HIV, often have ongoing inflammation and a weakened immune system, which can raise their risk of illness and make vaccines work less well. Researchers hope a widely available, inexpensive medicine could help restore healthier immune function and improve how well the body responds to vaccines.

@@ -109,7 +109,10 @@ browsing trials. Write in plain language a non-specialist understands.
 
 Fields:
 - category, subcategory: see the rules below.
-- short_title: under about 12 words, says what is tested and for whom.
+- short_title: under about 14 words, says what is tested and for whom. When \
+surgery delivers a treatment, say what the treatment is and that it is given \
+during surgery, e.g. "Gene therapy injected into the brain during surgery for \
+advanced Parkinson's disease".
 - goal: usually one plain sentence, two only if needed for clarity, saying \
 exactly what researchers are trying to determine. After reading it, an ordinary \
 patient should know: (1) what treatment, intervention, program or research \
@@ -276,8 +279,9 @@ def run_unseen(client, model, examples, ncts):
         study = fetch_study(nct)
         gen = generate(client, model, examples, {"nct_id": None}, study)
         print(f"{nct}: {'ok' if gen else 'FAILED'}")
-        title = study["protocolSection"]["identificationModule"]["briefTitle"]
-        lines += [f"## {nct}", "", f"Registry title: {title}", ""]
+        ident = study["protocolSection"]["identificationModule"]
+        title = ident.get("officialTitle") or ident["briefTitle"]
+        lines += [f"## {nct}", "", f"Subtitle (official title): {title}", ""]
         if not gen:
             lines += ["_Generation failed._", ""]
             continue
