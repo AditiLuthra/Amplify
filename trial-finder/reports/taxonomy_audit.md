@@ -65,3 +65,23 @@ TAG 3 Layer C (burden) overlaps with "Surgery & Medical Procedures" and with imp
 4. **Dimension C** from registry intervention terms, then AI for the rest once a key exists.
 5. **Search:** condition search first, then plain-English parsing.
 6. **Following and newsletters:** after the Phase 2 privacy decision.
+
+## 6. What the seven categories miss (from real trials)
+
+These come from reading the intervention names in the fibroids and ALS corpora, focusing on the types the registry files as `OTHER`, `BEHAVIORAL`, `DIETARY_SUPPLEMENT`, `RADIATION` and `GENETIC`, plus `primaryPurpose`. Each gap is something real trials test that has no obvious home.
+
+| Gap | Real examples | Options |
+|---|---|---|
+| **Rehabilitation & therapies** (physio, speech, occupational) | ALS speech-motor studies, "Clear Speech", treadmill exercise for function | New category, or widen Lifestyle. Today "rehabilitation" sits awkwardly under Surgery. |
+| **Palliative, end-of-life & advance care planning** | "Palliative Care consultation", "Respecting Choices", "Five Wishes Form" | New category ("Comfort & care planning"). Not psychological therapy. |
+| **Caregiver & family support** | "Resilient Together ALS", virtual peer-to-peer support | New category, or a tag under Psychological. These trials often enroll the *caregiver*, not the patient. |
+| **Decision support & patient education** | "Uterine Fibroid Option Grid", educational videos, iPad counseling | New category ("Information & decision support"). |
+| **Pain relief & anesthesia around surgery** | TAP block, spinal vs general anesthesia, misoprostol before myomectomy | A sub-tag of Surgery ("Recovery & pain relief"). Patients see these as easing surgery, not as surgery. |
+| **Nutrition support & supplements** | Jevity, Calogen, high-calorie diets in ALS, EGCG/green tea, vitamin D, probiotics | Decide: supplements go under Lifestyle or Medicine? Medical nutrition (tube feeds) is neither "wellness" nor a drug. |
+| **Complementary / integrative medicine** | "Holistic Medicine", self-hypnosis, acupuncture, herbal products | New category, or tags under Lifestyle. Sensitive: needs neutral wording. |
+| **Radiation therapy** | None in these two conditions (the `RADIATION` entries here are PET imaging and infrared heat), but core in cancer | Add under Medicine or Surgery & Procedures before adding a cancer condition. |
+| **Care delivery & health services** | Nurse respiratory coaching, telehealth models (`HEALTH_SERVICES_RESEARCH`: 16) | New category ("How care is delivered"), or leave untagged. |
+| **Basic science / mechanism studies** | `BASIC_SCIENCE`: 33. Biopsies, tear samples and corneal exams done only for research | Not Observational (something is done to you) and not Testing (no diagnosis for you). Maybe "Research procedures (no treatment)". |
+| **Expanded access** (14 in ALS) | Single-patient access to an unapproved drug | Not a trial category. It already has TAG 4b and PRD open question 10.6. Keep it separate. |
+
+**Pipeline note, not a category:** `Placebo`, `Sham stimulation`, `Saline`, `Diluent` and `Standard of care` appear as interventions. They must be ignored when assigning categories, or every placebo-controlled drug trial also gets tagged with whatever "Placebo" maps to.
