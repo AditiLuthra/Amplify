@@ -1,6 +1,6 @@
 # PRD — Clinical Trial Finder
 
-**Version:** 0.9
+**Version:** 0.14
 **Owner:** Aditi Luthra (Product)
 **Status:** Draft — pre-validation
 **Related:** `TAGGING_SPEC_v0.5.md` (implementation detail)
@@ -247,6 +247,15 @@ High-level only. Implementation detail in `TAGGING_SPEC_v0.5.md`.
 **R1. Structured intake.** Let the user describe disease and current condition
 in enough detail to sort results — progressive questions in a side panel,
 ordered by how much each narrows the set. Directly addresses Problem §1.1.
+**Partially built:** the Tier A fields (age, sex, healthy-volunteer status)
+have a real intake panel as of `UI_DECISIONS.md` D6. Condition selection is
+also partially built (D8): a fixed picker between pre-tagged conditions
+(uterine fibroids, endometriosis), each really fetched and tagged, not
+free-text search — that still needs a server (Phase 2) to fetch and tag a
+condition on demand. The Tier B/C free-text fields (prior surgery,
+fertility intent, anemia severity) remain unbuilt; they have nothing to
+feed yet (Tiers B/C aren't wired into the UI — Milestone 7's Stage 3
+structuring only covers 10/501 records).
 
 **R1b. Local patient profile (optional).** Let a user who wants to save
 themselves re-answering save their intake answers as a profile. **Local-only**
@@ -257,7 +266,10 @@ architecture decision is needed for data that never leaves the browser. Feeds
 straight back into R1's intake and the Tier A/B/C exclusion evaluation so
 repeat visits and new searches don't start from zero. Tell the user plainly
 that clearing browser data or switching devices loses it — no silent
-assumption of durability it doesn't have.
+assumption of durability it doesn't have. **Built** (`UI_DECISIONS.md` D6):
+`localStorage`-only, Tier A fields only, live-reevaluated client-side
+against `tag_trials.py`'s new `eligibility_raw` field rather than a
+pipeline-baked result.
 
 **R2. Plain-language tag display.** Phase, placebo exposure, intervention
 category with explanation, cost status, freshness. Phase and placebo render
@@ -267,7 +279,11 @@ adjacent. Every tag written for a reader without clinical training.
 readable items with qualifiers preserved. Addresses Problem §1.2.
 
 **R4. Sorting and filtering** on burden, placebo probability, cost, oversight,
-and recency. Addresses Problem §1.3.
+and recency. Addresses Problem §1.3. **Built**, minus cost
+(`UI_DECISIONS.md` D10): burden/evidence as sort toggles (Milestone 6),
+placebo/oversight/recency as filter checkboxes. No cost filter yet —
+`tag6_cost.status` is "not_stated" on every record in both corpora, so a
+cost filter would be a control that can never do anything.
 
 **R5. Oversight rubric.** Seven published criteria; label at ≥4 with the
 specific criteria met.
@@ -283,11 +299,18 @@ a condition and how far along it is, independent of whether the user is
 currently seeking a trial. Serves G6.
 
 **R9. Shortlist and export.** Save trials; export a physician-ready file. Serves
-G1 and G2.
+G1 and G2. **Built** (`UI_DECISIONS.md` D7): `localStorage`-only save list,
+export as a standalone static HTML file (no app logic embedded) so it's a
+real document to hand a clinician, not an export of our interface.
 
 **R10. Contact templates.** Serves G3. Two templates, generated per trial and
 prefilled with the trial's identifiers and contact address from
 `contactsLocationsModule` (`centralContacts[]`, then `locations[].contacts[]`).
+**Built** (`UI_DECISIONS.md` D9): a `mailto:` link plus a copy-to-clipboard
+button, both opening/populating an email the visitor sends themselves —
+never sent by this product. Both triggers for Template B implemented and
+verified against real records, including the case where both templates
+show together.
 
 *Template A — Am I a fit?* For recruiting trials. Asks whether the study is
 enrolling, what the main eligibility requirements are, where and how often
@@ -497,6 +520,20 @@ trial. Where did it break down?"* Not *"would you use this?"*
 | Version | Date | Change |
 |---|---|---|
 | 0.1 | 2026-08-26 | Initial draft |
+| 0.23 | 2026-12-08 | Bug fix: "Our Mission" 404'd on the deployed site. `vercel.json` rewrites `/` to `/web/index.html` without changing the browser's visible path, so the relative `href="mission.html"` link resolved against `/` instead of `/web/` and hit a path that doesn't exist. Never caught locally, since the local test server is always addressed directly at `/web/index.html` (no rewrite involved). Fixed by making all three internal nav links root-absolute. See `UI_DECISIONS.md` D22. |
+| 0.22 | 2026-12-08 | Card facts cleanup: the placebo-exposure sentence (TAG 2) no longer forced into pill styling — it's plain text now, since one real case runs 109 characters and pill chrome made cards read as oversized bubbles; phase and intervention-category stay as real pills. Dropped the "undetermined" oversight note (TAG 5) from the card preview — it showed on 84% of the uterine fibroids corpus by design (the rubric's asymmetric logic can almost never confirm "not_flagged"), which made it noise rather than signal. "Flagged" is unchanged and still shows on the card; underlying facts are still always available in "More about this trial." Pulling the undetermined note isn't permanent — revisit once there's been more work on flagging the right trials in yellow specifically. See `UI_DECISIONS.md` D21. |
+| 0.21 | 2026-12-08 | Three follow-ups to v0.20's structured summaries: merged Goal + why-it-matters into one consistent-size paragraph (card was hard to read with four competing type treatments); added a `SYSTEM_PROMPT` rule so a trial comparing a non-invasive option against actual surgery (e.g. focused ultrasound vs. myomectomy) states that explicitly in subcategory/patient_title instead of defaulting to a bare "Surgery" label that could cause a patient to skip it; removed the per-card "AI" badge entirely (badging every card when every card is AI-generated is just noise) — a one-time explanation elsewhere is deferred, not built this pass. See `UI_DECISIONS.md` D20. |
+| 0.20 | 2026-12-08 | `ai_summary` restructured from a single paragraph to `{category, subcategory, patient_title, goal, why_important, significance}`, per "Product Brief V2"'s 7-category patient-experience taxonomy and 12 reference examples. Card heading becomes "Category — Subcategory: patient title" (the reference examples' own format); official title moves to a subtitle line; Goal and "why it matters" render as separate lines. Structured-output JSON schema used for generation instead of free-text parsing. See `UI_DECISIONS.md` D19 and `reports/milestone_13_status.md`. Also folds in two untracked fixes from the prior session: D17 (AI summary replaces the verbatim snippet instead of stacking above it) and D18 (prompt tightened to a 4th-5th grade reading level). |
+| 0.19 | 2026-12-07 | New `web/mission.html`: a standalone, scroll-driven "Our Mission" page (not part of the trial data product) built from a separate Master Product/Design brief's Part IV. Explicitly narrow scope, confirmed with the product owner first: this page only, not the same brief's much larger account/Premium/Research Portal/Appointment Booking architecture, which needs its own backend/auth/payments decision before any of it is built. See `UI_DECISIONS.md` D16. |
+| 0.18 | 2026-12-04 | Removed the oversight rubric's "private sponsor" criterion (`leadSponsor.class in {OTHER, INDIV}`) - checked against real sponsor names and found it scored major academic medical centers (UCSF, Brigham and Women's, Cleveland Clinic) the same as an actual solo-operator clinic, since the registry has no distinct "academic institution" class. It was driving 91-93% of all flagged trials and was solely responsible for roughly half. Rubric is now 7 criteria (was 8), same absolute threshold of 4 - removing a false-positive-prone input can only reduce flags, never add new ones. `sponsor_class` stays visible in the facts panel, just unscored. See `UI_DECISIONS.md` D15 and `reports/milestone_11_status.md`. |
+| 0.17 | 2026-12-04 | New `scripts/summarize_trials.py`: AI plain-language title/description rewrites, cached by a hash of each trial's own source text rather than a calendar schedule, so an unchanged trial is summarized exactly once, ever. Merges into `data/tagged/<slug>.json` as `ai_summary` (null until generated); `web/index.html` renders it with a visible "AI" badge above the existing verbatim snippet, never replacing it. API key lives only where the script runs, never shipped to the browser. See `UI_DECISIONS.md` D14. |
+| 0.16 | 2026-10-23 | Completed-with-results trials no longer mixed into the main recruiting list - split into their own collapsed-by-default drawer ("Completed trials"), opened via the drawer itself or the existing strip stat (now a button). Main list, sorting, and the "Hide:" filters all operate on the recruiting-shaped set only. No TAG4 classification change - this was a rendering fix, not a tagging one. See `UI_DECISIONS.md` D13. |
+| 0.15 | 2026-10-23 | Intake panel extended with 11 exclusion-concern checkboxes (pregnancy, diabetes, cancer, prior surgery, kidney/liver/heart disease, allergy, breastfeeding, bleeding disorder, psychiatric condition), chosen from real frequency data in Milestone 7's atomized eligibility corpus rather than guessed. New `exclusion_keyword_flags` field (reusing `parse_eligibility`'s split/atomize, not full Tier B/C structuring) surfaces a "Worth asking about" note directly on the collapsed card when a saved concern matches a trial's exclusion text - never hides the trial, per `TAGGING_SPEC_v0.5.md` §5.2. Intro paragraph removed from the UI (redundant with the existing disclaimer). See `UI_DECISIONS.md` D12. |
+| 0.14 | 2026-10-23 | R4 built, minus cost: filter checkboxes for placebo risk, oversight flag, and record staleness (2+ years). No cost filter - `tag6_cost.status` is "not_stated" on every record in both corpora, so it would be a non-functional control. Real finding surfaced while building it: 73.7% of the uterine fibroids corpus (369/501) is `record_out_of_date`. See `UI_DECISIONS.md` D10. |
+| 0.13 | 2026-10-23 | R10 built: contact templates (Template A "Am I a fit?", Template B "Keep me posted", both triggers) as a `mailto:` link plus copy-to-clipboard - never sent by this product. `tag_trials.py` resolves a real contact per trial (143/501 uterine fibroids records), with the spec's own fallback when none exists. See `UI_DECISIONS.md` D9. |
+| 0.12 | 2026-10-23 | R1 partially built: a fixed condition picker (uterine fibroids, endometriosis) replaces the single hardcoded page - each condition really fetched and tagged, not free-text search (that needs Phase 2). R9's shortlist/export changed to store full trial snapshots instead of bare NCT IDs so a save survives switching conditions. See `UI_DECISIONS.md` D8. Also surfaced a real finding worth tracking: endometriosis's TAG 5 flagged rate (50.4%) is nearly double uterine fibroids' (27.5%) - the Milestone 4 baseline may not generalize across conditions. |
+| 0.11 | 2026-10-23 | R9 built: shortlist (save/unsave per trial) and export (standalone HTML file, no app logic) - `localStorage`-only, same storage model as R1b. Also resolved `oversight_flag_brief.md`'s last open question (the confirm step before saving a flagged trial), which had been explicitly blocked on R9 not existing. See `UI_DECISIONS.md` D7. |
+| 0.10 | 2026-10-23 | R1/R1b partially built: a real intake panel (age, sex, healthy-volunteer status) replaces the hardcoded example patient for Tier A exclusion, stored `localStorage`-only and re-evaluated live in the browser. See `UI_DECISIONS.md` D6. Condition search and the Tier B/C free-text intake fields remain unbuilt. |
 | 0.9 | 2026-10-20 | Added R11: "common signs of a predatory trial" tips content, linked from the oversight panel (`UI_DECISIONS.md` D5) rather than a standalone page. Raised after confirming the FDA has no usable structured/searchable warning-letter data to join against trial sponsors (Open question 10.10's investigation) — this covers the same gap (a legitimate-looking trial testing an unvalidated therapy) with static, citable patient guidance instead. |
 | 0.8 | 2026-10-20 | Added Open question §10.10: community-sourced sponsor/trial flagging, raised after Milestone 7's TAG 6 found zero real cost-language hits on the corpus (undisclosed cost may only ever surface via patient report). Parked, not scoped — needs the same anti-gaming/liability, Phase-2-shared-state, and condition-sensitivity review as G8/G9 before any design work. |
 | 0.7 | 2026-10-20 | Reaffirmed Non-goal §4.2 ("we do not rank trials by likelihood of benefit") after it was requested directly during Milestone 6 UI work — declined for the reasons already in §5.3 and the spec's results-framing rule; built an evidence-level sort (phase progression + results-posted status) instead. See `UI_DECISIONS.md` D4. |

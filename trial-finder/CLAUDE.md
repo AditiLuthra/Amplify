@@ -19,8 +19,13 @@ then implement. A spec that drifts from the code is worse than no spec.
 **Do not simplify safety rules without asking.** Several rules look
 over-engineered and are not:
 
-- The oversight rubric threshold is **4 of 8**. Lowering it flags ordinary
-  academic research. Do not "simplify" it into a weighted score.
+- The oversight rubric threshold is **4 of 7** (was 4 of 8 until Milestone
+  11 removed the "private sponsor" criterion — `leadSponsor.class` had no
+  way to tell a solo operator from a major university or hospital, and
+  mislabeling the latter was driving most flags; see
+  `TAGGING_SPEC_v0.5.md` TAG 5 and `reports/milestone_11_status.md`).
+  Lowering the threshold flags ordinary academic research. Do not
+  "simplify" it into a weighted score.
 - Text-derived exclusions **downrank, never hide**. Only structured-field
   mismatches (age, sex, healthy-volunteer status) may remove a trial from the
   main list.

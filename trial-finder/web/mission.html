@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Mission — Clinical Trial Finder</title>
+<meta name="description" content="Why we're building a patient-first clinical trial discovery platform.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700;900&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Scroll-driven editorial "manifesto" page (Part IV of the product brief).
+   Content lives in the CHAPTERS array at the bottom of this file, separate
+   from the reveal/animation mechanics - the brief asks for this explicitly
+   ("keep all content easily configurable and independent of the animation
+   architecture") since the copy is still being edited.
+
+   Same design tokens as web/index.html (Literata/Atkinson Hyperlegible,
+   the warm-cream/forest-green palette) for cross-page consistency, per the
+   brief's "maintain visual consistency... Mission page can be expressive."
+   Everything below this line is this page's own expressive layer. */
+
+:root {
+  --bg: #f6f3ee;
+  --surface: #ffffff;
+  --ink: #26322f;
+  --muted: #647069;
+  --line: #e4ded3;
+  --accent: #2f6e63;
+  --accent-soft: #e4efec;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1b2321; --surface: #222b28; --ink: #eef1ef; --muted: #9aa8a2;
+    --line: #333f3b; --accent: #5fc2ac; --accent-soft: #233531;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1b2321; --surface: #222b28; --ink: #eef1ef; --muted: #9aa8a2;
+  --line: #333f3b; --accent: #5fc2ac; --accent-soft: #233531;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font: 18px/1.6 "Atkinson Hyperlegible", system-ui, -apple-system, sans-serif;
+  transition: background-color 0.8s ease;
+  overflow-x: hidden;
+}
+
+/* Quiet way back - no built-out nav bar for pages that don't exist yet. */
+.home-link {
+  position: fixed; top: 20px; left: 20px; z-index: 50;
+  font: 700 0.95rem "Literata", Georgia, serif; color: var(--ink);
+  text-decoration: none; opacity: 0.85; mix-blend-mode: normal;
+}
+.home-link:hover { opacity: 1; }
+
+/* Thin scroll progress rail - understated, Linear-style, not a gimmick. */
+.progress-rail {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: var(--accent); z-index: 60; transition: width 0.1s linear;
+}
+
+main { position: relative; }
+
+.chapter {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  padding: 120px 24px;
+  position: relative;
+}
+.chapter-inner {
+  max-width: 760px; width: 100%;
+  opacity: 0; transform: translateY(28px) scale(0.985);
+  transition: opacity 1s cubic-bezier(.16,.8,.3,1), transform 1.1s cubic-bezier(.16,.8,.3,1);
+}
+.chapter.in-view .chapter-inner { opacity: 1; transform: translateY(0) scale(1); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .chapter-inner { transition: opacity 0.4s ease; transform: none !important; }
+  .chapter.in-view .chapter-inner { transform: none; }
+}
+
+.kicker {
+  font: 700 0.78rem "Atkinson Hyperlegible", sans-serif; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--muted); margin: 0 0 18px;
+}
+
+.headline {
+  font: 700 clamp(2.1rem, 6vw, 4.2rem) "Literata", Georgia, serif;
+  line-height: 1.12; margin: 0 0 20px; text-wrap: balance;
+}
+.headline.huge { font-size: clamp(2.6rem, 9vw, 6.5rem); }
+
+.body-copy {
+  font-size: clamp(1.05rem, 2vw, 1.3rem); line-height: 1.65; color: var(--ink);
+  margin: 0 0 16px;
+}
+.body-copy.muted { color: var(--muted); }
+
+/* Animated underline beneath an emphasized phrase - draws left to right the
+   moment its chapter enters view, via scaleX, not a layout-shifting width
+   animation. */
+.emphasis {
+  position: relative; display: inline-block; font-weight: 700; color: var(--accent);
+}
+.emphasis::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -0.06em; height: 0.09em;
+  background: var(--accent); transform: scaleX(0); transform-origin: left;
+  transition: transform 1s cubic-bezier(.16,.8,.3,1) 0.3s;
+}
+.chapter.in-view .emphasis::after { transform: scaleX(1); }
+
+.fragment-list { list-style: none; margin: 24px 0; padding: 0; }
+.fragment-list li {
+  font: 600 clamp(1.1rem, 2.4vw, 1.55rem) "Literata", Georgia, serif;
+  padding: 10px 0; border-bottom: 1px solid var(--line);
+  opacity: 0; transform: translateX(-12px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.chapter.in-view .fragment-list li { opacity: 1; transform: translateX(0); }
+.fragment-list li:nth-child(1) { transition-delay: 0.15s; }
+.fragment-list li:nth-child(2) { transition-delay: 0.3s; }
+.fragment-list li:nth-child(3) { transition-delay: 0.45s; }
+.fragment-list li:nth-child(4) { transition-delay: 0.6s; }
+.fragment-list li:nth-child(5) { transition-delay: 0.75s; }
+.fragment-list li:last-child { border-bottom: none; }
+
+/* Stats row - the brief's "beautifully integrated statistics," not a card
+   grid. Large serif numerals, a plain-language caption underneath. */
+.stat-row { display: flex; flex-wrap: wrap; gap: 36px; margin: 32px 0 8px; }
+.stat {
+  opacity: 0; transform: translateY(10px); transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.chapter.in-view .stat { opacity: 1; transform: translateY(0); }
+.stat:nth-child(2) { transition-delay: 0.15s; }
+.stat:nth-child(3) { transition-delay: 0.3s; }
+.stat-number {
+  font: 700 clamp(2rem, 5vw, 3.2rem) "Literata", Georgia, serif; color: var(--accent);
+  display: block; line-height: 1;
+}
+.stat-caption { font-size: 0.92rem; color: var(--muted); max-width: 22ch; margin-top: 6px; }
+
+/* Chapter 5's climax: a calm quote, then a sudden oversized burst. Scale
+   difference and timing carry the emotion, not an exclamation mark. */
+.quote-line {
+  font: 400 italic clamp(1.3rem, 3vw, 1.9rem) "Literata", Georgia, serif;
+  color: var(--muted); margin: 0 0 8px;
+}
+.burst {
+  font: 900 clamp(3rem, 13vw, 8rem) "Literata", Georgia, serif;
+  line-height: 0.95; margin: 10px 0 28px; color: var(--ink);
+  opacity: 0; transform: scale(0.8);
+  transition: opacity 0.55s cubic-bezier(.34,1.56,.64,1) 0.5s,
+              transform 0.55s cubic-bezier(.34,1.56,.64,1) 0.5s;
+}
+.chapter.in-view .burst { opacity: 1; transform: scale(1); }
+
+/* Chapter 3's "chaos becoming organized" visual - abstract, not literal
+   healthcare iconography. A loose scatter of dots resolves into a grid. */
+.organize-viz { width: 100%; max-width: 420px; height: 160px; margin: 36px auto 0; }
+.organize-viz circle {
+  fill: var(--accent); transition: cx 1.4s cubic-bezier(.16,.8,.3,1), cy 1.4s cubic-bezier(.16,.8,.3,1), opacity 0.6s ease;
+}
+
+.chapter-5, .chapter-6, .chapter-7 { background: transparent; }
+.mood-warm { background: var(--accent-soft); }
+
+footer.mission-end {
+  text-align: center; padding: 60px 24px 100px; color: var(--muted); font-size: 0.9rem;
+}
+footer.mission-end a { color: var(--accent); font-weight: 700; text-decoration: none; }
+footer.mission-end a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<a class="home-link" href="/web/index.html">← Clinical Trial Finder</a>
+<div class="progress-rail" id="progress-rail"></div>
+<main id="chapters"></main>
+<footer class="mission-end">
+  <p>This page is one part of a larger product and design brief — content
+  above is provisional and will continue to be edited.</p>
+  <p><a href="/web/index.html">Start searching trials →</a></p>
+</footer>
+
+<script>
+  // Content as data, deliberately separate from the reveal mechanics below
+  // (brief: "keep all content easily configurable and independent of the
+  // animation architecture"). Figures in Chapter 2/4 are widely-cited,
+  // rounded public figures (clinicaltrials.gov's own registration count,
+  // commonly cited biomedical-literature and diagnostic-error estimates) -
+  // not computed from this project's own tagged data, and deliberately
+  // hedged ("more than," "an estimated") rather than stated as precise
+  // facts. Flagged here for a real citation pass before this ships - per
+  // this project's own "never fabricate" rule, treat these as placeholder-
+  // but-defensible, not verified.
+  var CHAPTERS = [
+    {
+      id: "curiosity",
+      kicker: "I · Curiosity",
+      body: [
+        { type: "headline", huge: true, html: 'What if the answers were <span class="emphasis">hidden in plain sight?</span>' }
+      ]
+    },
+    {
+      id: "abundance",
+      kicker: "II · The Abundance of Knowledge",
+      body: [
+        { type: "body", html: "Amongst the billions of dollars invested in medical research annually and the millions of peer-reviewed research papers published each year lie countless actionable insights waiting to be discovered, understood, and applied." },
+        { type: "fragments", items: ["New ways to diagnose disease.", "New approaches to treatment.", "Connections yet to be made."] },
+        {
+          type: "stats",
+          items: [
+            { number: "500,000+", caption: "clinical trials registered worldwide" },
+            { number: "1M+", caption: "peer-reviewed papers published every year" },
+            { number: "$200B+", caption: "invested in medical research annually" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "belief",
+      kicker: "III · Our Belief",
+      body: [
+        { type: "headline", html: "It&rsquo;s time to <span class=\"emphasis\">organize the chaos.</span>" },
+        { type: "organize-viz" }
+      ]
+    },
+    {
+      id: "human-reality",
+      kicker: "IV · The Human Reality",
+      body: [
+        { type: "body", html: "It frustrates us to think of how many patients might find answers if only they knew how and where to look — if they were aware of the scientific advancements available to diagnose and treat disease." },
+        { type: "body", muted: true, html: "And yet&hellip;" },
+        { type: "fragments", items: [
+          "Misdiagnoses.",
+          "Medical errors.",
+          "Years of unexplained symptoms.",
+          "Feeling dismissed, not heard, or not believed.",
+          "A lack of access to the right medical team."
+        ] },
+        { type: "body", html: "Hospitals are understaffed. Medical professionals are struggling with burnout." },
+        {
+          type: "stats",
+          items: [
+            { number: "1 in 20", caption: "adult patients affected by a diagnostic error each year, by some estimates" },
+            { number: "Years", caption: "the average time to diagnosis for many rare and chronic conditions" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "frustration",
+      kicker: "V · Frustration",
+      body: [
+        { type: "body", html: "And somewhere amidst all of this, patients are told:" },
+        { type: "quote", html: "&ldquo;You have to be your own best advocate.&rdquo;" },
+        { type: "burst", html: "BUT HOW?" },
+        { type: "body", muted: true, html: "The information available is so vast, fragmented, and difficult to decipher that even those with considerable resources struggle to navigate it." }
+      ]
+    },
+    {
+      id: "possibility",
+      kicker: "VI · Possibility",
+      mood: "warm",
+      body: [
+        { type: "body", html: "And yet, time and again, we hear stories of patients who, after years of being their own best advocate, finally find the answers they were looking for." },
+        { type: "fragments", items: [
+          "A diagnosis that makes sense of years of suffering.",
+          "A treatment they didn't know existed.",
+          "A clinical trial that opens up a new possibility.",
+          "Sometimes, even remission."
+        ] },
+        { type: "body", html: "We call these miracles." },
+        { type: "body", muted: true, html: "Meanwhile, every day, new peer-reviewed research expands our understanding of disease, and how to diagnose and treat it." }
+      ]
+    },
+    {
+      id: "mission",
+      kicker: "VII · Our Mission",
+      mood: "warm",
+      body: [
+        { type: "headline", html: "What if we empowered billions of people to know how and where to look?" },
+        { type: "body", html: "What if we bridged the divide between scientific discovery and the people whose lives it could change?" },
+        { type: "body", html: "Medical knowledge should not be a privilege reserved for those who know how to access it." },
+        { type: "body", html: "Our mission is to make medical research <span class=\"emphasis\">discoverable, understandable, and navigable.</span>" }
+      ]
+    }
+  ];
+
+  function el(tag, attrs, children) {
+    var e = document.createElement(tag);
+    for (var k in (attrs || {})) {
+      if (k === "html") e.innerHTML = attrs[k];
+      else e.setAttribute(k, attrs[k]);
+    }
+    (children || []).forEach(function (c) { if (c) e.appendChild(c); });
+    return e;
+  }
+
+  function renderOrganizeViz() {
+    var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 420 160");
+    svg.setAttribute("class", "organize-viz");
+    var scattered = [];
+    var grid = [];
+    var cols = 7, rows = 3, gx = 420 / (cols + 1), gy = 160 / (rows + 1);
+    var n = cols * rows;
+    for (var i = 0; i < n; i++) {
+      scattered.push({ x: 20 + Math.random() * 380, y: 10 + Math.random() * 140 });
+      var col = i % cols, row = Math.floor(i / cols);
+      grid.push({ x: gx * (col + 1), y: gy * (row + 1) });
+    }
+    scattered.forEach(function (p, i) {
+      var c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", 4);
+      c.setAttribute("opacity", "0.55");
+      c.dataset.gx = grid[i].x; c.dataset.gy = grid[i].y;
+      svg.appendChild(c);
+    });
+    return svg;
+  }
+
+  function resolveOrganizeViz(svg) {
+    svg.querySelectorAll("circle").forEach(function (c) {
+      c.setAttribute("cx", c.dataset.gx);
+      c.setAttribute("cy", c.dataset.gy);
+      c.setAttribute("opacity", "0.9");
+    });
+  }
+
+  function renderBlock(block) {
+    switch (block.type) {
+      case "headline":
+        return el("h2", { class: "headline" + (block.huge ? " huge" : ""), html: block.html });
+      case "body":
+        return el("p", { class: "body-copy" + (block.muted ? " muted" : ""), html: block.html });
+      case "quote":
+        return el("p", { class: "quote-line", html: block.html });
+      case "burst":
+        return el("p", { class: "burst", html: block.html });
+      case "fragments": {
+        var ul = el("ul", { class: "fragment-list" });
+        block.items.forEach(function (t) { ul.appendChild(el("li", { html: t })); });
+        return ul;
+      }
+      case "stats": {
+        var row = el("div", { class: "stat-row" });
+        block.items.forEach(function (s) {
+          row.appendChild(el("div", { class: "stat" }, [
+            el("span", { class: "stat-number", html: s.number }),
+            el("span", { class: "stat-caption", html: s.caption })
+          ]));
+        });
+        return row;
+      }
+      case "organize-viz":
+        return renderOrganizeViz();
+      default:
+        return null;
+    }
+  }
+
+  function renderChapters() {
+    var main = document.getElementById("chapters");
+    CHAPTERS.forEach(function (ch, idx) {
+      var section = el("section", {
+        class: "chapter chapter-" + (idx + 1) + (ch.mood === "warm" ? " mood-warm" : ""),
+        id: ch.id
+      });
+      var inner = el("div", { class: "chapter-inner" });
+      inner.appendChild(el("p", { class: "kicker" }, [document.createTextNode(ch.kicker)]));
+      ch.body.forEach(function (block) {
+        var node = renderBlock(block);
+        if (node) inner.appendChild(node);
+      });
+      section.appendChild(inner);
+      main.appendChild(section);
+    });
+  }
+
+  function initReveal() {
+    var sections = Array.prototype.slice.call(document.querySelectorAll(".chapter"));
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+          if (entry.target.id === "belief") {
+            var svg = entry.target.querySelector(".organize-viz");
+            if (svg) setTimeout(function () { resolveOrganizeViz(svg); }, 450);
+          }
+        }
+      });
+    }, { threshold: 0.35 });
+    sections.forEach(function (s) { observer.observe(s); });
+  }
+
+  function initProgressRail() {
+    var rail = document.getElementById("progress-rail");
+    function update() {
+      var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      var pct = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+      rail.style.width = pct + "%";
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    update();
+  }
+
+  renderChapters();
+  initReveal();
+  initProgressRail();
+</script>
+</body>
+</html>
