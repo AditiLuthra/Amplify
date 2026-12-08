@@ -262,4 +262,4 @@ Openings: Investigate whether (potential treatment/intervention) · Determine wh
 
 **Why important** (the description) is separate from the Goal: why the research matters and why a patient might be interested. The problem patients face today, then what researchers hope, stated as a hope. No study logistics (participant numbers, phase, blinding, control group, study length).
 
-Implemented in scripts/generate_card_text.py (PROMPT).
+Also: name treatments by what they are, not code/brand names; list at most three parts of a program or sum it up. Implemented in scripts/generate_card_text.py (PROMPT).

@@ -116,7 +116,11 @@ factors, biological markers or predictors). Use simple words, never phrases \
 like "assess the efficacy", "characterize the tolerability profile" or \
 "elucidate the mechanisms". Leave out study-design detail (placebo or sham, \
 phase, dose schedule, number of sessions) unless the comparison IS the \
-question. Do not say why it matters: that belongs in why_important, so the two \
+question. Name a treatment by what it is, not its code or brand name \
+(e.g. "stem cell-grown brain cells", not "bemdaneprocel"). When a program has \
+many parts, name at most three, or sum it up ("an at-home therapy program"). \
+If the trial asks both whether something is practical and whether it helps, \
+lead with the main question and keep the sentence short. Do not say why it matters: that belongs in why_important, so the two \
 fields never repeat each other.
 - why_important: one or two sentences: the problem patients face today, then \
 what researchers hope this could change. State the hope as a hope, attributed \
