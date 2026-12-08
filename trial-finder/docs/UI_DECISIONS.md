@@ -831,3 +831,64 @@ small validation batch (5-10 trials) first to confirm tone before
 spending real credits summarizing the full corpus.
 
 ---
+
+## D19 — Structured, patient-facing summaries (category, goal, why it matters)
+
+**Source:** "Product Brief V2" — a detailed spec with a 7-category
+patient-experience taxonomy, exact field structure (category/subcategory,
+a short patient-friendly title, a one-sentence goal, a "why it matters"
+paragraph, an optional significance line), and 12 fully-written reference
+examples to calibrate tone and depth against. This supersedes D14's
+single-paragraph `ai_summary` with a structured one.
+
+**What changed in `scripts/summarize_trials.py`:** `ai_summary` is now
+`{category, subcategory, patient_title, goal, why_important,
+significance, generated, model, generated_at}` instead of `{text, ...}`.
+The prompt encodes the brief's own disambiguation rules directly rather
+than paraphrasing them — Medicine vs. Surgery by what the participant
+experiences (an implanted/transplanted biologic is Surgery, not Medicine,
+even though it's technically a drug or biologic), Supplement as its own
+category never a Medicine subcategory, Testing never implying an
+individual diagnosis, subcategories optional and explicitly `null` when
+forced or vague. Uses the Messages API's structured-output JSON schema
+(`output_config.format`) rather than free-text parsing, so a malformed
+response is a clean, loud failure (caught by the existing per-record
+try/except, left for the next run) instead of a silent parsing guess.
+
+**What changed in `web/index.html`:** the card heading becomes "Category
+— Subcategory: patient title" (one string, exactly the reference
+examples' own format, e.g. "Surgery: Comparing a non-surgical ultrasound
+treatment to surgery for uterine fibroids"), still the clickable link to
+the registry. The official trial title moves to a small italic subtitle
+line directly underneath — per the brief's own "Subtitle: exact official
+study title" requirement, and consistent with this project's existing
+rule that technical/official terminology stays reachable, just not the
+primary thing a scanning reader sees first. Below that: the Goal (bolded,
+AI-badged) and the "why it matters" paragraph as two separate lines (not
+concatenated), with the optional significance line bolded at the end only
+when the model supplies one. Everything from D17 still holds unchanged:
+no structured summary means the old verbatim-snippet fallback, and the
+full verbatim `brief_title`/`brief_summary` stay in "More about this
+trial" either way.
+
+**Known gap against the brief, left for later (its own "don't overengineer
+the MVP" instruction):** sec. 8's enrichment beyond ClinicalTrials.gov
+(academic/sponsor sites, recruitment pages) isn't built — grounding is
+still only the trial's own title+description, so `why_important` can't
+yet reach the depth of the brief's own Parkinson's example, which needed
+outside context to explain why replacing dopamine-producing cells
+matters. Sec. 2's oncology/MSK-MIND referral, and sec. 10/11's structured
+international-eligibility and participation-burden fields, are also not
+built — neither current condition is oncology, and burden/eligibility
+are a separate data-model change from this summary-generation step.
+
+**Verified:** JS syntax check; Playwright against two real trials from
+the uterine fibroids corpus with hand-seeded structured summaries
+(reverted before committing, same pattern as D14/D17): heading, subtitle,
+goal, and why-important all render in the right places with the right
+styling; the full verbatim text is still present in "More about this
+trial"; a trial with no `ai_summary` is completely unaffected (still
+shows the old snippet fallback). Not yet verified against a real API
+call — same `ANTHROPIC_API_KEY` blocker as D14/D18.
+
+---

@@ -117,7 +117,10 @@ h1, h2 { font-family: "Literata", Georgia, serif; font-weight: 700; margin: 0; t
 .card h2 a { color: var(--ink); text-decoration: none; }
 .card h2 a:hover { color: var(--accent); }
 .snippet { color: var(--muted); font-size: 0.93rem; margin: 0 0 14px; }
-.ai-summary { color: var(--ink); font-size: 0.95rem; margin: 0 0 6px; }
+.official-subtitle { color: var(--muted); font-size: 0.85rem; font-style: italic; margin: -6px 0 10px; }
+.ai-summary { color: var(--ink); font-size: 0.95rem; font-weight: 600; margin: 0 0 6px; }
+.ai-why { color: var(--ink); font-size: 0.93rem; margin: 0 0 6px; }
+.ai-significance { color: var(--ink); font-size: 0.93rem; font-weight: 700; margin: 0 0 10px; }
 .ai-badge {
   display: inline-block; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.04em;
   color: var(--accent); border: 1px solid var(--accent); border-radius: 4px;
@@ -759,13 +762,23 @@ details.intake[open] > summary::before { content: "▾ "; }
     return wrap;
   }
 
+  // Product Brief V2 sec. 3's exact heading format: "Category — Subcategory:
+  // patient-friendly title", as one string, matching the 12 reference
+  // examples verbatim (e.g. "Surgery: Cataract surgery for patients with
+  // diabetes-related retinal damage").
+  function patientHeading(s) {
+    var prefix = s.category + (s.subcategory ? " — " + s.subcategory : "");
+    return prefix + ": " + s.patient_title;
+  }
+
   function renderCard(t) {
     var d = t.display;
+    var aiSummary = t.ai_summary;
     var card = el("div", { class: "card" });
 
     var h2 = el("h2", {}, [
       el("a", { href: "https://clinicaltrials.gov/study/" + t.nct_id, target: "_blank", rel: "noopener" },
-        [text(d.brief_title || t.nct_id)])
+        [text(aiSummary ? patientHeading(aiSummary) : (d.brief_title || t.nct_id))])
     ]);
     var saved = isShortlisted(t.nct_id);
     var saveBtn = el("button", { type: "button", class: "save-btn", "aria-pressed": String(saved) },
@@ -794,20 +807,25 @@ details.intake[open] > summary::before { content: "▾ "; }
       saveBtn.textContent = "✓ Saved";
     });
     card.appendChild(el("div", { class: "card-head" }, [h2, saveBtn]));
-    // AI-generated plain-language rewrite (Milestone 10) - only when one has
-    // been generated for this trial's current title+description (see
+    // Structured, patient-facing summary (Product Brief V2) - only once
+    // generated for this trial's current title+description (see
     // scripts/summarize_trials.py). Replaces the verbatim snippet on the
     // collapsed card (not stacked on top of it) - showing both was two
-    // descriptions of the same trial at once, exactly the clutter this
-    // feature was supposed to cut. The full verbatim brief_summary is still
-    // always in "More about this trial" below, so CLAUDE.md P4 ("keep the
-    // original text available alongside it") still holds - "available one
-    // tap away," not "duplicated on every card."
-    if (t.ai_summary) {
+    // descriptions of the same trial at once. The full verbatim
+    // brief_title/brief_summary are still always in "More about this
+    // trial" below, so CLAUDE.md P4 ("keep the original text available
+    // alongside it") still holds - "available one tap away," not
+    // "duplicated on every card."
+    if (aiSummary) {
+      card.appendChild(el("p", { class: "official-subtitle" }, [text(d.brief_title || t.nct_id)]));
       card.appendChild(el("p", { class: "ai-summary" }, [
         el("span", { class: "ai-badge" }, [text("AI")]),
-        text(" " + t.ai_summary.text)
+        text(" " + aiSummary.goal)
       ]));
+      card.appendChild(el("p", { class: "ai-why" }, [text(aiSummary.why_important)]));
+      if (aiSummary.significance) {
+        card.appendChild(el("p", { class: "ai-significance" }, [text(aiSummary.significance)]));
+      }
     } else if (d.summary_snippet) {
       card.appendChild(el("p", { class: "snippet" }, [text(d.summary_snippet)]));
     }
