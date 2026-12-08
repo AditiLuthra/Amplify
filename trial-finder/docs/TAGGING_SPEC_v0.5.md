@@ -489,12 +489,34 @@ Trial references something we never asked about.
 
 ### Display rule
 
-Never render "You do not qualify." Render:
+> **Changed in v0.6.** Tiers are **internal only**: they set sort order and
+> which note a card gets. The words "Tier", "A/B/C/D", "probable",
+> "ambiguous" never appear in the UI. See `UI_DECISIONS.md` D6.
 
-> **This trial's exclusion criteria include:**
-> *"{verbatim criterion sentence}"*
-> You told us: {user's answer}. If this doesn't describe your situation, this
-> trial may still be an option.
+Never render "You do not qualify." Per tier:
+
+- **A** — trial moves to **Excluded trials** with a plain one-sentence
+  reason naming the trial's limit and the user's answer (e.g. "This trial is
+  for ages 35 and up. You told us you're 30.") and the override control.
+- **B** — trial stays in the main list, sorted below trials without a B
+  match, with a note on the card. The reason must stay visible — never
+  downrank silently:
+
+  > **This trial may not be open to you.** Its exclusion criteria include:
+  > *"{verbatim criterion sentence}"*
+  > You told us: {user's answer}. If this doesn't describe your situation, this
+  > trial may still be an option.
+
+- **C** — no sort penalty. A lighter note on the card, quoting the trial
+  only (no "You told us" line, so it works for criteria we never asked
+  about):
+
+  > **Worth checking:** this trial excludes *"{verbatim criterion sentence}"*.
+
+- **D** — nothing on the card. Shown only in the trial's full criteria list
+  (verbatim) inside "More about this trial".
+
+A card with several B/C matches shows them all; B notes first.
 
 ### Override
 
@@ -598,6 +620,7 @@ Every tag assignment records spec version and computation date.
 | Version | Date | Change |
 |---|---|---|
 | 0.1 | 2026-08-26 | Initial draft |
+| 0.6 | 2026-12-08 | **§5 display rule: tiers are internal only** (`UI_DECISIONS.md` D6). Tier names never shown; per-tier display defined for A/B/C/D. Tier C note quotes the trial only, so it no longer needs a user answer (fixes the "You told us: (not asked)" string found in `reports/eligibility_review_batch_20.md`). File name kept as v0.5 to avoid breaking references. |
 | 0.5 | 2026-09-25 | **Reverted the v0.1 "nothing stored" claim in §7 — too strong.** A local-only patient profile (PRD R1b) may persist intake answers in browser storage; the actual Phase 1/2 boundary is transmission (nothing leaves the device), not persistence. Struck through, not deleted, matching this doc's convention for retracted claims. |
 | 0.4 | 2026-09-24 | **Reverted the v0.3 TAG 4 correction — it was itself wrong.** Milestone 1's live fetch of 501 "uterine fibroids" records (`trial-finder/reports/milestone_1_status.md`) found `overallStatus == UNKNOWN` on 97/501 records (19.4%), confirmed on `NCT03134157`. `UNKNOWN` is real, stored, and common — added back to the enum. TAG 4 now checks `overallStatus == UNKNOWN` directly (highest confidence, it's the registry's own determination) with the v0.3 derived-staleness heuristic kept as a supplementary signal for records the registry hasn't relabeled yet, gated on `overallStatus != UNKNOWN`. `UNKNOWN` routes to Excluded Trials with `lastKnownStatus` shown as supporting detail. |
 | 0.3 | 2026-08-26 | **API verified against v2 field reference.** ~~Corrected TAG 4: `overallStatus == UNKNOWN` does not exist in API v2 — staleness now derived from `statusVerifiedDate` + status + completion date.~~ (Reverted in 0.4 — this was wrong.) Added `ENROLLING_BY_INVITATION` handling. Added TAG 4b Expanded Access. Added `isUnapprovedDevice` as 8th oversight criterion. Added `COMBINATION_PRODUCT` to burden ladder. Added `referencesModule`, `centralContacts`, `stdAges`, `geoPoint` to data source table. Added API mechanics section (cursor pagination, fields-parameter casing, `query.patient`, `filter.geo`). |

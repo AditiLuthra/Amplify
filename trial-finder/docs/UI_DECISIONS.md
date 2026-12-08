@@ -183,3 +183,27 @@ stack. A "last reviewed" date is shown in the content itself so staleness is
 visible rather than silently assumed-current.
 
 ---
+
+## D6 — Exclusion tiers are internal, not shown (raised 2026-12-08)
+
+**Question:** Spec §5 defines four exclusion tiers (A definite, B probable,
+C ambiguous, D unknown). Reviewing the 20-trial batch
+(`reports/eligibility_review_batch_20.md`) raised whether users should ever
+see the tiers.
+
+**Decision: no.** Tiers decide sorting and which note a card gets; the words
+never reach the user. Confirmed directly with the product owner.
+
+**What the user does see**, in plain words (exact strings in spec §5):
+
+- Hidden trials (A): the Excluded trials drawer, a one-sentence reason, and
+  the "show it anyway" button.
+- Pushed-down trials (B): a "This trial may not be open to you" note quoting
+  the trial's sentence and the user's answer. **Kept deliberately** —
+  ranking a trial lower without saying why would be the opposite of what this
+  product is for.
+- Unclear ones (C): a "Worth checking" line quoting the trial's sentence.
+- D: nothing on the card; the full verbatim criteria list lives under "More
+  about this trial".
+
+---
