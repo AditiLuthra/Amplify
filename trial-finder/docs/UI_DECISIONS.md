@@ -273,4 +273,5 @@ Implemented in scripts/generate_card_text.py (PROMPT).
 - **Contact:** messages go straight to the researcher (the registry's listed contact), not relayed through Amplify, for now. Contact details come only from ClinicalTrials.gov; many completed trials have none.
 - **Plain-language cards:** recruiting and not-yet-recruiting trials. Terminated, withdrawn and completed-with-results trials show registry text with a "summaries coming soon" note. Cancer trials show registry text plus an NCI link (and OncoKB for known mutations; check its license first).
 - **Geography:** international audience (US and India); default filter by the user's location. Indian trials are often only in CTRI, not ClinicalTrials.gov.
-- **Open:** statuses "active, not recruiting" and "enrolling by invitation"; model routing by trial type (Haiku for observational/supplement, Sonnet otherwise; to be measured); bulk vs on-demand generation; prompt caching.
+- **Also gets cards:** "active, not recruiting" and "enrolling by invitation" trials.
+- **Open:** model routing by trial type (Haiku for observational/supplement, Sonnet otherwise; measuring deferred by owner 2026-12-08, a quality difference is expected, so not worth paying to confirm yet); bulk vs on-demand generation; prompt caching.
