@@ -39,6 +39,7 @@ CATEGORIES = ["Medicine", "Surgery", "Procedure", "Supplement", "Therapy",
 SUBCATEGORIES = {
     "Medicine": ["Psychedelic", "Vaccine", "Immunotherapy", "Hormone therapy", "Gene therapy",
                  "Cell therapy", "Stem cell therapy", "Antibiotic", "Antiviral"],
+    "Surgery": ["Gene therapy", "Stem cell therapy", "Cell therapy"],
     "Therapy": ["Physical therapy", "Virtual reality", "Talk therapy", "Occupational therapy",
                 "Acupuncture"],
     "Lifestyle": ["Nutrition", "Exercise", "Sleep", "Meditation"],
@@ -48,8 +49,10 @@ FREE_SUB = {"Procedure", "Supplement"}  # specific name, not a fixed list
 
 TAXONOMY = """Pick ONE category by what the patient primarily experiences, even if \
 the trial fits two. Categorize what is being TESTED, not who it is for: the \
-patient population never decides the category (e.g. a rehab program for people \
-on dialysis is Therapy - Physical therapy, not Procedure - Dialysis).
+patient population never decides the category (a rehab program for people on \
+dialysis is Therapy - Physical therapy). But if the new thing tested is a way \
+of giving a procedure (e.g. a new dialysis schedule to help rehab work), the \
+procedure is the category (Procedure - Dialysis).
 - Medicine: receiving a medicinal treatment (new or repurposed drug). \
 Subcategory only if one fits: Psychedelic, Vaccine, Immunotherapy, Hormone therapy, \
 Gene therapy, Cell therapy, Stem cell therapy (only when no surgery is involved), \
@@ -57,11 +60,14 @@ Antibiotic, Antiviral. Otherwise null.
 - Surgery: undergoing an operation. Cells or devices implanted by an operation \
 (e.g. stem cells transplanted into the brain) are Surgery, not Medicine. \
 Gene therapy is Surgery only if brain (or other) surgery is needed to deliver \
-it; otherwise Medicine - Gene therapy. Subcategory null.
+it; otherwise Medicine - Gene therapy. Subcategory: when the surgery delivers a \
+treatment, name it: Gene therapy, Stem cell therapy, Cell therapy (e.g. \
+"Surgery - Stem cell therapy"). When the operation itself is what is tested, null.
 - Procedure: a specific non-surgical medical intervention that does not fit \
 Medicine, Surgery or Therapy (e.g. fecal transplant, IVF, dialysis, plasma \
 exchange, electrical cardioversion, nerve block, magnetic or electrical brain \
-stimulation such as TMS). Subcategory = the specific \
+stimulation). Spell a procedure name out in full, with any abbreviation \
+after it in brackets, e.g. "Transcranial magnetic stimulation (TMS)". Subcategory = the specific \
 procedure name only when it is recognizable and helps a patient find the trial \
 (e.g. "Dialysis", "IVF"); otherwise null.
 - Supplement: subcategory = the recognizable supplement name (e.g. Melatonin).
