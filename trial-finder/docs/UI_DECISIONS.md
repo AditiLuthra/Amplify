@@ -212,8 +212,8 @@ never reach the user. Confirmed directly with the product owner.
 
 **Decision (product owner):** each card leads with the patient-friendly
 category, then a short plain-language title, with the trial's real registry
-title as the subtitle. Under it: **Goal** and **Why is this trial
-important?** Twelve hand-written examples are pinned as fixtures in
+title as the subtitle. Under it: **Goal** and **Description**
+(why the research matters; first drafted as "Why is this trial important?") Twelve hand-written examples are pinned as fixtures in
 `data/fixtures/display_examples.json` and are the target for generated
 output.
 
@@ -256,13 +256,13 @@ Revisions (2026-12-08): brain stimulation (TMS etc.) moved from Therapy to Proce
 
 Implemented in scripts/generate_card_text.py (TAXONOMY). Open: whether to add "Lifestyle - Brain training".
 
-## D9 — Card "Goal" and "Why important" writing rules (decided 2026-12-08)
+## D9 — Card "Goal" and "Description" writing rules (decided 2026-12-08)
 
 **Goal** says exactly what researchers are trying to determine, in words an ordinary patient understands. After reading it a patient knows: what is studied (treatment, intervention, program or research activity); in which condition/population; what researchers hope to improve, measure or understand; the specific question. Usually one sentence, two only for clarity. Flexible shape: objective + intervention/approach + intended outcome + population.
 
 Openings: Investigate whether (potential treatment/intervention) · Determine whether (specific question or comparison) · Evaluate whether (safety, effectiveness, feasibility, usability) · Understand how (mechanisms, progression) · Understand why (differences between patients/outcomes) · Develop (diagnostic method or tool) · Compare (two distinct treatments/approaches) · Identify (risk factors, markers, predictors). Avoid jargon such as "assess the efficacy", "characterize the tolerability profile", "elucidate the mechanisms".
 
-**Why important** (the description) is separate from the Goal: why the research matters and why a patient might be interested. The problem patients face today, then what researchers hope, stated as a hope. No study logistics (participant numbers, phase, blinding, control group, study length).
+**Description** (formerly "why important"; the field is now named description) is separate from the Goal: why the research matters and why a patient might be interested. The problem patients face today, then what researchers hope, stated as a hope. No study logistics (participant numbers, phase, blinding, control group, study length).
 
 Goal is a broad summary, not every aim: big-picture question and general hoped-for benefit; drop secondary aims, feasibility questions and full outcome lists; Revised same day to option A: short and broad, ~10-18 words, what is tried + for whom + general hope (e.g. "Investigate whether virtual reality can help older adults with depression."); owner's fixture goals are the upper limit on detail. Earlier model: "Investigate whether taking melatonin can improve sleep and recovery in teenagers undergoing major musculoskeletal surgery." Also: name treatments by what they are, not code/brand names; list at most three parts of a program or sum it up. Short title: when surgery delivers a treatment, say what the treatment is and that it is given during surgery (owner's example: "Gene therapy injected into the brain during surgery for advanced Parkinson's disease").
 

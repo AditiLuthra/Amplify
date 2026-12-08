@@ -8,7 +8,7 @@
       "subtitle_brief_title": "Cataract Surgery With Near Normal Eye Pressure in Patients With Diabetic Retinopathy",
       "subtitle_official_title": "Near Normal Intraocular Pressure Cataract Surgery in Patients With Diabetic Retinopathy Using Active Anterior Chamber Pressure Sensing and Regulation - a Randomized Controlled Comparative Clinical Trial",
       "goal": "To make cataract surgery safer for people with diabetic retinopathy by investigating whether maintaining lower, more stable eye pressure during surgery reduces damage to the eye and postoperative complications that are more common with patients with diabetic neuropathy.",
-      "why_important": "People with diabetes are more vulnerable to complications following cataract surgery, including inflammation and swelling of the retina and cornea, which can affect vision and recovery."
+      "description": "People with diabetes are more vulnerable to complications following cataract surgery, including inflammation and swelling of the retina and cornea, which can affect vision and recovery."
     },
     {
       "nct_id": "NCT06944522",
@@ -17,7 +17,7 @@
       "subtitle_brief_title": "A Study to Investigate the Efficacy and Safety of Bemdaneprocel in Adults Who Have Parkinson's Disease",
       "subtitle_official_title": "exPDite-2: A Phase 3 Study to Assess the Efficacy and Safety of Midbrain Dopaminergic Neuronal Cell Therapy (Bemdaneprocel) for Participants With Parkinson's Disease",
       "goal": "Investigate whether transplanting dopamine-producing cells into the brain can improve symptoms of Parkinson's disease.",
-      "why_important": "Current Parkinson's treatments help manage symptoms but cannot replace the brain cells lost to the disease. This trial explores whether introducing healthy, dopamine-producing cells into the brain can restore movement-related functions and provide longer-lasting symptom relief.\n\nThe innovation is moving from managing symptoms to restoring lost biological function."
+      "description": "Current Parkinson's treatments help manage symptoms but cannot replace the brain cells lost to the disease. This trial explores whether introducing healthy, dopamine-producing cells into the brain can restore movement-related functions and provide longer-lasting symptom relief.\n\nThe innovation is moving from managing symptoms to restoring lost biological function."
     },
     {
       "nct_id": "NCT05452772",
@@ -26,7 +26,7 @@
       "subtitle_brief_title": "5-HT2A Agonist Psilocybin in the Treatment of Tobacco Use Disorder",
       "subtitle_official_title": "5-HT2A Agonist Psilocybin in the Treatment of Tobacco Use Disorder",
       "goal": "Determine whether psilocybin, a psychedelic compound naturally found in certain mushrooms, can help people overcome tobacco addiction.",
-      "why_important": "Many people struggle to quit smoking despite trying conventional treatments. This trial explores whether psychedelic-assisted therapy can help people break addictive behavioral patterns and stay smoke-free for longer, potentially offering a new treatment option for those who have struggled to quit."
+      "description": "Many people struggle to quit smoking despite trying conventional treatments. This trial explores whether psychedelic-assisted therapy can help people break addictive behavioral patterns and stay smoke-free for longer, potentially offering a new treatment option for those who have struggled to quit."
     },
     {
       "nct_id": "NCT06093477",
@@ -35,7 +35,7 @@
       "subtitle_brief_title": "Studying Melatonin and Recovery in Teens",
       "subtitle_official_title": "SurgerySMART: Studying Melatonin and Recovery in Teens",
       "goal": "Investigate whether taking melatonin can improve sleep and recovery in teenagers undergoing major musculoskeletal surgery.",
-      "why_important": "Poor sleep following major surgery can interfere with pain management and recovery. Researchers are exploring whether an inexpensive, widely available supplement could improve the recovery experience for teenagers."
+      "description": "Poor sleep following major surgery can interfere with pain management and recovery. Researchers are exploring whether an inexpensive, widely available supplement could improve the recovery experience for teenagers."
     },
     {
       "nct_id": "NCT06682429",
@@ -44,7 +44,7 @@
       "subtitle_brief_title": "Telerehabilitation In The Home After Stroke",
       "subtitle_official_title": "Telerehabilitation In The Home After Stroke: A Randomized, Controlled, Assessor-Blind Clinical Trial",
       "goal": "Determine whether the trial's remotely delivered physical therapy improves arm movement and reduces disability.",
-      "why_important": "Many stroke survivors experience persistent difficulty moving their arms, affecting their independence and ability to perform everyday tasks. Access to intensive rehabilitation can be limited by transportation, mobility and geographical barriers."
+      "description": "Many stroke survivors experience persistent difficulty moving their arms, affecting their independence and ability to perform everyday tasks. Access to intensive rehabilitation can be limited by transportation, mobility and geographical barriers."
     },
     {
       "nct_id": "NCT05573490",
@@ -53,7 +53,7 @@
       "subtitle_brief_title": "Lifestyle Interventions for the Treatment of Early Onset Alzheimer's Disease Study",
       "subtitle_official_title": "Lifestyle Interventions for the Treatment of Early Onset Alzheimer's Disease Study",
       "goal": "Investigate whether combining Tai Chi, Qigong and computerized brain exercises can improve cognitive function, daily functioning and mood in people with early-onset Alzheimer's disease.",
-      "why_important": "Current Alzheimer's treatments may temporarily improve symptoms or slow disease progression, but they cannot restore lost cognitive function. This trial explores whether combining mind-body exercises, such as Tai Chi and Qigong, with brain training can help preserve memory, thinking skills and independence in people with early-onset Alzheimer's.\n\nThe innovation is exploring whether actively engaging the brain and body can help preserve cognitive function without relying on additional medication."
+      "description": "Current Alzheimer's treatments may temporarily improve symptoms or slow disease progression, but they cannot restore lost cognitive function. This trial explores whether combining mind-body exercises, such as Tai Chi and Qigong, with brain training can help preserve memory, thinking skills and independence in people with early-onset Alzheimer's.\n\nThe innovation is exploring whether actively engaging the brain and body can help preserve cognitive function without relying on additional medication."
     },
     {
       "nct_id": "NCT07188623",
@@ -62,7 +62,7 @@
       "subtitle_brief_title": "Virtual Reality-Enhanced Behavioral Activation for Older Adults With Depression",
       "subtitle_official_title": "VR-Enhanced BA for Older Adults With Major Depressive Disorder",
       "goal": "Evaluate whether incorporating immersive virtual reality experiences into behavioral therapy is practical, well tolerated and potentially effective in reducing symptoms of depression.",
-      "why_important": "Behavioral activation, an established treatment for depression, encourages patients to engage in enjoyable and meaningful activities. However, mobility limitations, social isolation and transportation barriers can make these activities difficult for older adults.\n\nThis trial explores whether virtual reality can overcome these barriers by allowing patients to engage in immersive, enjoyable experiences without leaving their homes."
+      "description": "Behavioral activation, an established treatment for depression, encourages patients to engage in enjoyable and meaningful activities. However, mobility limitations, social isolation and transportation barriers can make these activities difficult for older adults.\n\nThis trial explores whether virtual reality can overcome these barriers by allowing patients to engage in immersive, enjoyable experiences without leaving their homes."
     },
     {
       "nct_id": "NCT03694626",
@@ -71,7 +71,7 @@
       "subtitle_brief_title": "Objectively Diagnose and Monitor Treatment of Light Sensitivity",
       "subtitle_official_title": "Use of Facial Feature to Objectively Diagnose and Monitor Treatment of Light Sensitivity",
       "goal": "Determine whether measuring electrical responses from the eyes and facial muscles can provide an objective way to assess light sensitivity.",
-      "why_important": "Light sensitivity is largely assessed through patients' descriptions of their symptoms, making its severity difficult to measure consistently. This trial explores whether measurable biological responses can help clinicians better understand, diagnose and monitor the condition."
+      "description": "Light sensitivity is largely assessed through patients' descriptions of their symptoms, making its severity difficult to measure consistently. This trial explores whether measurable biological responses can help clinicians better understand, diagnose and monitor the condition."
     },
     {
       "nct_id": "NCT00001372",
@@ -80,7 +80,7 @@
       "subtitle_brief_title": "Study of Systemic Lupus Erythematosus",
       "subtitle_official_title": "Studies of the Pathogenesis and Natural History of Systemic Lupus Erythematosus (SLE)",
       "goal": "Understand how lupus develops, progresses and causes damage to different organs by studying patients and their relatives over time.",
-      "why_important": "This study aims to better understand the biological mechanisms responsible for organ damage, potentially informing more targeted treatments in the future. This is an opportunity for the patient to understand more about their disease through various physical examinations, biopsies, blood and urine tests."
+      "description": "This study aims to better understand the biological mechanisms responsible for organ damage, potentially informing more targeted treatments in the future. This is an opportunity for the patient to understand more about their disease through various physical examinations, biopsies, blood and urine tests."
     },
     {
       "nct_id": "NCT06784323",
@@ -89,7 +89,7 @@
       "subtitle_brief_title": "Tailored Anti-Inflammatory (A-I) Diet for Americans With Ulcerative Colitis (UC)",
       "subtitle_official_title": "A Culturally Tailored Anti-inflammatory Diet for American Patients With Ulcerative Colitis",
       "goal": "Determine whether an anti-inflammatory diet incorporating familiar American foods can help patients with ulcerative colitis achieve remission and identify biological markers that predict their response.",
-      "why_important": "Existing ulcerative colitis treatments primarily rely on medications to control inflammation. While diet may influence disease activity, there is limited evidence about which specific dietary interventions can help patients achieve remission.\n\nThis trial investigates whether a structured, culturally accessible diet could become an effective additional tool for managing the disease."
+      "description": "Existing ulcerative colitis treatments primarily rely on medications to control inflammation. While diet may influence disease activity, there is limited evidence about which specific dietary interventions can help patients achieve remission.\n\nThis trial investigates whether a structured, culturally accessible diet could become an effective additional tool for managing the disease."
     },
     {
       "nct_id": "NCT06423118",
@@ -98,7 +98,7 @@
       "subtitle_brief_title": "Sleep Apnea and Cognition in Older Adults",
       "subtitle_official_title": "Cross-sectional Investigation of Sleep Apnea and Cognition in Older Adults Using the ANNE Vital Sign System",
       "goal": "Investigate the relationship between sleep disturbances, breathing interruptions during sleep and cognitive performance using wearable sensor technology.",
-      "why_important": "Traditional sleep assessments can be burdensome and may not capture people's usual sleeping patterns. Wearable sensors could make collecting objective sleep data easier and help researchers better understand how disrupted breathing during sleep relates to cognitive health. Patients will receive research-based assessments of sleep and cognitive function."
+      "description": "Traditional sleep assessments can be burdensome and may not capture people's usual sleeping patterns. Wearable sensors could make collecting objective sleep data easier and help researchers better understand how disrupted breathing during sleep relates to cognitive health. Patients will receive research-based assessments of sleep and cognitive function."
     },
     {
       "nct_id": "NCT07472712",
@@ -107,7 +107,7 @@
       "subtitle_brief_title": "Integrating a Prescription Produce Program Within a Diabetes Prevention Program",
       "subtitle_official_title": "Integrating a Prescription Produce Program Within a Diabetes Prevention Program to Address Health Inequities Among Adults",
       "goal": "Determine whether incorporating a fruit and vegetable prescription program into an existing diabetes prevention program offers greater benefits than the standard program alone.",
-      "why_important": "This trial explores whether addressing access to healthy food alongside lifestyle education can improve diabetes prevention.\n\nThe trial is addressing a practical barrier to healthy eating rather than simply providing dietary advice."
+      "description": "This trial explores whether addressing access to healthy food alongside lifestyle education can improve diabetes prevention.\n\nThe trial is addressing a practical barrier to healthy eating rather than simply providing dietary advice."
     }
   ]
 }

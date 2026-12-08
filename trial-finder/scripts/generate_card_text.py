@@ -4,7 +4,7 @@ Generate card headline text (UI_DECISIONS D7, spec TAG 7 draft) and compare
 it with the product owner's 12 hand-written examples.
 
 For each trial in data/fixtures/display_examples.json, asks Claude for:
-category_label, short_title, goal, why_important. Uses leave-one-out
+category_label, short_title, goal, description. Uses leave-one-out
 few-shot: the prompt shows the OTHER fixtures as examples, never the one
 being generated, so the comparison is not just copying.
 
@@ -98,9 +98,9 @@ SCHEMA = {
         "subcategory": {"type": ["string", "null"]},
         "short_title": {"type": "string"},
         "goal": {"type": "string"},
-        "why_important": {"type": "string"},
+        "description": {"type": "string"},
     },
-    "required": ["category", "subcategory", "short_title", "goal", "why_important"],
+    "required": ["category", "subcategory", "short_title", "goal", "description"],
     "additionalProperties": False,
 }
 
@@ -140,9 +140,9 @@ parts. Missing details is fine; being too detailed is not. Examples: \
 "Investigate whether virtual reality can help older adults with depression." \
 "Investigate whether taking melatonin can improve sleep and recovery in teens \
 after major surgery." The goals in the owner's examples below are the MOST \
-detail allowed; prefer shorter. Do not say why it matters: that belongs in why_important, so the two \
+detail allowed; prefer shorter. Do not say why it matters: that belongs in description, so the two \
 fields never repeat each other.
-- why_important: one or two sentences: the problem patients face today, then \
+- description: one or two sentences: the problem patients face today, then \
 what researchers hope this could change. State the hope as a hope, attributed \
 and conditional ("Researchers hope ..."), never as a fact or promise of benefit. \
 No study logistics: no participant numbers, ages, phase, blinding, control \
@@ -187,7 +187,7 @@ def trim_record(study):
 
 
 def fmt_example(e):
-    return json.dumps({k: e.get(k) for k in ("category_label", "short_title", "goal", "why_important")
+    return json.dumps({k: e.get(k) for k in ("category_label", "short_title", "goal", "description")
                        if e.get(k)} | {"briefTitle": e.get("subtitle_brief_title")}, indent=1)
 
 
@@ -226,7 +226,7 @@ def write_report(rows, model):
             continue
         new = " **(subcategory not on list)**" if off_list(gen) else ""
         lines += ["", "| Field | Owner | Generated |", "|---|---|---|"]
-        for f in ("category_label", "short_title", "goal", "why_important"):
+        for f in ("category_label", "short_title", "goal", "description"):
             g = gen[f] + (new if f == "category_label" else "")
             lines.append(f"| {f} | {(ex.get(f) or '_(none given)_')} | {g} |".replace("\n", " "))
         lines.append("")
@@ -289,7 +289,7 @@ def run_unseen(client, model, examples, ncts):
         lines += [f"- **Category:** {gen['category_label']}{flag}",
                   f"- **Short title:** {gen['short_title']}",
                   f"- **Goal:** {gen['goal']}",
-                  f"- **Why important:** {gen['why_important']}", ""]
+                  f"- **Description:** {gen['description']}", ""]
     out = ROOT / "reports/card_text_unseen.md"
     out.write_text("\n".join(lines))
     print(f"wrote {out.relative_to(ROOT)}")

@@ -4,9 +4,9 @@
   "generated": {
    "category": "Surgery",
    "subcategory": null,
-   "short_title": "Gentler cataract surgery for people with diabetic eye disease",
-   "goal": "Determine whether keeping eye pressure close to normal during cataract surgery reduces eye inflammation and damage in people with diabetic retinopathy.",
-   "why_important": "People with diabetes face a higher risk of swelling in the retina or cornea after cataract surgery, partly because of high, fluctuating pressure inside the eye during the operation. Researchers hope that operating at lower, steadier pressure could make surgery less traumatic for the eye and lower the risk of these complications.",
+   "short_title": "Cataract surgery at near-normal eye pressure for people with diabetic eye disease",
+   "goal": "Determine whether keeping eye pressure low and steady during cataract surgery reduces eye inflammation and surgical trauma in people with diabetic retinopathy.",
+   "description": "People with diabetes face a higher risk of swelling and other complications after cataract surgery, partly because of the high, fluctuating eye pressure used during the operation. Researchers hope that operating at a pressure closer to the eye's natural level could make surgery gentler and recovery safer for these patients.",
    "category_label": "Surgery"
   },
   "model": "claude-opus-5-5"
@@ -16,9 +16,9 @@
   "generated": {
    "category": "Surgery",
    "subcategory": "Stem cell therapy",
-   "short_title": "Transplanting stem cell-grown brain cells for Parkinson's disease",
+   "short_title": "Stem cell-grown brain cells transplanted during surgery for Parkinson's disease",
    "goal": "Investigate whether transplanting stem cell-grown dopamine-producing brain cells can improve symptom control in people with Parkinson's disease.",
-   "why_important": "Parkinson's disease gradually destroys the brain cells that make dopamine, and current medicines manage symptoms but lose effectiveness and can cause troublesome involuntary movements over time. Researchers hope that replacing the lost cells could give people more good-quality time each day with fewer of these unwanted movements.",
+   "description": "Parkinson's disease gradually destroys the brain cells that make dopamine, and current medicines lose their steady effect over time, leaving people with periods of poor movement control or troublesome involuntary movements. Researchers hope that replacing these lost cells could give people more good-movement time each day.",
    "category_label": "Surgery - Stem cell therapy"
   },
   "model": "claude-opus-5-5"
@@ -30,7 +30,7 @@
    "subcategory": "Psychedelic",
    "short_title": "Psilocybin to help people quit smoking",
    "goal": "Investigate whether psilocybin, a psychedelic compound, can help people with tobacco addiction quit smoking.",
-   "why_important": "Many people who smoke want to quit but find it very hard, and existing quit-smoking treatments often do not lead to lasting success. Researchers hope psilocybin could offer a new way to help people stop smoking for good.",
+   "description": "Many people who smoke want to quit but find it very hard, and existing quit-smoking treatments often do not lead to lasting success. Researchers hope that psilocybin sessions could help more people stop smoking for good.",
    "category_label": "Medicine - Psychedelic"
   },
   "model": "claude-opus-5-5"
@@ -40,9 +40,9 @@
   "generated": {
    "category": "Supplement",
    "subcategory": "Melatonin",
-   "short_title": "Melatonin to improve sleep and recovery in teens after major surgery",
-   "goal": "Investigate whether taking melatonin can improve sleep and recovery in teens after major bone or spine surgery.",
-   "why_important": "Teens recovering from major surgeries, such as scoliosis or hip surgery, often struggle with poor sleep and pain, which can slow recovery and affect quality of life. Researchers hope that melatonin, a widely available supplement, could offer a simple way to promote better sleep and support healing.",
+   "short_title": "Melatonin to improve sleep and recovery in teens after major bone or joint surgery",
+   "goal": "Investigate whether taking melatonin can improve sleep and recovery in teens after major bone or joint surgery.",
+   "description": "Teens recovering from major surgery on the spine, chest wall or hips often struggle with poor sleep and pain, which can slow their recovery. Researchers hope melatonin, a widely available supplement, could help these teens sleep better and recover more comfortably.",
    "category_label": "Supplement - Melatonin"
   },
   "model": "claude-opus-5-5"
@@ -52,9 +52,9 @@
   "generated": {
    "category": "Therapy",
    "subcategory": "Physical therapy",
-   "short_title": "At-home online rehab for arm weakness after stroke",
-   "goal": "Investigate whether an at-home, internet-based rehab program can improve arm function and daily independence in people after stroke.",
-   "why_important": "Many people are left with arm weakness after a stroke, and getting enough rehabilitation can be hard once they return home. Researchers hope that therapy delivered at home by computer, with games, exercises and video check-ins with therapists, could help people regain more arm use and independence.",
+   "short_title": "At-home online rehabilitation to improve arm movement after stroke",
+   "goal": "Investigate whether an at-home, internet-based rehab program can improve arm function in people recovering from a stroke.",
+   "description": "Many people are left with arm weakness after a stroke, and getting enough rehabilitation can be hard once they are home. Researchers hope that games, exercises and video check-ins with therapists delivered at home could help people regain more arm use and independence.",
    "category_label": "Therapy - Physical therapy"
   },
   "model": "claude-opus-5-5"
@@ -64,9 +64,9 @@
   "generated": {
    "category": "Lifestyle",
    "subcategory": null,
-   "short_title": "Brain training and Tai Chi for early-onset Alzheimer's disease",
+   "short_title": "Brain-training app and Tai Chi for people with early-onset Alzheimer's disease",
    "goal": "Investigate whether computer brain training combined with Tai Chi can improve memory and thinking in people with early-onset Alzheimer's disease.",
-   "why_important": "People who develop Alzheimer's at a younger age face memory and thinking problems that affect work, family life and independence, and treatment options are limited. Researchers hope that simple daily activities like brain-training exercises and gentle movement could help protect thinking skills, mood and everyday functioning.",
+   "description": "People who develop Alzheimer's disease at a younger age face declining memory and thinking with few treatment options. Researchers hope that regular brain training and gentle mind-body exercise could help protect thinking skills, daily functioning and mood.",
    "category_label": "Lifestyle"
   },
   "model": "claude-opus-5-5"
@@ -76,9 +76,9 @@
   "generated": {
    "category": "Therapy",
    "subcategory": "Virtual reality",
-   "short_title": "Virtual reality activities to ease depression in older adults",
-   "goal": "Investigate whether doing daily activities in a virtual reality headset can help older adults with depression feel better.",
-   "why_important": "Depression in older adults is common, and staying engaged in enjoyable, meaningful activities can be hard, especially for people with limited mobility or few chances to get out. Researchers hope immersive virtual reality could make it easier for older adults to take part in uplifting activities and improve their mood.",
+   "short_title": "Virtual reality activities added to depression therapy for older adults",
+   "goal": "Investigate whether virtual reality activities at home can help older adults with depression feel better.",
+   "description": "Depression in older adults can lead to withdrawal from enjoyable activities, and getting out to do them is not always easy. Researchers hope that immersive virtual reality experiences could make it easier to re-engage with rewarding activities and lift mood.",
    "category_label": "Therapy - Virtual reality"
   },
   "model": "claude-opus-5-5"
@@ -89,8 +89,8 @@
    "category": "Diagnostic research",
    "subcategory": null,
    "short_title": "Developing an objective test for light sensitivity after brain injury or migraine",
-   "goal": "Develop a way to objectively measure light sensitivity using facial, eye and nerve responses to light in people with migraine or brain injury.",
-   "why_important": "Light sensitivity is common after brain injury and with migraine, but today it is judged mainly by what patients report, which makes it hard to diagnose and track. Researchers hope measurable signs, such as facial reactions and pupil responses, could make diagnosis and monitoring of treatment more reliable.",
+   "goal": "Develop a way to objectively measure light sensitivity using face, eye and nerve responses to light.",
+   "description": "Light sensitivity is common after traumatic brain injury and in migraine, but today it is judged mostly by what patients report, which makes it hard to diagnose and track. Researchers hope that measuring how the face, eyes and nerves react to light could give doctors a reliable way to diagnose it and monitor treatment.",
    "category_label": "Diagnostic research"
   },
   "model": "claude-opus-5-5"
@@ -100,9 +100,9 @@
   "generated": {
    "category": "Observational study",
    "subcategory": null,
-   "short_title": "Following people with lupus and their relatives to understand the disease",
+   "short_title": "Following people with lupus and their relatives to learn how the disease develops",
    "goal": "Understand how lupus develops and changes over time, and which genes make people more likely to get it.",
-   "why_important": "Lupus is a complex disease whose causes and course over time are still not well understood, which makes it hard to predict and treat. Researchers hope that following patients and studying genetic factors in families will lead to better understanding and future treatments.",
+   "description": "Lupus is an unpredictable disease, and it is still not fully clear why some people develop it or how it progresses. Researchers hope that closely following patients and their families will reveal causes and patterns that could lead to better care.",
    "category_label": "Observational study"
   },
   "model": "claude-opus-5-5"
@@ -113,8 +113,8 @@
    "category": "Lifestyle",
    "subcategory": "Nutrition",
    "short_title": "Anti-inflammatory diet based on familiar American foods for ulcerative colitis",
-   "goal": "Investigate whether an anti-inflammatory diet built around familiar American foods can calm symptoms in people with ulcerative colitis.",
-   "why_important": "Many people with ulcerative colitis live with flare-ups of bowel inflammation, and clear, practical diet advice that fits their usual eating habits is often lacking. Researchers hope a culturally familiar, whole-food diet could help people reach remission and offer an easy-to-follow option alongside usual care.",
+   "goal": "Investigate whether an anti-inflammatory diet built around everyday American foods can ease symptoms of ulcerative colitis.",
+   "description": "Many people with ulcerative colitis live with ongoing flares, and clear, practical diet advice that fits their usual eating habits is often hard to find. Researchers hope a diet of mostly whole, familiar foods could help calm the disease and point to signs of who benefits most from diet changes.",
    "category_label": "Lifestyle - Nutrition"
   },
   "model": "claude-opus-5-5"
@@ -124,9 +124,9 @@
   "generated": {
    "category": "Observational study",
    "subcategory": null,
-   "short_title": "Sleep apnea and memory in older adults",
-   "goal": "Understand how breathing problems during sleep, such as sleep apnea, relate to memory and thinking in older adults.",
-   "why_important": "Sleep apnea is common in older age, but how it affects memory and thinking is not fully understood. Researchers hope that measuring sleep with simple wearable sensors at home could help reveal this link and point toward ways to protect brain health.",
+   "short_title": "Studying how sleep apnea relates to memory and thinking in older adults",
+   "goal": "Understand how breathing problems during sleep, measured with a wearable sensor, relate to memory and thinking in older adults.",
+   "description": "Sleep apnea is common in older adults and may affect memory and thinking, but how closely the two are linked is not well understood. Researchers hope that measuring sleep at home with simple wearable sensors could help show whether poor sleep breathing is tied to weaker cognitive performance.",
    "category_label": "Observational study"
   },
   "model": "claude-opus-5-5"
@@ -136,9 +136,9 @@
   "generated": {
    "category": "Lifestyle",
    "subcategory": "Nutrition",
-   "short_title": "Free fresh produce added to a diabetes prevention program for prediabetes",
-   "goal": "Investigate whether adding free fresh fruits and vegetables and cooking classes to a diabetes prevention program helps adults with prediabetes improve blood sugar and weight.",
-   "why_important": "Type 2 diabetes is a major chronic disease, and people at risk may struggle to eat healthily when fresh food and other resources are hard to access. Researchers hope that providing fresh produce alongside health coaching could make healthy habits easier and help prevent diabetes.",
+   "short_title": "Free fresh produce added to a diabetes prevention program for adults with prediabetes",
+   "goal": "Investigate whether adding free fresh fruits, vegetables and cooking classes to a diabetes prevention program helps adults with prediabetes improve blood sugar and weight.",
+   "description": "Type 2 diabetes is a major chronic disease, and lifestyle programs can help prevent it, but eating healthily can be hard when fresh food is costly or hard to access. Researchers hope that providing fresh produce alongside coaching could make healthy changes easier and lower diabetes risk.",
    "category_label": "Lifestyle - Nutrition"
   },
   "model": "claude-opus-5-5"
