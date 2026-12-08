@@ -397,6 +397,1559 @@
         "threshold": null,
         "tier": "D"
       }
+    ],
+    "NCT00332033": [
+      {
+        "verbatim": "Inability to comply with study visits and requirements.",
+        "concept": "ability to comply with study visits",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "BMI greater than 33kg/m(2)",
+        "concept": "BMI",
+        "qualifier": null,
+        "threshold": ">33 kg/m2",
+        "tier": "pending"
+      },
+      {
+        "verbatim": "History of a serious adverse reaction to study medication.",
+        "concept": "prior adverse reaction to study medication",
+        "qualifier": "serious",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Inability to tolerate MRI and 3D ultrasound procedures (i.e. presence of an intra-uterine device (IUD), pacemakers, aneurismal clips or other metallic devices that are not compatible with magnetic resonance imaging).",
+        "concept": "MRI/ultrasound incompatibility (IUD, pacemaker, metal implants)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Medical problems including: genetic diseases that cause fibroids, history of thromboembolic (blood clot) events or need for anticoagulation (Coumadin, Heparin, etc.).",
+        "concept": "compound: genetic fibroid syndrome OR thromboembolism history OR anticoagulation need",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "A history of cancer within the past 5 years.",
+        "concept": "cancer history",
+        "qualifier": null,
+        "threshold": "within past 5 years",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Abnormal liver function tests (typically, will be greater than 20% elevation). Mild elevations will be at the discretion of the investigators, but undiagnosed liver conditions will represent an exclusion criterion.",
+        "concept": "abnormal liver function",
+        "qualifier": "mild elevations at investigator discretion",
+        "threshold": ">20% elevation (typical)",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Pregnancy or lactation. Pregnancy will be evaluated by (Beta)hCG test every 30 days. Patients will be asked to use non-hormonal contraception methods while on study drug.",
+        "concept": "current pregnancy/lactation",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Severe anemia (hct. Less than 30). Mild anemia is common in women with fibroids.",
+        "concept": "anemia severity",
+        "qualifier": "severe; user said 'moderate'; unresolved against this record's numeric threshold",
+        "threshold": "hct <30",
+        "tier": "C"
+      },
+      {
+        "verbatim": "Recent rapid growth of fibroids (i.e. doubling in size within one-six months).",
+        "concept": "rapid fibroid growth",
+        "qualifier": "recent",
+        "threshold": "doubling within 1-6 months",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Use any of the following medications:",
+        "concept": "stage-2 artifact: list header split from its items (items 11-13)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Oral, injectable, or inhaled steroids or megesterol within the past year",
+        "concept": "steroid or megestrol use",
+        "qualifier": null,
+        "threshold": "within past year",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Estrogen or progesterone-containing compounds (including oral contraceptives, hormone replacement therapy, transdermal/injectable/vaginal/oral preparations, herbal medications with estrogenic or anti-estrogenic effects) within the past 8-12 weeks; or GnRH analogs (Danazol) or other compounds that affect menstrual cyclicity",
+        "concept": "hormonal medication use (estrogen/progestin/contraceptives/GnRH)",
+        "qualifier": null,
+        "threshold": "within 8-12 weeks",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Agents like Imidazoles, due to possible interference with metabolism.",
+        "concept": "imidazole use",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Unevaluated gynecologic abnormalities (unexplained vaginal bleeding, cervical dysplasia, or abnormal adnexal/ovarian mass).",
+        "concept": "unevaluated gynecologic abnormality",
+        "qualifier": "unevaluated",
+        "threshold": null,
+        "tier": "D"
+      }
+    ],
+    "NCT00496067": [
+      {
+        "verbatim": "Pregnancy as confirmed by positive urine or blood pregnancy test",
+        "concept": "current pregnancy",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Menopausal as defined by elevated follicle-stimulating hormone (FSH) and decreased oestradiol hormone levels as determined by the hospital local laboratory reference range criteria",
+        "concept": "menopause",
+        "qualifier": "lab-defined (FSH/estradiol)",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Presence of any pedunculated sub-mucosal or pedunculated sub-serosal fibroid(s) as determined by MRI, ultrasound or hysteroscopy",
+        "concept": "pedunculated fibroid",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Presence of an intra-uterine device (IUD)",
+        "concept": "IUD in place",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Any hydronephrosis as determined on renal ultrasound prior to the procedure",
+        "concept": "hydronephrosis",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Clinical history of any thrombo-embolic disease or known thrombophilia",
+        "concept": "thromboembolic disease or thrombophilia",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Blood Urine Nitrogen (BUN) greater than 7.2mmol/L\\* and/or serum creatinine greater than 106\u03bcmol/L\\* unresolved with change in diet or hydration",
+        "concept": "kidney function",
+        "qualifier": "unresolved with diet or hydration change",
+        "threshold": "BUN >7.2 mmol/L and/or creatinine >106 umol/L",
+        "tier": "D"
+      },
+      {
+        "verbatim": "History or current evidence of gynecologic malignancy (confirmed by hysteroscopy or endometrial biopsy), atypical endometrial hyperplasia, or chronic pelvic inflammatory disease",
+        "concept": "gynecologic malignancy / atypical hyperplasia / chronic PID",
+        "qualifier": "history or current",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Pelvic mass outside the uterus other than uterine fibroids",
+        "concept": "extra-uterine pelvic mass",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Any current acute or chronic systemic infection or localized pelvic infection, including a urinary tract infection",
+        "concept": "active infection (systemic or pelvic, incl. UTI)",
+        "qualifier": "acute or chronic",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Use of Gonadotropin-Releasing Hormone (GnRH) agonist, danozol or mifepristone within 6-months prior to the start of the study procedure",
+        "concept": "recent GnRH agonist / danazol / mifepristone use",
+        "qualifier": null,
+        "threshold": "within 6 months",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Using anticoagulation therapy (except over the counter treatments (e.g. aspirin)), or have an underlying bleeding disorder",
+        "concept": "anticoagulation or bleeding disorder",
+        "qualifier": "except OTC (e.g. aspirin)",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Unsuitable for MRI examination (e.g. severe claustrophobia, non-MRI-compatible implanted metalloid devices)",
+        "concept": "MRI unsuitability (claustrophobia, implants)",
+        "qualifier": "severe",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Prior endometrial ablation, uterine artery embolization, or uterine artery ligation",
+        "concept": "compound: prior endometrial ablation OR UAE OR uterine artery ligation",
+        "qualifier": "persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Poor procedural candidate due to medical conditions as determined by the investigator (e.g. anesthesia class, renal insufficiency, heart disease);",
+        "concept": "investigator-discretion catch-all",
+        "qualifier": "as determined by the investigator (inherently subjective)",
+        "threshold": null,
+        "tier": "C"
+      }
+    ],
+    "NCT00702702": [
+      {
+        "verbatim": "Post-menopausal women or women likely to become post-menopausal during the study, defined as one or more of the following:",
+        "concept": "menopause status (parent of items 1-3)",
+        "qualifier": "includes 'likely to become post-menopausal during the study'",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Six months or more (immediately prior to Screening Visit) without a menstrual period, or",
+        "concept": "amenorrhea (child of item 0; parent context lost in Stage 2)",
+        "qualifier": null,
+        "threshold": ">=6 months without a period",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Prior hysterectomy, or",
+        "concept": "prior hysterectomy (child of item 0; parent context lost in Stage 2)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Prior bilateral oophorectomy (unilateral oophorectomy is not exclusionary if regular menstruation is occurring);",
+        "concept": "prior bilateral oophorectomy (child of item 0)",
+        "qualifier": "unilateral not exclusionary if still menstruating",
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Females who have undergone a uterine arterial embolization, or endometrial ablation therapy (previous myomectomy is acceptable) for any cause;",
+        "concept": "compound: prior UAE OR endometrial ablation",
+        "qualifier": "persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved; prior myomectomy explicitly allowed",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Documented endometriosis or active pelvic inflammatory disease (PID);",
+        "concept": "endometriosis or PID",
+        "qualifier": "documented / active",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Having a diagnosis, or suspected diagnosis, of carcinoma of the breast or reproductive organs;",
+        "concept": "breast or reproductive-organ cancer",
+        "qualifier": "diagnosed or suspected",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Known active infection with HIV, Hepatitis A, B or C, Gonorrhea, or Chlamydia;",
+        "concept": "active infection (HIV, hepatitis, gonorrhea, chlamydia)",
+        "qualifier": "known active",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Use of prohibited concomitant medications:",
+        "concept": "stage-2 artifact: list header split from its items (items 9-11)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Depo-Provera use must cease ten months prior to first dose of study drug, or",
+        "concept": "Depo-Provera use",
+        "qualifier": null,
+        "threshold": "stopped >=10 months before first dose",
+        "tier": "D"
+      },
+      {
+        "verbatim": "GnRH agonists use (e.g. Lupron Depot) must cease six months prior to first dose of study drug, or",
+        "concept": "GnRH agonist use",
+        "qualifier": null,
+        "threshold": "stopped >=6 months before first dose",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Oral contraceptive or other hormonal treatments use must cease for 30 days prior to the start of the study",
+        "concept": "oral contraceptive / hormonal treatment use",
+        "qualifier": null,
+        "threshold": "stopped >=30 days before start",
+        "tier": "D"
+      }
+    ],
+    "NCT00995878": [
+      {
+        "verbatim": "Women actively trying for pregnancy or currently pregnant",
+        "concept": "compound: actively trying to conceive OR currently pregnant",
+        "qualifier": "'actively trying' - persona wants children in the future but did not say whether she is trying now",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Uterine size \\> 20 weeks",
+        "concept": "uterine size",
+        "qualifier": null,
+        "threshold": ">20 weeks",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Prior myomectomy, UAE, or MRgFUS. Previous hysteroscopic or laparoscopic myomectomy for the removal of only pedunculated leiomyomas (as described in #17, below) will be allowed and evaluated on an individual basis to determine eligibility for treatment.",
+        "concept": "compound: prior myomectomy OR UAE OR MRgFUS",
+        "qualifier": "persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "More than 6 fibroids \\> than 3 centimeters in maximal diameter",
+        "concept": "fibroid count/size",
+        "qualifier": null,
+        "threshold": ">6 fibroids >3 cm",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Allergy to either gadolinium or iodinated contrast",
+        "concept": "contrast allergy (gadolinium or iodinated)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Implanted metallic device prohibiting MRI",
+        "concept": "MRI-incompatible metal implant",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Severe claustrophobia",
+        "concept": "claustrophobia",
+        "qualifier": "severe",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "BMI which prohibits subject from fitting in MRI device",
+        "concept": "BMI / body size vs MRI bore",
+        "qualifier": "no numeric threshold given",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Severe abdominal scarring precluding safe MRgFUS treatment",
+        "concept": "abdominal surgical scarring",
+        "qualifier": "severe, precluding safe treatment",
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Active pelvic infection",
+        "concept": "pelvic infection",
+        "qualifier": "active",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Intrauterine contraceptive device in place at the time of treatment",
+        "concept": "IUD in place",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Current use of GnRH agonists or antagonists",
+        "concept": "GnRH agonist/antagonist use",
+        "qualifier": "current",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Unstable medical conditions requiring additional monitoring during the procedure",
+        "concept": "unstable medical condition",
+        "qualifier": "unstable",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Bleeding diathesis requiring medical treatment",
+        "concept": "bleeding disorder",
+        "qualifier": "requiring medical treatment",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Imaging suggestive of malignant disease of uterus, ovary, or cervix",
+        "concept": "suspected gynecologic malignancy on imaging",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Imaging suggestive of only adenomyosis",
+        "concept": "adenomyosis only (no fibroids)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Pedunculated submucosal or subserosal myoma with a stalk less than 25% of the maximal fibroid diameter",
+        "concept": "pedunculated fibroid",
+        "qualifier": null,
+        "threshold": "stalk <25% of max diameter",
+        "tier": "D"
+      }
+    ],
+    "NCT01140555": [
+      {
+        "verbatim": "Prior endometrial ablation, uterine artery embolization, or uterine artery ligation.",
+        "concept": "compound: prior endometrial ablation OR UAE OR uterine artery ligation",
+        "qualifier": "persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Pregnancy (As confirmed by a urine pregnancy test at screening and immediately prior to procedure).",
+        "concept": "current pregnancy",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "One or more lower uterine segment fibroids determined through pelvic exam which in the examiner's opinion would prevent proper clamp application.",
+        "concept": "lower-uterine-segment fibroid",
+        "qualifier": "in the examiner's opinion",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Any known contraindications to the contrast agent to be used for the CE-MRI as determined by the study radiologist (for Group 2 and 3 patients only).",
+        "concept": "contrast-agent contraindication",
+        "qualifier": "study radiologist's judgment; groups 2-3 only",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Pelvic mass outside the uterus suggesting other disease processes.",
+        "concept": "extra-uterine pelvic mass",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "An intrauterine device (IUD) in place during the day of procedure.",
+        "concept": "IUD in place",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Hydronephrosis as determined by interpretation of a pre-procedure renal ultrasound.",
+        "concept": "hydronephrosis",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "No ureteral jets observed on ultrasound prior to clamping.",
+        "concept": "no ureteral jets on ultrasound (found during the procedure)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Presence of a pedunculated fibroid determined by ultrasound, hysteroscopy, or saline infused sonography or CE MRI.",
+        "concept": "pedunculated fibroid",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Any current acute or chronic systemic infection or localized pelvic infection, including an unresolved urinary tract infection.",
+        "concept": "active infection (systemic or pelvic, incl. UTI)",
+        "qualifier": "acute or chronic / unresolved",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Clinical history of any thromboembolic disease.",
+        "concept": "thromboembolic disease history",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "History of gynecologic malignancy, atypical endometrial hyperplasia, or pelvic inflammatory disease.",
+        "concept": "gynecologic malignancy / atypical hyperplasia / PID history",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Using anticoagulation therapy (except OTC treatments, e.g. aspirin), or has a known underlying bleeding disorder.",
+        "concept": "anticoagulation or bleeding disorder",
+        "qualifier": "except OTC (e.g. aspirin)",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "In the investigator's opinion, any medical condition or psychiatric illness that could potentially be life threatening or affect their ability to complete the study visits according to this protocol.",
+        "concept": "investigator-discretion catch-all",
+        "qualifier": "in the investigator's opinion (inherently subjective)",
+        "threshold": null,
+        "tier": "C"
+      }
+    ],
+    "NCT01239641": [
+      {
+        "verbatim": "Cervical fibroids; Subserosal fibroids with pedicle, the width of pedicle\u2264 2cm; Type 0 submucosal fibroids according to European Gynecologic Endoscopy classification; Combined with acute reproductive inflammation, or other benign and malignant gynecological diseases such as endometriosis, ovarian cancer; Pregnant (pregnancy test is positive), and lactating women; Allergy to MRI contrast agent; The history of collagen connective tissue, radiotherapy, especially abdominal radiotherapy; Surgical and anesthetic contraindications such as serious cardiac, vascular and other systemic diseases; Poor compliance; Patients who are not subject to experimental design.",
+        "concept": "stage-2 artifact: ~10 separate criteria in one unsplit semicolon list",
+        "qualifier": "cannot be tiered as one criterion; needs re-splitting on ';' first",
+        "threshold": null,
+        "tier": "D"
+      }
+    ],
+    "NCT01280045": [
+      {
+        "verbatim": "ACTIVE GYNECOLOGIC MALIGNANCY",
+        "concept": "gynecologic malignancy",
+        "qualifier": "active",
+        "threshold": null,
+        "tier": "D"
+      }
+    ],
+    "NCT01539187": [
+      {
+        "verbatim": "Presence of type 0 intracavitary fibroids",
+        "concept": "type 0 intracavitary fibroid",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Target fibroid \\> 10cm in maximum diameter",
+        "concept": "fibroid size",
+        "qualifier": null,
+        "threshold": ">10 cm",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Abnormality of the endometrial cavity that obstructs access of the treatment device",
+        "concept": "endometrial cavity abnormality blocking device",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Postmenopausal",
+        "concept": "menopause",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Desire for current or future fertility",
+        "concept": "fertility/future pregnancy intent",
+        "qualifier": "current or future",
+        "threshold": null,
+        "tier": "B"
+      },
+      {
+        "verbatim": "Hemoglobin \\< 6 g/dl",
+        "concept": "anemia severity",
+        "qualifier": "user said 'moderate'; unresolved against this record's numeric threshold (WHO 'moderate' is roughly 8-10.9 g/dL, so likely not met)",
+        "threshold": "Hb <6 g/dL",
+        "tier": "C"
+      },
+      {
+        "verbatim": "Evidence of disorders of hemostasis",
+        "concept": "hemostasis disorder",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Use of GnRH agonist or depomedroxyprogesterone acetate or other implantable or injectable progestin and/or estrogen, SERM or SPRM within the last 6 months prior to screening",
+        "concept": "recent hormonal therapy (GnRH, Depo, progestin/estrogen, SERM, SPRM)",
+        "qualifier": null,
+        "threshold": "within 6 months",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Evidence for current cervical dysplasia (CIN II or greater)",
+        "concept": "cervical dysplasia",
+        "qualifier": "current",
+        "threshold": "CIN II or greater",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Endometrial hyperplasia",
+        "concept": "endometrial hyperplasia",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Confirmed abdominal / pelvic malignancy within previous five years",
+        "concept": "abdominal/pelvic malignancy",
+        "qualifier": "confirmed",
+        "threshold": "within 5 years",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Active pelvic infection or positive screen for pelvic gonorrhea or chlamydia",
+        "concept": "pelvic infection or STI",
+        "qualifier": "active / positive screen",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Clinically significant adenomyosis",
+        "concept": "adenomyosis",
+        "qualifier": "clinically significant",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Previous uterine artery embolization",
+        "concept": "prior UAE",
+        "qualifier": "UAE is a radiology procedure; unclear whether 'no prior surgery' covers it",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Previous surgical or ablative treatment for fibroids or menorrhagia within 12 months prior to screening",
+        "concept": "compound: prior surgical OR ablative fibroid/bleeding treatment",
+        "qualifier": "persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved",
+        "threshold": "within 12 months",
+        "tier": "C"
+      },
+      {
+        "verbatim": "Current use of anticoagulant therapy",
+        "concept": "anticoagulant use",
+        "qualifier": "current",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Major medical or psychiatric illness affecting general health or ability to adhere to follow-up",
+        "concept": "major medical/psychiatric illness affecting adherence",
+        "qualifier": "major",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Contraindication to MRI",
+        "concept": "MRI contraindication",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Renal insufficiency",
+        "concept": "renal insufficiency",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Uncontrolled hypertension lasting 2 years or more",
+        "concept": "hypertension",
+        "qualifier": "uncontrolled",
+        "threshold": "lasting >=2 years",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Calcified fibroids",
+        "concept": "calcified fibroids",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Presence of extrauterine pelvic mass",
+        "concept": "extra-uterine pelvic mass",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Presence of tubal implant for sterilization",
+        "concept": "tubal sterilization implant",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Previous pelvic irradiation",
+        "concept": "prior pelvic irradiation",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Endometrial cavity length \\< 4.5 cm",
+        "concept": "endometrial cavity length",
+        "qualifier": null,
+        "threshold": "<4.5 cm",
+        "tier": "D"
+      }
+    ],
+    "NCT02123069": [
+      {
+        "verbatim": "Postmenopausal",
+        "concept": "menopause",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Pregnant or currently breastfeeding",
+        "concept": "current pregnancy/breastfeeding",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Using blood pressure medications or anti-depression medications",
+        "concept": "blood pressure or antidepressant medication use",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "High blood pressure",
+        "concept": "hypertension",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Diabetes",
+        "concept": "diabetes",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Disease in the kidneys, lungs, or blood vessels",
+        "concept": "kidney, lung or blood vessel disease",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Chronic diseases (for example: Crohn's disease, rheumatoid arthritis, bipolar mood disorder, etc.)",
+        "concept": "chronic disease (examples given)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Smoker",
+        "concept": "smoking",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "High cholesterol",
+        "concept": "high cholesterol",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "BMI higher than 30",
+        "concept": "BMI",
+        "qualifier": null,
+        "threshold": ">30",
+        "tier": "pending"
+      }
+    ],
+    "NCT03103087": [
+      {
+        "verbatim": "Has transvaginal and/or transabdominal ultrasound during the screening period demonstrating pathology other than uterine fibroids that could be responsible for or contributing to the participant's heavy menstrual bleeding.",
+        "concept": "other pelvic pathology causing heavy bleeding",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Has known rapidly enlarging uterine fibroids in the opinion of the investigator.",
+        "concept": "rapidly enlarging fibroids",
+        "qualifier": "in the opinion of the investigator",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Has a weight that exceeds the weight limit of the DXA scanner or has a condition that precludes an adequate DXA measurement at the lumbar spine and proximal femur.",
+        "concept": "body weight vs DXA scanner limit",
+        "qualifier": "scanner-specific limit, no number; persona gave BMI not weight",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Has a history of or currently has osteoporosis, or other metabolic bone disease, hyperparathyroidism, hyperprolactinemia, hyperthyroidism, anorexia nervosa, or low traumatic (from the standing position) or atraumatic fracture (toe, finger, skull, face and ankle fractures are allowed). A history of successfully treated hyperparathyroidism, hyperprolactinemia, or hyperthyroidism is allowed if the participant's bone mineral density is within normal limits.",
+        "concept": "compound: osteoporosis / metabolic bone disease / endocrine disorders / anorexia / low-trauma fracture",
+        "qualifier": "successfully treated endocrine disorders allowed if bone density normal",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Has a history of the use of bisphosphonates, calcitonin, calcitriol, ipriflavone, teriparatide, denosumab, or any medication other than calcium and vitamin D preparations to treat bone mineral density loss.",
+        "concept": "prior bone-loss medication",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Has been a participant in an investigational drug or device study within the 1 month prior to the first screening visit.",
+        "concept": "recent investigational study participation",
+        "qualifier": null,
+        "threshold": "within 1 month",
+        "tier": "D"
+      }
+    ],
+    "NCT03219385": [
+      {
+        "verbatim": "Patients who are pregnant, suspected to be pregnant, or wish to become pregnant.",
+        "concept": "compound: pregnant OR suspected pregnant OR wish to become pregnant",
+        "qualifier": "persona meets the 'wish to become pregnant' part - one met part is enough",
+        "threshold": null,
+        "tier": "B"
+      },
+      {
+        "verbatim": "Patients unable or unwilling to use only the sanitary products provided by Sponsor during their participation in the study.",
+        "concept": "willingness to use sponsor-provided sanitary products",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with fibroids that are deeper than the maximal treatment depth of the Mirabilis System.",
+        "concept": "fibroid depth beyond device range",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with fibroids that have certain MRI characteristics including:",
+        "concept": "stage-2 artifact: list header split from its items (items 4-7)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "A hyper-intense appearance on T2-weighted MRI where the fibroid tissue appears brighter than surrounding myometrium",
+        "concept": "fibroid MRI appearance (T2 hyperintense)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Features consistent with high perfusion, low perfusion, non-perfusion, infarct, or ischemia on gadolinium-enhanced MRI",
+        "concept": "fibroid perfusion features on MRI",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Features consistent with extensive degeneration",
+        "concept": "fibroid degeneration",
+        "qualifier": "extensive",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Fibroids are not quantifiable on MRI",
+        "concept": "fibroid not quantifiable on MRI",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Any endometrial polyp 1 cm or larger",
+        "concept": "endometrial polyp",
+        "qualifier": null,
+        "threshold": ">=1 cm",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Type 0 fibroids (pedunculated intracavitary)",
+        "concept": "type 0 fibroid",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with known endometrial hyperplasia.",
+        "concept": "endometrial hyperplasia",
+        "qualifier": "known",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients planning or seeking additional therapies for the treatment of fibroids and/or abnormal uterine bleeding.",
+        "concept": "planning other fibroid/bleeding treatment",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with other pelvic masses of unknown etiology.",
+        "concept": "pelvic mass",
+        "qualifier": "unknown cause",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients who are postmenopausal.",
+        "concept": "menopause",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with an active diagnosis of cancer of any type.",
+        "concept": "cancer (any)",
+        "qualifier": "active",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients on hormone therapy such as Depo-Provera, Lupron, etc.",
+        "concept": "hormone therapy use",
+        "qualifier": "current",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients who within 6 months prior to enrollment had procedures or surgery for the fibroid(s) to be treated as part of this clinical study.",
+        "concept": "compound: recent fibroid procedure OR surgery",
+        "qualifier": "persona's 'no prior surgery' covers the surgical part; whether it covers non-surgical procedures (UAE, ablation, MRgFUS) is unresolved",
+        "threshold": "within 6 months",
+        "tier": "C"
+      },
+      {
+        "verbatim": "Patients with known or suspected bleeding disorders.",
+        "concept": "bleeding disorder",
+        "qualifier": "known or suspected",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients currently taking anticoagulant therapy.",
+        "concept": "anticoagulant use",
+        "qualifier": "current",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with anemia (hematocrit \\< 30).",
+        "concept": "anemia severity",
+        "qualifier": "user said 'moderate'; unresolved against this record's numeric threshold",
+        "threshold": "hct <30",
+        "tier": "C"
+      },
+      {
+        "verbatim": "Patients with known or suspected endometriosis, adenomyosis, endometrial hyperplasia, and/or active pelvic infection.",
+        "concept": "endometriosis / adenomyosis / hyperplasia / pelvic infection",
+        "qualifier": "known or suspected / active",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with visible or suspected scars that are likely to be in the potential HIFU beam path.",
+        "concept": "abdominal surgical scarring in beam path",
+        "qualifier": "visible or suspected",
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Patients with an IUD or other implants that cannot be removed from the potential HIFU beam path prior to treatment.",
+        "concept": "IUD or implant in beam path",
+        "qualifier": "cannot be removed",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients who have sensory loss or dysesthesia in the area to be treated.",
+        "concept": "sensory loss in treatment area",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with a history of abdominoplasty or liposuction in the potential HIFU beam path.",
+        "concept": "prior abdominoplasty or liposuction in beam path (cosmetic surgery)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Patients who currently use illicit drug(s) or abuse alcohol (defined as regular consumption of \u2265 4 alcoholic drinks per day).",
+        "concept": "illicit drug use or alcohol abuse",
+        "qualifier": null,
+        "threshold": ">=4 drinks/day",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients participating in other clinical studies, except observational or registry studies.",
+        "concept": "other clinical study participation",
+        "qualifier": "except observational/registry",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients unable to tolerate gadolinium enhanced MRI procedures.",
+        "concept": "gadolinium MRI intolerance",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with significant systemic disease.",
+        "concept": "systemic disease",
+        "qualifier": "significant",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with known or suspected adhesions in the HIFU beam path. This includes patients who have had abdominoplasty, multiple abdominal surgeries, documented abdominal or pelvic adhesions observed during any prior laparotomy or laparoscopy, surgical mesh placement in the lower abdomen, abdominal abscess such as ruptured appendicitis and tubo-ovarian abscess, or multiple liposuction procedures of the lower abdomen.",
+        "concept": "compound: adhesions in beam path (multiple surgeries OR documented adhesions OR mesh OR abdominal abscess OR liposuction)",
+        "qualifier": "surgical parts not met per persona; abscess-related adhesions not asked",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Patients who cannot or are unlikely to adhere to the study schedule.",
+        "concept": "ability to keep study schedule",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with a significant psychiatric condition.",
+        "concept": "psychiatric condition",
+        "qualifier": "significant",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients who lack the capacity to self-consent.",
+        "concept": "capacity to consent",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with chronic steroid use.",
+        "concept": "steroid use",
+        "qualifier": "chronic",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients on immunosuppressive therapy.",
+        "concept": "immunosuppressive therapy",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Inadequate ultrasound image quality during pre-treatment planning or treatment delivery.",
+        "concept": "ultrasound image quality (found during treatment planning)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "The uterus size does not allow the Safety Margin to fit entirely within the uterus while the Target Volume is positioned on the fibroid to be treated.",
+        "concept": "uterus size vs device safety margin (found during treatment planning)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Bowel, bladder, bone, or other sensitive tissue cannot be removed from or avoided by the HIFU beam path.",
+        "concept": "sensitive tissue in beam path (found during treatment planning)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Any other reason for which the individual patient is not appropriate or suitable for participation.",
+        "concept": "investigator-discretion catch-all",
+        "qualifier": "'any other reason' (inherently subjective)",
+        "threshold": null,
+        "tier": "C"
+      }
+    ],
+    "NCT03369600": [
+      {
+        "verbatim": "confirmed or suspected uterine cancer",
+        "concept": "uterine cancer",
+        "qualifier": "confirmed or suspected",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "pregnancy",
+        "concept": "current pregnancy",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "\\<6months post-partum",
+        "concept": "recent childbirth",
+        "qualifier": null,
+        "threshold": "<6 months postpartum",
+        "tier": "D"
+      },
+      {
+        "verbatim": "history of caesarean delivery",
+        "concept": "prior caesarean delivery (surgery)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "previous uterine surgery",
+        "concept": "prior uterine surgery",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "pending"
+      }
+    ],
+    "NCT04068766": [
+      {
+        "verbatim": "history of cervical surgery such as conization or cerclage",
+        "concept": "prior cervical surgery (conization, cerclage)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "inability to perform the paracervical block due to anatomical abnormalities (i.e., very atrophic or small cervix)",
+        "concept": "cervical anatomy preventing the block",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "allergy to bupivacaine, planned concomitant surgical procedures involving extensive additional tissue manipulation such as pelvic lymph node dissection",
+        "concept": "stage-2 artifact: two criteria merged - bupivacaine allergy, planned extensive concomitant surgery",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "any concomitant surgery of pelvic floor repair (uterosacral ligament suspension or sacrocolpopexy) or vaginal procedure (anterior or posterior colporrhaphy or mid-urethral slings)",
+        "concept": "planned concomitant pelvic-floor or vaginal surgery",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "previously taking opioids for chronic pain",
+        "concept": "prior opioid use for chronic pain",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "inability to accurately express their pain",
+        "concept": "inability to express pain",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      }
+    ],
+    "NCT04426760": [
+      {
+        "verbatim": "No treatment indication (no symptoms and/or no desire for fertility)",
+        "concept": "compound: no treatment indication - no symptoms AND/OR no desire for fertility",
+        "qualifier": "persona wants fertility so that part is not met; symptoms not asked; 'and/or' makes the logic ambiguous",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Contraindication for surgery",
+        "concept": "contraindication to surgery",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Known endometriosis",
+        "concept": "endometriosis",
+        "qualifier": "known",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Known PCOS",
+        "concept": "PCOS",
+        "qualifier": "known",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Untreated hydrosalpinx",
+        "concept": "hydrosalpinx",
+        "qualifier": "untreated",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Malignancy; gynaecological or other location",
+        "concept": "malignancy (any site)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Pre-malignant or malignant pap smear or endometrial biopsy",
+        "concept": "abnormal pap smear or endometrial biopsy",
+        "qualifier": "pre-malignant or malignant",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Hormonal treatment including ulipristal acetat and levonorgestrel intrauterine device last three months before inclusion in the study",
+        "concept": "recent hormonal treatment (incl. ulipristal, LNG-IUD)",
+        "qualifier": null,
+        "threshold": "last 3 months",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Ongoing treatment with GnRH analogue",
+        "concept": "GnRH analogue treatment",
+        "qualifier": "ongoing",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Pregnancy last 3 months",
+        "concept": "recent pregnancy",
+        "qualifier": null,
+        "threshold": "last 3 months",
+        "tier": "D"
+      },
+      {
+        "verbatim": "Ongoing lactation",
+        "concept": "lactation",
+        "qualifier": "ongoing",
+        "threshold": null,
+        "tier": "D"
+      }
+    ],
+    "NCT05025410": [
+      {
+        "verbatim": "Underlying diseases: liver, kidney, brain nervous system, glaucoma",
+        "concept": "liver, kidney or neurological disease; glaucoma",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with BMI greater than 30 and less than 18.5",
+        "concept": "BMI",
+        "qualifier": null,
+        "threshold": ">30 or <18.5",
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Patients diagnosed with sleep apnea",
+        "concept": "sleep apnea",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Alcohol or drug dependent patients",
+        "concept": "alcohol or drug dependence",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with severe or acute respiratory failure",
+        "concept": "respiratory failure",
+        "qualifier": "severe or acute",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Lactose intolerance",
+        "concept": "lactose intolerance",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Dextran 40 hypersensitivity",
+        "concept": "dextran 40 hypersensitivity",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients in shock or coma",
+        "concept": "shock or coma",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      }
+    ],
+    "NCT05108597": [
+      {
+        "verbatim": "Pre-operative Hemoglobin \\< 10 g/dl",
+        "concept": "anemia severity",
+        "qualifier": "user said 'moderate'; unresolved against this record's numeric threshold (WHO 'moderate' ~8-10.9 g/dL overlaps this threshold - likely met)",
+        "threshold": "Hb <10 g/dL",
+        "tier": "C"
+      },
+      {
+        "verbatim": "Patient who received Danazol or GnRH analogues before surgery",
+        "concept": "prior danazol or GnRH analogue",
+        "qualifier": "before surgery (window unstated)",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "No other systemic or metabolic disease",
+        "concept": "misfiled criterion: 'No other systemic or metabolic disease' reads as an inclusion criterion",
+        "qualifier": "as written it excludes healthy patients; almost certainly registrant error",
+        "threshold": null,
+        "tier": "D"
+      }
+    ],
+    "NCT05761418": [
+      {
+        "verbatim": "contraindications to dinoprostone or misoprostol,",
+        "concept": "contraindication to dinoprostone or misoprostol",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "active PID,",
+        "concept": "PID",
+        "qualifier": "active",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "history of pelvic/ ovarian endometriosis,",
+        "concept": "endometriosis history",
+        "qualifier": "pelvic/ovarian",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "females who had pre-operative mifepristone, GnRH analog or orally contraception drugs, earlier myomectomy.",
+        "concept": "compound: pre-op mifepristone OR GnRH analog OR oral contraceptive OR earlier myomectomy",
+        "qualifier": "myomectomy part not met per persona; medication parts not asked",
+        "threshold": null,
+        "tier": "C"
+      }
+    ],
+    "NCT06828419": [
+      {
+        "verbatim": "Moderate and high-risk patients will be excluded based on ANGEL adhesion risk scoring system;",
+        "concept": "adhesion risk score",
+        "qualifier": "moderate/high on ANGEL scale (clinician-computed)",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Subjects with hemorrhagic rupture of ectopic pregnancy and unstable vital signs;",
+        "concept": "ruptured ectopic pregnancy with unstable vitals",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Genital tract infection or in the acute phase of systemic infection;",
+        "concept": "infection (genital tract or acute systemic)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Subjects on long-term anticoagulant therapy or with coagulation dysfunction;",
+        "concept": "anticoagulant use or coagulation disorder",
+        "qualifier": "long-term",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Subjects have severe heart and lung disease, liver and kidney dysfunction, and cannot tolerate anesthesia;",
+        "concept": "heart/lung/liver/kidney disease precluding anesthesia",
+        "qualifier": "severe",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "A history of abdominal or diaphragmatic hernia, abnormal umbilical cord development, or umbilical surgery;",
+        "concept": "compound: hernia history OR abnormal umbilical development OR umbilical surgery",
+        "qualifier": "surgery part not met per persona; other parts not asked",
+        "threshold": null,
+        "tier": "C"
+      },
+      {
+        "verbatim": "Not willing to undergo endoscopic surgery;",
+        "concept": "unwillingness to have endoscopic surgery",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Participated in other drug and device clinical trials within 3 months before surgery.",
+        "concept": "recent drug/device trial participation",
+        "qualifier": null,
+        "threshold": "within 3 months",
+        "tier": "D"
+      }
+    ],
+    "NCT06882824": [
+      {
+        "verbatim": "History of major uterine surgery or myomectomy (excluding hysteroscopic myomectomy)",
+        "concept": "prior major uterine surgery or myomectomy",
+        "qualifier": "hysteroscopic myomectomy allowed",
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Allergy to misoprostol and lactose",
+        "concept": "misoprostol or lactose allergy",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with hypersensitivity to misoprostol and/or other prostaglandins or to any of the product's excipients.",
+        "concept": "prostaglandin hypersensitivity",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients taking aspirin or anti-coagulants",
+        "concept": "aspirin or anticoagulant use",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with haemostasis disorders",
+        "concept": "hemostasis disorder",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Malnourished patients",
+        "concept": "malnutrition",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients with hepatic or renal insufficiency",
+        "concept": "hepatic or renal insufficiency",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Pregnancy, suspected ectopic pregnancy and breast-feeding women.",
+        "concept": "pregnancy / suspected ectopic / breastfeeding",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Minors",
+        "concept": "age under 18 (text duplicate of structured age field, Tier A)",
+        "qualifier": null,
+        "threshold": "<18 years",
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Guardianship, curatorship, deprived of liberty, safeguard of justice",
+        "concept": "legal protection status (guardianship etc.)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      }
+    ],
+    "NCT06924437": [
+      {
+        "verbatim": "Patients outside the age of reproduction",
+        "concept": "outside reproductive age (text duplicate of structured age field)",
+        "qualifier": "'reproductive age' not defined in years",
+        "threshold": null,
+        "tier": "pending"
+      },
+      {
+        "verbatim": "Patients with negative findings at operative hysteroscopy",
+        "concept": "negative findings at hysteroscopy (found during the procedure)",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients refused to share in the study",
+        "concept": "declined to take part",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Patients not available for follow up",
+        "concept": "unavailable for follow-up",
+        "qualifier": null,
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "Infection",
+        "concept": "infection",
+        "qualifier": "unspecified type/site",
+        "threshold": null,
+        "tier": "D"
+      },
+      {
+        "verbatim": "pregnancy or design of pregnancy",
+        "concept": "compound: pregnancy OR planning pregnancy ('design of pregnancy')",
+        "qualifier": "persona meets the 'planning pregnancy' part",
+        "threshold": null,
+        "tier": "B"
+      }
     ]
-  }
+  },
+  "_comment_review_batch_2026_12_08": "20 additional records (seeded random sample, seed 20261208, from the 456 split-OK records not previously mentioned in any report/doc/script) hand-structured by Claude for a product-owner spot check - still no ANTHROPIC_API_KEY. Same persona. tier='pending' is NOT a spec tier: it marks criteria the persona's answer clearly rules out, which spec sec. 5 has no tier for. See reports/eligibility_review_batch_20.md."
 }
