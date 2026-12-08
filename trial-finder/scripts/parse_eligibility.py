@@ -219,10 +219,11 @@ def main():
     stage3_failures = []
     stage3_done = 0
     if args.stage3:
-        if not os.environ.get("ANTHROPIC_API_KEY"):
-            raise SystemExit("--stage3 needs ANTHROPIC_API_KEY in the environment.")
+        key = os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("AMPLIFY_ANTHROPIC_API_KEY")
+        if not key:
+            raise SystemExit("--stage3 needs ANTHROPIC_API_KEY or AMPLIFY_ANTHROPIC_API_KEY in the environment.")
         import anthropic
-        client = anthropic.Anthropic()
+        client = anthropic.Anthropic(api_key=key)
         todo = [r for r in results if not r["split_failed"]]
         if args.limit is not None:
             todo = todo[: args.limit]
