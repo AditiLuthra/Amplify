@@ -1,0 +1,3846 @@
+[
+ {
+  "nct": "NCT07817953",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 conditions",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Understanding how much patients with advanced kidney disease know about arteriovenous fistulas",
+    "goal": "Understand how much patients with advanced chronic kidney disease know about arteriovenous fistulas, the access route required for hemodialysis.",
+    "description": "Patients with advanced kidney disease, both before starting dialysis and while receiving regular hemodialysis, will be asked about their knowledge of arteriovenous fistulas, a connection between an artery and a vein that is needed for hemodialysis. The study will measure each patient's awareness score before dialysis and aims to learn how well patients understand this requirement.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "How much adults with advanced kidney disease know about fistula surgery for dialysis",
+    "goal": "Understand how much adults with advanced chronic kidney disease know about the arteriovenous fistula, a blood vessel connection used for hemodialysis.",
+    "description": "Hemodialysis needs a way to reach the blood, and an arteriovenous fistula (a surgically made link between an artery and a vein) is one common option. Researchers will measure awareness of this fistula among people with advanced kidney disease, both before dialysis and during regular dialysis, to learn where knowledge is lacking.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "claims_condition_is_common",
+     "hard",
+     "common"
+    ]
+   ],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "an arteriovenous fistula (a surgically made link between an artery and a vein) is one common option"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06868888",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Measuring red blood cell flexibility and fitness in adults with kidney failure",
+    "goal": "Understand how red blood cell flexibility relates to aerobic fitness in people with end-stage kidney disease.",
+    "description": "End-stage renal disease is reported to disrupt red blood cells, which carry oxygen and must bend to pass through small blood vessels. Researchers will collect blood samples to measure how easily these cells bend and clump, and will assess heart, lung and muscle fitness during an exercise test (cardiopulmonary exercise testing).",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "How red blood cell flexibility relates to exercise fitness in people with end-stage kidney disease",
+    "goal": "Understand how the flexibility of red blood cells relates to exercise capacity in people with end-stage kidney disease.",
+    "description": "In end-stage kidney disease, red blood cells can become stiffer, which may make it harder for blood to flow through small vessels and deliver oxygen. Researchers will take blood samples and measure fitness during exercise testing to learn how these two are connected.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06858319",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "8 conditions"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Long-term zigakibart injections for adults with IgA nephropathy kidney disease",
+    "goal": "Evaluate whether long-term use of zigakibart, an injected medicine, is safe for adults with IgA nephropathy, a kidney disease.",
+    "description": "IgA nephropathy is a kidney disease in which the body's immune system affects the kidneys. This study is for people who have already taken part in an earlier zigakibart study and will receive the medicine as an under-the-skin injection. Researchers hope this could show whether zigakibart can be used safely over the long term for people with this kidney disease.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Long-term use of zigakibart injections for adults with IgA nephropathy, a chronic kidney disease",
+    "goal": "Evaluate whether long-term treatment with zigakibart, an injected medicine, is safe for adults with IgA nephropathy.",
+    "description": "IgA nephropathy is a kidney disease in which the kidney's filtering units become inflamed. This study is open to people who already took part in an earlier zigakibart study, and researchers hope it will show how the medicine performs when used over a longer period.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07909200",
+  "route": {
+   "tier": "cheap",
+   "score": 3,
+   "reasons": [
+    "default cheap tier (score 3 < 4)",
+    "3 study arms",
+    "3 interventions"
+   ]
+  },
+  "review_reason": [
+   "Haiku hard flag",
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "Non-invasive brain stimulation targeting deep brain regions for generalized anxiety disorder",
+    "goal": "Investigate whether temporal interference stimulation of deep brain regions, the BNST or amygdala, can reduce anxiety in adults with generalized anxiety disorder.",
+    "description": "Current anxiety treatments do not work for everyone, and researchers are looking for new options. This trial explores whether a non-invasive electrical stimulation method, delivered through the scalp, can reach deep brain areas linked to anxiety and reduce symptoms; researchers hope it could offer a new option for people with this condition.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "claims_about_existing_treatments",
+     "hard",
+     "Current anxiety treatments do not"
+    ]
+   ],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure\""
+    },
+    {
+     "type": "unsupported_claim",
+     "evidence": "\"Current anxiety treatments do not work for everyone, and researchers are looking for new options.\""
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "Non-invasive deep brain stimulation for adults with generalized anxiety disorder",
+    "goal": "Determine whether painless electrical stimulation through the scalp, aimed at deep brain areas involved in fear, can reduce anxiety in adults with generalized anxiety disorder.",
+    "description": "Generalized anxiety disorder involves ongoing, hard-to-control worry. Researchers hope that gently stimulating deep brain areas linked to anxiety, without surgery or implanted devices, could ease symptoms.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure\""
+    },
+    {
+     "type": "unsupported_claim",
+     "evidence": "Determine whether painless electrical stimulation through the scalp"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07121712",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": "Continuous theta burst stimulation (cTBS)",
+    "short_title": "Non-invasive brain stimulation (cTBS) to treat generalized anxiety disorder",
+    "goal": "Investigate whether non-invasive brain stimulation can reduce anxiety in adults with generalized anxiety disorder.",
+    "description": "Generalized anxiety disorder is the condition this trial targets, and its symptoms are measured with clinical questionnaires. The stimulation uses magnetic pulses aimed at a brain area involved in processing information that may play a role in anxiety. Researchers hope this approach could ease anxiety symptoms and show how it changes brain activity.",
+    "category_label": "Procedure - Continuous theta burst stimulation (cTBS)",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "MRI-guided magnetic brain stimulation for adults with generalized anxiety disorder",
+    "goal": "Investigate whether magnetic brain stimulation, guided by each person's own brain scan, can reduce anxiety in adults with generalized anxiety disorder.",
+    "description": "Generalized anxiety disorder causes ongoing, excessive worry that can disrupt daily life. Researchers hope that gently stimulating a specific brain area from outside the head, without surgery, could ease anxiety symptoms and help show how the brain is involved.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "eligibility_implication_wrong",
+     "evidence": "short_title: \"MRI-guided magnetic brain stimulation for adults with generalized anxiety disorder\"; goal: \"...in adults with generalized anxiety disorder.\" The record sets eligibility at minimum age 18 and maximum age 60, so \"adults\" implies people over 60 can join when the record excludes them."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06563310",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 conditions"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "Real-time brain scan feedback to study emotion control in young adults with anxiety",
+    "goal": "Understand how real-time feedback on one's own brain activity relates to emotion control in young adults with anxiety.",
+    "description": "Little is known about how seeing feedback on one's own brain activity during a brain scan relates to the ability to manage emotions in young adults with anxiety. Researchers hope this could reveal which brain areas are involved in emotion control and lay groundwork for testing whether neurofeedback can enhance psychotherapy.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Brain activity feedback during a brain scan to help young adults with anxiety manage emotions",
+    "goal": "Determine whether seeing their own brain activity during a scan helps young adults with anxiety manage difficult emotions.",
+    "description": "Many young adults with anxiety find it hard to regulate strong emotions, and little is known about the brain areas involved. Researchers hope this work could improve understanding of how the brain handles emotions and lay the groundwork for enhancing talk therapy in the future.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Therapy\""
+    },
+    {
+     "type": "objective_misrepresented",
+     "evidence": "\"goal\": \"Determine whether seeing their own brain activity during a scan helps young adults with anxiety manage difficult emotions.\""
+    },
+    {
+     "type": "unsupported_claim",
+     "evidence": "\"Many young adults with anxiety find it hard to regulate strong emotions, and little is known about the brain areas involved.\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07015996",
+  "route": {
+   "tier": "strong",
+   "score": 5,
+   "reasons": [
+    "3 interventions",
+    "complex mechanism: immunotherap",
+    "population spans children and adults"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Tezepelumab injections added to peanut immunotherapy for people with peanut allergy",
+    "goal": "Determine whether adding tezepelumab injections to peanut immunotherapy helps people with peanut allergy stay tolerant to peanut.",
+    "description": "People with peanut allergy can react to very small amounts of peanut, and peanut immunotherapy works by giving gradually increasing doses of peanut to build tolerance. Researchers hope that adding the injected medicine tezepelumab could help people keep tolerating peanut after the treatment period ends.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Immunotherapy",
+    "short_title": "Tezepelumab injections added to peanut oral immunotherapy for people with peanut allergy",
+    "goal": "Determine whether adding tezepelumab injections to peanut oral immunotherapy helps people with peanut allergy tolerate peanuts, even after stopping treatment.",
+    "description": "People with peanut allergy can react to even small amounts of peanut, and oral immunotherapy means eating gradually increasing amounts of peanut protein to build tolerance. Researchers hope that adding an injected medicine that blocks an allergy-related signal in the body could help more people reach lasting tolerance.}",
+    "category_label": "Medicine - Immunotherapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "an injected medicine that blocks an allergy-related signal in the body"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06256146",
+  "route": {
+   "tier": "strong",
+   "score": 4,
+   "reasons": [
+    "3 study arms",
+    "complex mechanism: immunotherap",
+    "population spans children and adults"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Immunotherapy",
+    "short_title": "Modified oral immunotherapy doses to treat peanut, egg and milk allergies",
+    "goal": "Determine whether lower-dose or cooked-food oral immunotherapy causes fewer allergic reactions in people with peanut, egg or milk allergy.",
+    "description": "Oral immunotherapy, where people eat gradually larger amounts of a food to build tolerance to it, is now used for food allergies, but many clinicians and patients hesitate because of the risk of allergic reactions during the process. Researchers hope that modified versions, using smaller doses or processed forms of the food, could still build desensitization while causing fewer allergic symptoms.",
+    "category_label": "Medicine - Immunotherapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Immunotherapy",
+    "short_title": "Modified oral immunotherapy protocols for peanut, milk and egg allergy",
+    "goal": "Determine whether lower-dose or cooked-food versions of oral immunotherapy can ease peanut, milk or egg allergy with fewer allergic reactions.",
+    "description": "Oral immunotherapy means eating gradually increasing amounts of the allergy-causing food, but some patients and doctors hesitate because of the risk of allergic reactions during treatment. Researchers hope gentler versions could still build tolerance while causing fewer reactions.",
+    "category_label": "Medicine - Immunotherapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT03936998",
+  "route": {
+   "tier": "strong",
+   "score": 8,
+   "reasons": [
+    "4 study arms",
+    "4 interventions",
+    "complex mechanism: immunotherap",
+    "early or combined phase (safety vs effectiveness framing)",
+    "population spans children and adults",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Experimental oral medicine given with or before peanut immunotherapy for persistent peanut allergy",
+    "goal": "Determine whether an experimental oral medicine, taken with low-dose peanut immunotherapy, can help people with persistent peanut allergy.",
+    "description": "Low-dose peanut oral immunotherapy is a treatment that uses small amounts of peanut to help people with peanut allergy, but some people still have persistent allergy. Researchers hope that adding the experimental medicine before or alongside this treatment could help it work better for these patients.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "A mix of gut bacteria combined with low-dose peanut therapy for persistent peanut allergy",
+    "goal": "Investigate whether a mix of gut bacteria, taken with small doses of peanut, can help people with persistent peanut allergy.",
+    "description": "People with peanut allergy have to avoid peanuts and risk reactions if they are exposed. Researchers hope that giving a mix of healthy gut bacteria, after a short course of an antibiotic, could make small daily doses of peanut work better.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "\"Researchers hope that giving a mix of healthy gut bacteria, after a short course of an antibiotic, could make small daily doses of peanut work better.\" The record describes VE416 only as a treatment and never states that it is a mix of gut bacteria or that those bacteria are healthy."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT05426044",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Metformin pills to protect the optic nerve in people with glaucoma",
+    "goal": "Investigate whether metformin, a common diabetes pill, can protect the optic nerve from damage in people with glaucoma.",
+    "description": "Glaucoma is a leading cause of irreversible blindness worldwide, and lowering eye pressure does not stop vision loss for a significant portion of patients. Researchers hope that metformin could slow optic nerve damage through a different mechanism than lowering eye pressure.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Metformin tablets to protect the optic nerve in people with glaucoma",
+    "goal": "Investigate whether metformin, a diabetes medicine, can protect the optic nerve and slow vision loss in people with glaucoma.",
+    "description": "Glaucoma damages the optic nerve and some people keep losing vision even when their eye pressure is well controlled. Researchers hope metformin, an existing diabetes medicine, could help protect the optic nerve in ways other than lowering eye pressure.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07913074",
+  "route": {
+   "tier": "strong",
+   "score": 4,
+   "reasons": [
+    "4 study arms",
+    "4 interventions"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet",
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Pregabalin eye drops compared with timolol for glaucoma or high eye pressure",
+    "goal": "Determine whether a new pregabalin eye drop can lower eye pressure as well as timolol in adults with glaucoma or high eye pressure.",
+    "description": "Timolol is a commonly used eye drop for glaucoma and high eye pressure, and people with these conditions may need additional treatment options. Researchers hope this new pregabalin eye drop could lower eye pressure while remaining safe and well tolerated.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "people with these conditions may need additional treatment options"
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Pregabalin eye drops compared with timolol eye drops for glaucoma or high eye pressure",
+    "goal": "Determine whether pregabalin eye drops lower eye pressure as well as timolol eye drops in adults with glaucoma or high eye pressure.",
+    "description": "Glaucoma and high eye pressure are managed by lowering the pressure inside the eye, often with daily eye drops such as timolol. Researchers hope this new eye drop, which contains a medicine already known as pregabalin, could lower eye pressure and be well tolerated.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Glaucoma and high eye pressure are managed by lowering the pressure inside the eye, often with daily eye drops such as timolol."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07617532",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "New eye drop compared with Cosopt to lower eye pressure in glaucoma",
+    "goal": "Determine whether a new eye drop lowers eye pressure as well as Cosopt in people with high eye pressure or glaucoma.",
+    "description": "Lowering pressure inside the eye is the aim of treatment for high eye pressure and glaucoma, and Cosopt is an existing eye drop used for this purpose. Researchers hope this new eye drop could lower eye pressure as well as Cosopt while remaining safe for patients.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "New eye drops to lower eye pressure in adults with glaucoma or high eye pressure",
+    "goal": "Evaluate whether a new eye drop lowers eye pressure as well as an existing eye drop in people with glaucoma or high eye pressure.",
+    "description": "People with ocular hypertension (high pressure inside the eye) or primary open-angle glaucoma, an eye disease linked to damage to the optic nerve, often use daily eye drops to control eye pressure. Researchers hope this new eye drop could lower eye pressure safely and offer another option for these conditions.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07505394",
+  "route": {
+   "tier": "cheap",
+   "score": 3,
+   "reasons": [
+    "default cheap tier (score 3 < 4)",
+    "2 interventions of different kinds",
+    "ambiguous patient experience: behavioral + operative"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "Prediction app to guide Parkinson's medication choices and prevent impulse control disorders",
+    "goal": "Determine whether an app-based prediction algorithm can help doctors choose Parkinson's medicines that prevent harmful impulse control behaviors.",
+    "description": "Impulse control disorders, such as compulsive gambling or shopping, affect many people with Parkinson's disease and can have serious personal, social and legal effects. Dopamine-based medicines are a main risk factor, yet doctors currently cannot predict which patients are at risk. Researchers hope a machine learning app that recommends treatment adjustments based on each patient's predicted risk could reduce these behaviors while still controlling movement symptoms.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure\""
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": null,
+    "short_title": "App that predicts risk to guide Parkinson's medicine choices and prevent impulse control problems",
+    "goal": "Determine whether an app that predicts individual risk can help doctors adjust Parkinson's medicines to prevent impulse control problems.",
+    "description": "Some people with Parkinson's disease develop impulse control problems, such as gambling, compulsive shopping or eating, linked to the dopamine medicines that also control movement symptoms. Researchers hope a risk-prediction app could help neurologists adjust treatment for each person, with the doctor still making the final decision.",
+    "category_label": "Diagnostic research",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Diagnostic research\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06481540",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Phone app guiding breathing muscle training to strengthen cough in Parkinson's disease",
+    "goal": "Determine whether adding the SpiroGym app's visual feedback to home breathing muscle training improves cough strength in people with Parkinson's disease.",
+    "description": "People with Parkinson's disease can lose cough strength, which makes it harder to clear the airways. Researchers hope that adding visual feedback from a phone app to home breathing muscle training could help strengthen the cough more than training without feedback.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "People with Parkinson's disease can lose cough strength, which makes it harder to clear the airways."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Phone app with breathing muscle training to strengthen cough in Parkinson's disease",
+    "goal": "Determine whether adding a phone app with visual feedback to home breathing muscle training improves cough strength in people with Parkinson's disease.",
+    "description": "Parkinson's disease can weaken the muscles used to cough forcefully. Researchers hope an app that shows people how hard they are blowing during home breathing exercises could help them train harder and build a stronger cough.</br>",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07334847",
+  "route": {
+   "tier": "cheap",
+   "score": 3,
+   "reasons": [
+    "default cheap tier (score 3 < 4)",
+    "2 interventions of different kinds",
+    "ambiguous patient experience: behavioral + operative"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": "Physical therapy",
+    "short_title": "Custom foot wedge and balance training to improve walking balance in Parkinson's disease",
+    "goal": "Investigate whether a custom foot wedge plus balance training can improve balance in people with Parkinson's disease.",
+    "description": "People with Parkinson's disease often have trouble with balance and walking, which can raise the risk of falls. Researchers hope that combining a custom-made shoe insert, which tilts the forefoot slightly forward, with neuromuscular training, exercises that train the nerves and muscles to work together, could offer a more effective rehabilitation approach that reduces fall risk and improves walking.",
+    "category_label": "Therapy - Physical therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": "Physical therapy",
+    "short_title": "Custom foot insert with balance training for people with Parkinson's disease",
+    "goal": "Investigate whether a custom foot insert combined with balance training can improve balance and walking in people with Parkinson's disease.",
+    "description": "Parkinson's disease can make it hard to stay steady on your feet and to walk safely, which can raise the risk of falls. Researchers hope that adding a shoe insert and a structured balance training program to standard physical therapy could help people feel steadier when standing and walking.",
+    "category_label": "Therapy - Physical therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT05507840",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "Light-based photobiomodulation treatment to lower the risk of late macular degeneration in dry AMD eyes",
+    "goal": "Determine whether photobiomodulation, a light-based treatment, can reduce the risk of late age-related macular degeneration in people with macular degeneration.",
+    "description": "People with age-related macular degeneration in one eye face a risk of developing the late form of the disease in the other eye. Researchers hope that a light-based treatment delivered by a device, given every six months, could lower this risk.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": "Photobiomodulation",
+    "short_title": "Light treatment to lower the risk of advanced dry macular degeneration in people with wet AMD in the other eye",
+    "goal": "Investigate whether light therapy applied to the eye can lower the risk of advanced macular degeneration in people with wet macular degeneration in the other eye.",
+    "description": "Age-related macular degeneration damages the central part of the retina and can affect sight. Researchers hope that repeated sessions of gentle light treatment aimed at the eye could lower the chance that the disease progresses to its late stage.}",
+    "category_label": "Procedure - Photobiomodulation",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "short_title_length",
+     "hard",
+     "20 words"
+    ]
+   ],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "category_label: \"Procedure - Photobiomodulation\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT05865379",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "BUFY01 eye drops compared with SVS20 eye drops for dry eye disease",
+    "goal": "Determine whether BUFY01 eye drops work as well as SVS20 eye drops for adults with dry eye disease.",
+    "description": "Dry eye disease is an eye condition treated with eye drops, and patients may need a choice of drops that work well for them. Researchers hope BUFY01 could provide similar relief of the signs and symptoms of dry eye disease to SVS20, with comparable safety.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "patients may need a choice of drops that work well for them"
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Comparing two lubricating eye drops for adults with dry eye disease",
+    "goal": "Determine whether one type of eye drops works as well as another for easing signs and symptoms of dry eye disease.",
+    "description": "People with dry eye disease often use eye drops to ease discomfort and eye surface problems. Researchers hope to learn whether this eye drop gives similar relief to an existing one, with comparable safety.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Medicine\""
+    },
+    {
+     "type": "objective_misrepresented",
+     "evidence": "\"goal\": \"Determine whether one type of eye drops works as well as another for easing signs and symptoms of dry eye disease.\""
+    },
+    {
+     "type": "unsupported_claim",
+     "evidence": "\"People with dry eye disease often use eye drops to ease discomfort and eye surface problems.\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07715266",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Preservative-free eye drops to treat dry eye after cataract surgery",
+    "goal": "Evaluate whether a new preservative-free eye drop is safe and eases dry eye in people with mild to moderate dry eye around cataract surgery.",
+    "description": "Dry eye is a common problem after cataract surgery, with irritation, burning and dryness that can start in the first week and last for months. Researchers hope this preservative-free lubricating eye drop, which coats and protects the surface of the eye, will be well tolerated and help ease these symptoms.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Medicine\""
+    },
+    {
+     "type": "objective_misrepresented",
+     "evidence": "\"goal\": \"Evaluate whether a new preservative-free eye drop is safe and eases dry eye in people with mild to moderate dry eye around cataract surgery.\""
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "New lubricating eye drops for dry eye after cataract surgery",
+    "goal": "Evaluate whether a new lubricating eye drop is safe and can ease dry eye symptoms in people having cataract surgery.",
+    "description": "Many people have irritation, dryness and burning in the eye after cataract surgery, and these symptoms can last for months. Researchers hope this preservative-free eye drop, which coats and protects the eye surface, could help ease dry eye symptoms around the time of surgery.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Medicine\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07917052",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 primary outcomes"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Lifestyle",
+    "subcategory": null,
+    "short_title": "Spousal support, education and telemonitoring to improve self-care in heart failure rehabilitation",
+    "goal": "Investigate whether a spouse-supported education and monitoring program improves self-care and activity in heart failure rehabilitation.",
+    "description": "Heart failure is a long-term condition linked to hospital readmissions, and keeping up self-care habits at home after cardiac rehabilitation is a major challenge. Researchers hope a care model that involves the patient's spouse, teaches self-care and tracks progress could help patients sustain healthy self-care and physical activity.",
+    "category_label": "Lifestyle",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Spouse support, education and remote monitoring to help people with heart failure during cardiac rehabilitation",
+    "goal": "Investigate whether a program combining spouse support, education and remote check-ins can improve self-care and physical activity in people with heart failure.",
+    "description": "People with heart failure in cardiac rehabilitation can find it hard to keep up self-care habits once they are at home. Researchers hope a nurse-guided program involving the patient's spouse, goal setting and regular remote check-ins could help people keep up self-care and stay more active.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07682545",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": "Blood test",
+    "short_title": "Finger-prick blood test to diagnose heart failure in rural primary care",
+    "goal": "Evaluate whether a quick finger-prick blood test used in local family doctor practices can help diagnose heart failure in rural areas.",
+    "description": "Heart failure is often under-diagnosed, and this is harder in areas with few doctors. Researchers hope a point-of-care test, which measures a blood marker released when the heart is under strain and is run in family doctor practices, could help identify heart failure earlier in rural communities.",
+    "category_label": "Diagnostic research - Blood test",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "feasibility_trial_described_as_effectiveness",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": "Blood test",
+    "short_title": "Quick finger-prick blood test at the doctor's office to find heart failure in rural areas",
+    "goal": "Evaluate whether a quick finger-prick blood test in local doctors' offices can help find heart failure in people living in rural areas.",
+    "description": "Heart failure is often missed, and finding it can be harder in areas with few doctors. Researchers hope a test done on the spot in primary care, combined with remote medical support, could make heart failure easier to detect early in rural communities.",
+    "category_label": "Diagnostic research - Blood test",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "feasibility_trial_described_as_effectiveness",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "eligibility_implication_wrong",
+     "evidence": "Evaluate whether a quick finger-prick blood test in local doctors' offices can help find heart failure in people living in rural areas."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06664073",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Heart risk score for predicting serious outcomes in emergency acute heart failure patients",
+    "goal": "Determine whether the HEARTRISK6 score can predict short-term serious outcomes in Egyptian emergency patients with acute heart failure.",
+    "description": "Doctors treating people with acute heart failure in emergency departments need reliable ways to predict which patients may face serious outcomes in the short term. This study will measure how well the HEARTRISK6 scale, a scoring tool, predicts these outcomes in patients in Egypt.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Doctors treating people with acute heart failure in emergency departments need reliable ways to predict which patients may face serious outcomes in the short term."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Heart risk scale to predict serious short-term outcomes in emergency patients with acute heart failure",
+    "goal": "Determine whether a risk scale called HEARTRISK6 can predict serious short-term health problems in people with acute heart failure seen in emergency departments.",
+    "description": "This study follows people with sudden worsening heart failure who come to the emergency department and measures how well the scale matches what happens to them over a short time. Researchers want to learn how well this scale can predict serious outcomes in an Egyptian population.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06772194",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 conditions"
+   ]
+  },
+  "review_reason": [
+   "Haiku hard flag",
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Tracking disabilities after stroke in acute stroke patients across Taiwan",
+    "goal": "Understand how stroke causes disabilities such as movement, swallowing, memory, depression and epilepsy problems, and how these change over time in people in Taiwan.",
+    "description": "Past research on stroke recovery has focused mainly on function at three months, yet stroke can cause many other lasting disabilities. Researchers want to learn how common these problems are, what raises the risk of them, and how they change over the first year, with the hope of finding ways to reduce the burden of stroke in Taiwan.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "observational_description_hopes",
+     "hard",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Goal: \"Understand how stroke causes disabilities such as movement, swallowing, memory, depression and epilepsy problems, and how these change over time in people in Taiwan.\" The registry's only primary outcome is \"Number of patients with recurrent stroke, including ischemic and hemorrhagic stroke,\" which the card does not mention."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Tracking long-term disabilities after stroke in people in Taiwan",
+    "goal": "Understand how common different disabilities are after a stroke in Taiwan, and what raises the risk of them.",
+    "description": "Stroke can cause many kinds of disability, including problems with movement, swallowing, thinking, mood and seizures, but past research has mostly looked at how people are doing three months after a stroke. This study follows people after a stroke, using surveys, assessments, scans and blood samples, to see which disabilities develop and how they change over the following year.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "goal: \"Understand how common different disabilities are after a stroke in Taiwan, and what raises the risk of them.\" The record's primary outcome is \"Number of patients with recurrent stroke, including ischemic and hemorrhagic stroke\", which the card never mentions."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07363603",
+  "route": {
+   "tier": "strong",
+   "score": 6,
+   "reasons": [
+    "complex mechanism: antisense",
+    "complex design: dose escalation",
+    "early or combined phase (safety vs effectiveness framing)",
+    "4 primary outcomes"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Antisense drug injected into spinal fluid for children with GNAO1-related epilepsy",
+    "goal": "Investigate whether an antisense drug can reduce seizures and abnormal movements in children with GNAO1 disorder.",
+    "description": "Children with GNAO1 encephalopathy have a rare, severe condition caused by a change in the GNAO1 gene, and it brings seizures and involuntary movements. Researchers hope this drug, delivered by injection into the fluid around the spinal cord and brain, could slow or reduce these symptoms.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Gene therapy",
+    "short_title": "Gene-targeting medicine injected into the spinal fluid for children with GNAO1 epilepsy and movement disorders",
+    "goal": "Evaluate whether a gene-targeting medicine given into the spinal fluid can reduce seizures and abnormal movements in children with GNAO1 disease.",
+    "description": "GNAO1 encephalopathy is a rare genetic brain condition that causes seizures and uncontrolled movements in children. Researchers hope this medicine, designed to act on the faulty gene's activity, could ease these symptoms.",
+    "category_label": "Medicine - Gene therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "category_label: \"Medicine - Gene therapy\" (record describes an antisense oligonucleotide, a BIOLOGICAL intervention, not a gene therapy)"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT05664854",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "Mapping vagus nerve fibers with electrical imaging and stimulation during epilepsy device surgery",
+    "goal": "Understand how different fibers inside the vagus nerve control organs such as the heart and lungs, using electrical imaging and stimulation during surgery.",
+    "description": "Electrical stimulation of the vagus nerve can affect organs beyond the intended target, and the layout of the fibers inside the human neck vagus nerve is largely unknown. People already having a vagal nerve stimulator implanted to treat epilepsy will have electrode cuffs placed around their exposed nerve during that surgery, and researchers hope this could help future nerve stimulation be more precise.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure\" (the registry intervention type is DEVICE: nerve cuff electrodes for spatially selective vagus nerve stimulation and electrical impedance tomography)"
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": "Imaging",
+    "short_title": "Mapping which parts of the vagus nerve serve which organs during vagus nerve stimulator surgery",
+    "goal": "Develop a way to map which parts of the vagus nerve connect to the heart, lungs and other organs in adults having nerve stimulator surgery.",
+    "description": "Stimulating the vagus nerve, which links the brain to many organs, can cause unwanted effects because it is not known which parts of the nerve supply which organs. Researchers hope that mapping the nerve during an operation people are already having to implant a vagus nerve stimulator for epilepsy could help make future stimulation more targeted. Temporary electrode cuffs are placed on the nerve for about 30 minutes during that surgery.\n",
+    "category_label": "Diagnostic research - Imaging",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Diagnostic research - Imaging\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06894264",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": "Talk therapy",
+    "short_title": "Adapted emotion regulation skills therapy for adults with intellectual disability",
+    "goal": "Evaluate whether an adapted, skills-based talk therapy can help adults with intellectual disability manage their emotions better.",
+    "description": "People with intellectual disability can find it hard to regulate their emotions, and few psychotherapies have been adapted for this group. Researchers hope a simplified, illustrated version of Dialectical Behavior Therapy skills training could improve emotion regulation and, in the long run, reduce the use of antipsychotic medicines to manage challenging behaviors.",
+    "category_label": "Therapy - Talk therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": "Talk therapy",
+    "short_title": "Adapted emotion skills therapy for adults with intellectual disability",
+    "goal": "Evaluate whether an adapted talk therapy program can help adults with intellectual disability manage their emotions better.",
+    "description": "People with intellectual disability often have difficulty managing emotions, and therapy adapted to their needs is lacking. Researchers hope this simplified, illustrated skills program could help them handle emotions more easily.Describing the program: it combines group and individual sessions with a psychologist, with support from caregivers or relatives.",
+    "category_label": "Therapy - Talk therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06982586",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": "Transcranial magnetic stimulation (TMS)",
+    "short_title": "Repetitive transcranial magnetic stimulation (rTMS) safety test for children and teens with autism",
+    "goal": "Evaluate whether repetitive transcranial magnetic stimulation is safe for children and teens with autism spectrum disorder.",
+    "description": "Autism spectrum disorder affects social interaction and communication, and the record notes that effective treatment options remain limited. Researchers hope this early study can show whether magnetic pulses delivered to the brain through a device placed on the scalp are safe, and gather early information on possible benefits to guide future larger studies.",
+    "category_label": "Procedure - Transcranial magnetic stimulation (TMS)",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": "Transcranial magnetic stimulation (TMS)",
+    "short_title": "Magnetic brain stimulation for children and teenagers with autism",
+    "goal": "Evaluate whether magnetic stimulation of the brain is safe for children and teenagers with autism.",
+    "description": "Autism affects social interaction and communication and involves repetitive behaviors, and the record states that effective treatment options remain limited. Researchers hope this non-invasive brain stimulation, which uses magnetic pulses applied through the scalp, may prove safe and could show early signs of helping.",
+    "category_label": "Procedure - Transcranial magnetic stimulation (TMS)",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07500363",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "population spans children and adults"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Mobile text messages to help caregivers engage in autism early intervention",
+    "goal": "Determine whether a mobile health program can help caregivers of young autistic children engage more in early intervention.",
+    "description": "Early interventions for young autistic children are often carried out through caregivers, so how involved caregivers are matters. Researchers hope that supportive text messages and educational materials sent to caregivers can help them stay engaged and feel more supported.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Text messages and learning materials to help caregivers engage in early autism intervention for young children",
+    "goal": "Investigate whether a text-message and learning-materials program can help caregivers take part more fully in early intervention for young autistic children.",
+    "description": "Early autism interventions often rely on caregivers working with their child, which can be hard to keep up. Researchers hope that social support messages and educational materials sent to caregivers and their supporters could help caregivers feel more supported and engaged.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Early autism interventions often rely on caregivers working with their child, which can be hard to keep up."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07228845",
+  "route": {
+   "tier": "cheap",
+   "score": 3,
+   "reasons": [
+    "default cheap tier (score 3 < 4)",
+    "3 study arms",
+    "3 interventions"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "3D-printed versus conventional hearing aid ear tips for adults with hearing loss",
+    "goal": "Compare whether 3D-printed ear tips are as comfortable as conventional ones for adults with hearing loss.",
+    "description": "Access to affordable and timely hearing care is a major challenge for many people, partly because hearing aid fittings can be expensive and take a long time to arrange. This trial fits hearing aids with customized 3D-printed or conventional ear tips and compares them, and researchers hope 3D-printed tips could perform as well as or better in comfort, sound quality and fit, while being quicker and cheaper to make.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure\""
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "3D-printed ear tips versus standard ear tips for hearing aid users with hearing loss in both ears",
+    "goal": "Compare 3D-printed ear tips with standard ear tips for comfort and fit in adults with hearing loss in both ears who use hearing aids.",
+    "description": "Hearing care can be costly and slow to receive, which makes it hard for many people to get well-fitted hearing aids. Researchers hope 3D-printed ear tips could turn out to be as comfortable and good-sounding as standard ones, and they will also look at how long each takes to make and what each costs.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure\" (the registry intervention type is DEVICE: hearing aids with customized ear tips worn for 1 week each)"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT05775367",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "3 study arms",
+    "6 conditions"
+   ]
+  },
+  "review_reason": [
+   "Haiku hard flag",
+   "Haiku AI-check issue"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": "Null",
+    "short_title": "Cochlear implant placed during surgery for infants and toddlers with single-sided deafness",
+    "goal": "Investigate whether cochlear implantation can improve hearing in infants and toddlers with deafness in one ear.",
+    "description": "Children with deafness in one ear often have difficulty hearing speech in noisy places and judging where sounds come from. Researchers hope that giving young children access to sound through a cochlear implant, a device placed in the ear by surgery, could improve their hearing and auditory development.",
+    "category_label": "Surgery - Null",
+    "subcategory_off_list": true
+   },
+   "flags": [
+    [
+     "subcategory_not_on_list",
+     "hard",
+     "Null"
+    ]
+   ],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Children with deafness in one ear often have difficulty hearing speech in noisy places and judging where sounds come from."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": null,
+    "short_title": "Cochlear implant surgery for infants and toddlers deaf in one ear",
+    "goal": "Evaluate whether cochlear implants are safe and help young children who are deaf in one ear hear better.",
+    "description": "Children deaf in one ear can have trouble hearing in noisy places and telling where sounds come from. Researchers hope a cochlear implant, a device placed in the ear during surgery to provide access to sound, could help young children hear and develop speech and language.",
+    "category_label": "Surgery",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT05402813",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "3 study arms",
+    "7 conditions",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Following hearing loss over time in children up to 16 with GJB2 or OTOF gene changes",
+    "goal": "Understand how hearing loss develops and changes over time in children up to 16 with GJB2 or OTOF gene changes.",
+    "description": "Hearing loss caused by changes in the GJB2 or OTOF genes is studied here by following children over time. The study will collect routine hearing tests, including pure tone audiometry (tests of hearing at different sound pitches) and electrical hearing tests (ABR and OAE), along with answers to quality of life questionnaires, to learn how hearing and daily life change as children grow.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Following hearing changes in children with inherited hearing loss from GJB2 or OTOF gene changes",
+    "goal": "Understand how hearing loss caused by changes in the GJB2 or OTOF genes develops over time in children up to 16 years old.",
+    "description": "Researchers will follow children with these inherited forms of hearing loss over time, collecting routine hearing test results and quality of life questionnaire answers. They want to learn how hearing and related test results change as children grow.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06394310",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": "Dry needling",
+    "short_title": "Dry needling to ease muscle stiffness in adults with multiple sclerosis",
+    "goal": "Determine whether dry needling can reduce muscle stiffness and improve balance and walking in people with multiple sclerosis.",
+    "description": "People with multiple sclerosis can experience spasticity, meaning muscle tightness, which this trial aims to address. Dry needling uses tiny needles, similar to those used in acupuncture, placed into muscle spots to target stiffness; researchers hope it may also help improve balance and walking.",
+    "category_label": "Procedure - Dry needling",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Determine whether dry needling can reduce muscle stiffness and improve balance and walking in people with multiple sclerosis."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": "Dry needling",
+    "short_title": "Dry needling with tiny needles for muscle tightness in people with multiple sclerosis",
+    "goal": "Investigate whether dry needling can reduce muscle tightness and improve walking and balance in people with multiple sclerosis.",
+    "description": "Multiple sclerosis can cause muscle tightness, called spasticity, which can make moving and balancing harder. Researchers hope dry needling, which uses tiny needles placed in tight muscles such as the calf, could offer a minimally invasive, medication-free way to ease stiffness and improve mobility.",
+    "category_label": "Procedure - Dry needling",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Investigate whether dry needling can reduce muscle tightness and improve walking and balance in people with multiple sclerosis."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07333196",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "6 primary outcomes",
+    "9 conditions"
+   ]
+  },
+  "review_reason": [
+   "Haiku hard flag"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Following adults with autoimmune diseases of the nerves, brain, spinal cord and muscles over time",
+    "goal": "Understand how neurological autoimmune disorders progress and respond to treatment over time in a real-world group of patients.",
+    "description": "These immune-driven diseases attack the nerves, brain, spinal cord or muscles, and treatment outcomes vary widely between patients. Randomized trials often use narrow patient groups and short follow-up, so they may miss how these diseases unfold in everyday clinical care. Researchers will follow participants and record measures such as disability scores, muscle strength and relapse rates, and hope the results could help guide future treatment decisions.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "jargon_in_description",
+     "soft",
+     "Randomized"
+    ],
+    [
+     "observational_description_hopes",
+     "hard",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Long-term real-world follow-up of adults with autoimmune diseases of the nerves and muscles",
+    "goal": "Understand how autoimmune nerve and muscle diseases, such as multiple sclerosis and myasthenia gravis, progress and respond to usual care over time.",
+    "description": "These immune system diseases attack the brain, nerves or muscles, and patients can differ widely in symptoms, relapses and how they respond to treatment. Researchers will follow adults receiving their usual care, measuring disability, relapses and side effects, to learn more about how these conditions unfold in everyday practice.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07526493",
+  "route": {
+   "tier": "strong",
+   "score": 6,
+   "reasons": [
+    "3 interventions",
+    "complex design: dose escalation",
+    "early or combined phase (safety vs effectiveness framing)",
+    "7 conditions"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Cell therapy",
+    "short_title": "Engineered immune cell injection for relapsed antibody-mediated neurological autoimmune diseases",
+    "goal": "Evaluate whether an injection of donor-derived, engineered immune cells is safe and well tolerated in people with relapsed antibody-mediated neurological autoimmune diseases.",
+    "description": "In these conditions, the immune system produces antibodies that attack nerves, muscles or the brain, and the disease can return or not respond to current treatment. Participants receive chemotherapy drugs to prepare the body, then an infusion of immune cells engineered to target CD19, a protein found on certain immune cells involved in the attack. Researchers hope this approach could eventually offer a new option for people whose disease has not responded to existing treatments.",
+    "category_label": "Medicine - Cell therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Cell therapy",
+    "short_title": "Donor-derived engineered immune cells for autoimmune nerve and muscle diseases that returned or resisted treatment",
+    "goal": "Evaluate whether engineered immune cells from donors are safe for adults with autoimmune diseases of the nerves and muscles that have returned or not responded to treatment.",
+    "description": "Some autoimmune diseases of the nervous system come back or do not respond to treatment, because the body's own antibodies attack healthy nerves or muscles. Researchers hope engineered immune cells that target the cells making these antibodies could one day offer a new option for these conditions.}",
+    "category_label": "Medicine - Cell therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "short_title: \"Donor-derived engineered immune cells for autoimmune nerve and muscle diseases that returned or resisted treatment\" (the record's conditions include MS, NMOSD and autoimmune encephalitis, which affect the brain and spinal cord rather than only nerves and muscles)"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07602283",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "4 primary outcomes",
+    "5 conditions"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Group drumming sessions to study pain and brain responses in people with early Alzheimer's",
+    "goal": "Understand how group drumming affects pain responses in people with early Alzheimer's disease or mild cognitive impairment.",
+    "description": "People with Alzheimer's disease or mild cognitive impairment may have changes in how they sense pain and how their brain responds to it. This trial compares group drumming with group music listening, measuring pain, brain activity, heart rate and stress-related hormones in participants and their caregiving partners. Researchers hope these findings could help explain how drumming may influence pain and brain function in this group.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Group drumming sessions to affect pain in people with early Alzheimer's disease and their caregivers",
+    "goal": "Investigate whether group drumming can change pain responses and brain activity in people with early Alzheimer's disease or memory problems.",
+    "description": "Pain and memory loss can be hard to live with, and little is known about how music-based activities affect pain in people with early Alzheimer's disease. Researchers hope this study could show how group drumming, done together with a caregiver partner, affects pain, stress hormones and brain activity.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07786116",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "7 primary outcomes",
+    "22 conditions"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Supplement",
+    "subcategory": "Probiotic",
+    "short_title": "Probiotic capsules to lower gut methane in people with Parkinson's disease",
+    "goal": "Investigate whether a daily probiotic capsule can lower high gut methane levels in people with Parkinson's disease.",
+    "description": "Gut problems such as constipation are common in people with Parkinson's and are thought to be linked to how the disease progresses, but the reason is unclear. Methane, a gas made by microorganisms in the gut, is measured by a simple breath test and is often higher in people with Parkinson's. Researchers hope that lowering methane with a probiotic could help them understand whether gut changes affect the disease.",
+    "category_label": "Supplement - Probiotic",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "supplement_category_without_supplement_type",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Gut problems such as constipation are common in people with Parkinson's"
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Gut methane and the progression of Parkinson's disease and memory conditions",
+    "goal": "Understand how gut methane, measured by a breath test, relates to gut problems and disease progression in Parkinson's and memory conditions.",
+    "description": "This study will measure breath methane and follow gut symptoms, blood and stool markers, and clinical symptoms over time in people with Parkinson's, people at higher risk of it, people with memory and thinking problems, and healthy volunteers. A smaller part will look at whether a daily probiotic capsule changes methane levels in some people with Parkinson's. Researchers want to learn how gut changes may be linked to these brain conditions.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Observational study\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT04123314",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 conditions"
+   ]
+  },
+  "review_reason": [
+   "random sample"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Psychedelic",
+    "short_title": "Psilocybin to treat depression in people with mild memory loss or early Alzheimer's disease",
+    "goal": "Investigate whether psilocybin can safely ease depression in people with mild cognitive impairment or early Alzheimer's.",
+    "description": "Depression can affect people with mild cognitive impairment or early Alzheimer's disease. Researchers hope that psilocybin, a hallucinogenic drug given under supportive conditions, may ease depression and may also improve quality of life for these people.",
+    "category_label": "Medicine - Psychedelic",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Psychedelic",
+    "short_title": "Psilocybin (psychedelic mushroom compound) for depression in mild memory loss or early Alzheimer's disease",
+    "goal": "Evaluate whether psilocybin, a psychedelic drug, is safe and can ease depression in people with mild memory problems or early Alzheimer's disease.",
+    "description": "People with mild memory problems or early Alzheimer's disease can also live with depression, which may affect their quality of life. Researchers hope psilocybin, given in a supportive setting, could help ease depression and improve quality of life in this group.",
+    "category_label": "Medicine - Psychedelic",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06090591",
+  "route": {
+   "tier": "strong",
+   "score": 4,
+   "reasons": [
+    "6 study arms",
+    "5 primary outcomes",
+    "4 conditions"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Long-term follow-up of heart patients treated for heart failure, irregular heartbeat or heart attack",
+    "goal": "Understand how patients treated for heart failure, irregular heartbeat or acute coronary syndrome fare over time.",
+    "description": "Patients with these heart conditions receive treatments such as heart failure medicines (SGLT-2 inhibitors), implanted heart rhythm devices like defibrillators and pacemakers, and suction removal of blood clots, and doctors want to learn how they do over the long term. This single-centre registry follows patients treated in one hospital's cardiology department and records outcomes including cardiovascular deaths, freedom from irregular heartbeats, bleeding, and levels of a blood marker of heart strain (NT-proBNP).",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Long-term follow-up of heart patients treated at one hospital's cardiology department",
+    "goal": "Understand how patients with heart failure, irregular heartbeat, atrial fibrillation or acute coronary syndrome do over time after their usual heart treatments.",
+    "description": "This registry follows adults treated at one university hospital's cardiology department, including people with heart attacks, heart failure, atrial fibrillation, and those who receive heart devices or procedures. Researchers will record outcomes such as deaths from heart causes, heart rhythm problems, bleeding, and a blood marker of heart strain, to learn more about how these patients fare.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06500988",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Digital program to help adults with atrial fibrillation manage their condition and episodes",
+    "goal": "Evaluate whether a digital toolkit can improve quality of life in adults with atrial fibrillation, an irregular heartbeat.",
+    "description": "Atrial fibrillation episodes can cause anxiety and reduce quality of life, and patients need to learn about their treatment options and lifestyle changes. Researchers hope this digital program, which guides patients in learning about atrial fibrillation care, starting and sticking with recommended therapies and lifestyle changes, and managing episodes, could improve how patients feel day to day.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Lifestyle",
+    "subcategory": null,
+    "short_title": "A digital program to help adults manage atrial fibrillation and improve quality of life",
+    "goal": "Evaluate whether one digital program for managing atrial fibrillation can improve quality of life and reduce time spent in an irregular heartbeat.",
+    "description": "Atrial fibrillation is an irregular heartbeat, and episodes can bring anxiety and lower quality of life. Researchers hope a digital toolkit that teaches patients about their options, supports healthy habits and treatment use, and guides them during episodes could help them feel more in control.",
+    "category_label": "Lifestyle",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Lifestyle\""
+    },
+    {
+     "type": "objective_misrepresented",
+     "evidence": "\"goal\": \"Evaluate whether one digital program for managing atrial fibrillation can improve quality of life and reduce time spent in an irregular heartbeat.\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT05543278",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Amiodarone medicine after non-bypass heart surgery to prevent irregular heartbeat",
+    "goal": "Determine whether amiodarone, a heart rhythm medicine, can reduce irregular heartbeat after non-bypass heart surgery.",
+    "description": "Irregular heartbeat, called atrial fibrillation, is common after heart surgery, affecting up to 1 in 3 patients. Amiodarone has been shown to help prevent it after bypass surgery, but concerns about side effects such as slow heart rate, low blood pressure and lung toxicity have limited its use, so researchers hope to learn whether it can reduce irregular heartbeat safely after other types of heart surgery.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Short course of amiodarone after heart surgery to prevent irregular heart rhythm",
+    "goal": "Determine whether a short course of amiodarone after heart surgery can prevent irregular heart rhythm in adults.",
+    "description": "Atrial fibrillation, an irregular heart rhythm, is common after heart surgery, and the record says up to 1 in 3 patients experience it. Amiodarone is a heart rhythm medicine that has not been widely used for prevention because of side effect concerns, and researchers hope a short course could lower this rhythm problem without significantly more side effects. People in this study are already having heart surgery that is not a coronary artery bypass.}",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06631287",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 conditions"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Baricitinib tablets to improve thinking and breathing symptoms in adults with Long COVID",
+    "goal": "Determine whether baricitinib, a pill that calms the immune system, can improve brain function in people with Long COVID.",
+    "description": "Long COVID can cause lasting problems with thinking, memory and breathing that continue long after the initial infection. Researchers hope that baricitinib, an immune-calming pill, might ease these lasting symptoms and improve daily function.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Baricitinib tablets for lasting brain and breathing symptoms of Long COVID",
+    "goal": "Investigate whether baricitinib, an anti-inflammatory pill, can improve thinking and other lasting symptoms in adults with Long COVID.",
+    "description": "Some people continue to have symptoms such as problems with thinking, tiredness and breathlessness long after a COVID-19 infection. Researchers hope baricitinib, a medicine that calms the immune system, could ease these symptoms.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT04362150",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 primary outcomes"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Studying long-term immune responses in adults recovered from COVID-19",
+    "goal": "Understand why immune responses after COVID-19 infection vary between people over the long term, by studying volunteers who have recovered.",
+    "description": "Long after recovering from COVID-19, people can differ widely in how their immune systems respond, and the reasons are not well understood. This study collects and stores samples from recovered volunteers along with detailed health information, so researchers can study virus, immune and other host factors over time.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Goal: \"Understand why immune responses after COVID-19 infection vary between people over the long term\" \u2014 the record's primary outcomes are only participant age, sex, race/ethnicity, and proportion previously hospitalized, a descriptive specimen-bank characterization rather than a question about why responses vary."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Following people who have recovered from COVID-19 to understand long-term effects on the body",
+    "goal": "Understand how the immune system responds over time in people who have recovered from COVID-19, and why this differs between individuals.",
+    "description": "This study follows adults who have recovered from a COVID-19 infection and collects clinical information and samples, such as blood, to build a research sample bank. Researchers want to learn more about the virus, the immune system and personal factors that shape long-term responses to COVID-19.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "collects clinical information and samples, such as blood, to build a research sample bank"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06883513",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "random sample"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Hands-on osteopathic manual therapy to ease long COVID symptoms in adults",
+    "goal": "Investigate whether a hands-on osteopathic manual therapy protocol can improve a range of symptoms in people with long COVID.",
+    "description": "Some people have symptoms that last long after a COVID-19 infection, including loss of smell. A small earlier study suggested that a specific osteopathic manual therapy protocol may improve smell, and researchers hope this hands-on approach could also help with other long COVID symptoms.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Hands-on osteopathic treatment for people with long COVID symptoms",
+    "goal": "Investigate whether hands-on osteopathic treatment can improve symptoms in adults with long COVID.",
+    "description": "People with long COVID can live with ongoing symptoms after the initial infection has passed. Osteopathic manipulative therapy uses gentle hands-on techniques on the body, and researchers hope this approach could help ease a broader range of long COVID symptoms.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07652034",
+  "route": {
+   "tier": "cheap",
+   "score": 3,
+   "reasons": [
+    "default cheap tier (score 3 < 4)",
+    "conflicting source information: registered observational but lists a drug/device/procedure intervention"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Tracking headache changes in adults with migraine who have middle meningeal artery embolization",
+    "goal": "Understand how migraine headaches change over time after middle meningeal artery embolization.",
+    "description": "Migraine can bring repeated headaches that affect work, daily activities and quality of life. This registry collects information that patients report during routine care from adults who have had, or are planning, middle meningeal artery embolization, a procedure that blocks a small blood vessel around the brain. Researchers want to learn how headache frequency, severity, medicine use and migraine-related disability change over time.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Tracking migraine changes in adults after a procedure that blocks a blood vessel near the brain",
+    "goal": "Understand how headache frequency and daily life change over time in adults with migraine who have middle meningeal artery embolization.",
+    "description": "This study looks at information already recorded during routine care from adults with migraine who have had, or plan to have, a procedure that blocks a small artery covering the brain. Researchers will follow headache frequency and severity, medication use, disability, quality of life and side effects over time, without changing anyone's care.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "eligibility_implication_wrong",
+     "evidence": "This study looks at information already recorded during routine care from adults with migraine who have had, or plan to have, a procedure that blocks a small artery covering the brain."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07751497",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Rimegepant versus flunarizine to prevent vestibular migraine in adults",
+    "goal": "Determine whether rimegepant, a migraine-blocking tablet, is not inferior to flunarizine in preventing dizziness and vertigo episodes in adults with vestibular migraine.",
+    "description": "Vestibular migraine causes repeated episodes of dizziness or vertigo, often with migraine headaches, and it is one of the most frequent diagnoses in dizziness clinics. Little high-quality evidence exists to guide its preventive treatment. Researchers hope this comparison could help identify a useful preventive option for people living with this condition.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Determine whether rimegepant, a migraine-blocking tablet, is not inferior to flunarizine in preventing dizziness and vertigo episodes in adults with vestibular migraine."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Rimegepant compared with flunarizine to prevent vestibular migraine attacks in adults",
+    "goal": "Compare rimegepant with flunarizine to see whether rimegepant works as well at preventing dizziness and vertigo days in adults with vestibular migraine.",
+    "description": "Vestibular migraine causes repeated episodes of dizziness or vertigo, often with migraine headaches, and there is little high-quality evidence to guide preventive treatment. Researchers hope rimegepant, a newer medicine that blocks a protein involved in migraine attacks, could prove to be an option as good as flunarizine, a medicine commonly used for prevention in some countries.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07568496",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku hard flag",
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": "Nerve block",
+    "short_title": "Greater occipital nerve block to help people with migraine and medication overuse headache",
+    "goal": "Investigate whether a nerve block injection of numbing medicine and steroid can reduce medication overuse headache in people with migraine.",
+    "description": "Medication overuse headache develops when frequent painkiller use for migraine causes ongoing headaches, and cutting back on these painkillers often brings withdrawal headaches. Researchers hope an injection that blocks a nerve at the back of the head, given as a bridge during this process, could reduce these headaches.",
+    "category_label": "Procedure - Nerve block",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "claims_condition_is_common",
+     "hard",
+     "frequent"
+    ]
+   ],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure - Nerve block\""
+    },
+    {
+     "type": "unsupported_patient_benefit",
+     "evidence": "\"short_title\": \"Greater occipital nerve block to help people with migraine and medication overuse headache\""
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": "Nerve block",
+    "short_title": "Nerve block injection at the back of the head for migraine with medication overuse headache",
+    "goal": "Determine whether a nerve block injection at the back of the head can help people with migraine and medication overuse headache.",
+    "description": "Medication overuse headache, caused by taking too many pain medicines, is hard to treat, and stopping the medicines can bring withdrawal headaches. Researchers hope a numbing and anti-inflammatory injection near a nerve at the back of the head could help people through this stage.",
+    "category_label": "Procedure - Nerve block",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "claims_about_existing_treatments",
+     "hard",
+     "many pain medicines, is hard"
+    ]
+   ],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure - Nerve block\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07280780",
+  "route": {
+   "tier": "strong",
+   "score": 4,
+   "reasons": [
+    "conflicting source information: registered observational but lists a drug/device/procedure intervention",
+    "5 conditions"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet",
+   "Haiku AI-check issue"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Blood sugar changes after epidural steroid injections in people with diabetes",
+    "goal": "Understand how blood sugar changes after a spinal steroid injection in people with and without diabetes.",
+    "description": "Epidural steroid injections are used for back and leg pain from spinal conditions, but their effect on blood sugar is not fully known, especially in people with type 2 diabetes. This study will track blood sugar continuously with a wearable sensor in adults with type 2 diabetes and in adults without diabetes, before and after the injection.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "eligibility_implication_wrong",
+     "evidence": "\"short_title\": \"Blood sugar changes after epidural steroid injections in people with diabetes\" implies only people with diabetes take part, but the record includes a non-diabetes comparison group (\"Non-Diabetes group\")."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Tracking blood sugar after spinal steroid injections in people with and without type 2 diabetes",
+    "goal": "Understand how blood sugar changes after a steroid injection near the spine in people with and without type 2 diabetes.",
+    "description": "Steroid injections near the spine are used for nerve pain from conditions like spinal stenosis or a herniated disc, and steroids can affect blood sugar. Researchers will use a small arm sensor to follow glucose levels around the injection, to learn whether people with diabetes see higher or longer-lasting rises than people without diabetes.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07595549",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "5 study arms"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Once-monthly berobenatide injection for adults with overweight or obesity",
+    "goal": "Determine whether a once-monthly injected medicine called berobenatide can help adults with overweight or obesity lose weight.",
+    "description": "Many adults with overweight or obesity find it hard to lose weight and keep it off. Researchers hope berobenatide, a medicine given as a shot under the skin once a month, could help people lose weight.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Many adults with overweight or obesity find it hard to lose weight and keep it off."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Monthly injection of a new weight-loss medicine for adults with overweight or obesity",
+    "goal": "Investigate whether a once-monthly injected medicine can help adults with overweight or obesity lose weight.",
+    "description": "Many adults with overweight or obesity look for ways to lose weight. Researchers hope this new medicine, given as a shot under the skin once a month, could help people lose weight.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "exaggerated_innovation",
+     "evidence": "\"Monthly injection of a new weight-loss medicine for adults with overweight or obesity\""
+    },
+    {
+     "type": "exaggerated_innovation",
+     "evidence": "\"Researchers hope this new medicine, given as a shot under the skin once a month, could help people lose weight.\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07428746",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Semaglutide for muscle and bone health in older women with type 2 diabetes",
+    "goal": "Determine whether semaglutide, a diabetes medicine, affects muscle strength in older women with type 2 diabetes.",
+    "description": "It is not yet clear how semaglutide, a weekly self-injected medicine approved for type 2 diabetes, affects muscle strength and bone health in older women who already take it as part of routine care. Researchers hope to learn how this treatment affects muscle and bone health in this group.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Diabetes injection medicine and its effect on muscle and bone in women over 65",
+    "goal": "Determine whether a weekly diabetes injection medicine affects muscle strength and bone health in older women with type 2 diabetes.",
+    "description": "Older women with type 2 diabetes can be at risk of weak muscles and fragile bones. People in this study receive this medicine as part of their routine diabetes care, and researchers hope to learn how it affects muscle and bone health.}",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Determine whether a weekly diabetes injection medicine affects muscle strength and bone health in older women with type 2 diabetes."
+    },
+    {
+     "type": "unsupported_claim",
+     "evidence": "Older women with type 2 diabetes can be at risk of weak muscles and fragile bones."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07091344",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "8 primary outcomes"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": "Virtual reality",
+    "short_title": "Virtual reality avatar therapy for distressing voices in adults with psychosis",
+    "goal": "Understand how thinking skills, such as emotion recognition and metacognition, relate to changes in people with psychosis after virtual reality avatar therapy.",
+    "description": "Some people with psychosis keep hearing distressing voices even while receiving treatment. This therapy uses virtual reality to let patients interact with a computer-generated avatar representing their dominant voice, and researchers hope to learn how thinking, social understanding and past trauma may affect how well it works, which could help shape more personalized approaches.",
+    "category_label": "Therapy - Virtual reality",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": "Virtual reality",
+    "short_title": "Virtual reality avatar therapy for distressing voices in people with psychosis",
+    "goal": "Understand how thinking skills, social understanding and trauma history relate to results of virtual reality avatar therapy for people with psychosis who hear distressing voices.",
+    "description": "Some people with psychosis keep hearing distressing voices even with treatment. In this therapy, patients face a computer-generated character that represents their main voice while using a virtual reality headset. Researchers hope that understanding what shapes how people respond could help tailor this therapy to individual needs in the future.",
+    "category_label": "Therapy - Virtual reality",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07152184",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "4 study arms"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Lowering or keeping the same antipsychotic dose in people with schizophrenia spectrum disorder",
+    "goal": "Determine whether lowering antipsychotic doses or keeping them the same helps people with schizophrenia spectrum disorder recover daily functioning, depending on their type of psychosis.",
+    "description": "Many people with schizophrenia spectrum disorder ask to reduce or stop their antipsychotic medicine once their symptoms are stable, but doctors are often unsure how to do this safely. Researchers hope this trial can show whether lowering the dose works better for some patients than others, depending on the type of psychosis pattern they have.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Lowering versus keeping antipsychotic doses in adults with schizophrenia spectrum disorders",
+    "goal": "Compare lowering antipsychotic doses with keeping them the same in stable adults with schizophrenia, and whether the best approach depends on the type of psychosis.",
+    "description": "Many people with schizophrenia who are doing well ask to reduce or stop their antipsychotic medicine, but doctors are unsure how to do this safely. Researchers hope this could help show who might do well with a lower dose.}",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06749041",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "7 conditions"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "How the body breaks down clozapine and its side effects in therapy-resistant schizophrenia",
+    "goal": "Understand how the body breaks down clozapine and how this relates to side effects in therapy-resistant schizophrenia.",
+    "description": "Clozapine is a medicine for schizophrenia that has not responded to other treatments, but it can cause side effects such as heart, blood and bowel problems. It is also unclear when the best time is to measure its level in the blood for people who take it once or twice a day. This study will follow people taking clozapine and measure blood levels, side effects, and markers of physical health and hormones, and will look at genetic factors that may affect how clozapine is processed.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "How the body processes clozapine, and the best time to measure it, in treatment-resistant schizophrenia",
+    "goal": "Understand how the body breaks down clozapine and how this relates to side effects in people with treatment-resistant schizophrenia.",
+    "description": "Clozapine is a medicine for schizophrenia that has not improved with other treatments, but it can cause side effects such as constipation and changes in blood sugar and heart health. Researchers will measure clozapine and its breakdown product in the blood, along with inflammation, physical health checks and symptoms, and look at whether blood taken 12 hours after a dose is a good time to measure it. They want to learn how treatment could be better tailored to each person.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07646158",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": null,
+    "short_title": "Two methods of aligning the knee implant during knee replacement in patients with obesity",
+    "goal": "Compare a technology-assisted and a manual knee replacement alignment method to see which gives better knee motion and recovery in patients with obesity.",
+    "description": "People with knee osteoarthritis and obesity who need a total knee replacement may have this surgery, and both alignment methods used in the study are standard care. Researchers hope to learn which method helps these patients bend and move their knee better and recover well after surgery.",
+    "category_label": "Surgery",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": null,
+    "short_title": "Two ways of aligning the implant in knee replacement surgery for people with obesity",
+    "goal": "Compare robotic or computer-assisted implant placement with manual instrument placement in knee replacement for people with knee arthritis and higher body weight.",
+    "description": "People with higher body weight who have knee replacement surgery may face different recovery and knee movement than others. Researchers hope to learn whether one way of positioning the knee implant leads to better knee motion, function and recovery.",
+    "category_label": "Surgery",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "People with higher body weight who have knee replacement surgery may face different recovery and knee movement than others."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06576583",
+  "route": {
+   "tier": "strong",
+   "score": 8,
+   "reasons": [
+    "4 study arms",
+    "3 interventions",
+    "ambiguous patient experience: medicinal + operative",
+    "complex mechanism: stem cell"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": "Cell therapy",
+    "short_title": "Engineered nasal cartilage cells implanted during surgery for kneecap osteoarthritis",
+    "goal": "Compare engineered cartilage grown from nasal cells with standard surgeries for kneecap osteoarthritis in adults.",
+    "description": "Treatment for kneecap osteoarthritis depends on how advanced the disease is, ranging from a bone-drilling repair to a kneecap joint replacement. Researchers hope a graft made from a patient's own nasal cartilage cells, implanted during an operation, could offer another way to repair the damaged joint.",
+    "category_label": "Surgery - Cell therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": "Cell therapy",
+    "short_title": "Lab-grown cartilage from nasal cells implanted during knee surgery for patellofemoral osteoarthritis",
+    "goal": "Determine whether implanting cartilage grown from a patient's own nasal cells can improve knee function and pain in people with osteoarthritis behind the kneecap.",
+    "description": "Patellofemoral osteoarthritis is wear of the joint between the kneecap and thigh bone, and it can cause knee pain and limit movement. Researchers hope that cartilage grown from a person's own nasal cells and implanted into the knee during surgery could offer a better way to treat the damaged joint than the surgical options used now.",
+    "category_label": "Surgery - Cell therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07550231",
+  "route": {
+   "tier": "strong",
+   "score": 4,
+   "reasons": [
+    "4 study arms",
+    "7 interventions",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Testing different doses of AD-211 pill for knee osteoarthritis pain",
+    "goal": "Determine which dose of the AD-211 tablet best reduces pain during activity in adults with knee osteoarthritis.",
+    "description": "Knee osteoarthritis can cause pain when people move or are active, and this trial compares several doses of AD-211, a tablet taken by mouth, to see which one works best for that pain. Researchers hope the results will identify a dose that could be useful for relieving knee pain in future patients.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Tablet medicine taken twice daily for knee osteoarthritis pain, testing different doses",
+    "goal": "Determine which dose of a new tablet medicine works best for adults with knee osteoarthritis.",
+    "description": "Knee osteoarthritis can cause pain during everyday activity. Researchers hope this study can help find the dose of this new medicine that best eases knee pain.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "exaggerated_innovation",
+     "evidence": "Determine which dose of a new tablet medicine works best for adults with knee osteoarthritis. ... help find the dose of this new medicine that best eases knee pain."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07936799",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": "Blood test",
+    "short_title": "Blood test to guide care for pregnant people with chronic high blood pressure",
+    "goal": "Evaluate whether a blood test for preeclampsia can be used to guide care in pregnant people with chronic high blood pressure.",
+    "description": "Pregnant people with chronic high blood pressure can develop preeclampsia, a pregnancy complication, and are often checked for it during emergency visits or hospital stays. Researchers hope a blood test measuring two proteins linked to preeclampsia could help clinicians decide on care, and this pilot study checks whether such a test can be used in this way.",
+    "category_label": "Diagnostic research - Blood test",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": "Blood test",
+    "short_title": "Blood test to help guide care for pregnant women with chronic high blood pressure",
+    "goal": "Evaluate whether a blood test for preeclampsia can help doctors manage pregnancies in women with chronic high blood pressure.",
+    "description": "Pregnant women with long-term high blood pressure are sometimes evaluated for preeclampsia, a pregnancy complication that raises blood pressure, and it can be hard to tell if it is developing. Researchers hope a blood test measuring two pregnancy-related proteins could help care teams avoid unneeded hospital stays or early deliveries.",
+    "category_label": "Diagnostic research - Blood test",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "feasibility_trial_described_as_effectiveness",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "phase_confusion",
+     "evidence": "Goal: \"Evaluate whether a blood test for preeclampsia can help doctors manage pregnancies in women with chronic high blood pressure.\" The record describes a pilot feasibility study whose primary outcomes are recruitment rate and protocol adherence in the reveal arm, not whether the test improves management."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06687265",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "complex mechanism: vector"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Metformin pills to lower high liver blood pressure in people with cirrhosis",
+    "goal": "Determine whether metformin, a diabetes medicine, can lower high liver blood pressure in people with cirrhosis.",
+    "description": "Portal hypertension is high pressure in the veins that carry blood through the liver, and it can lead to fluid in the belly and bleeding from swollen veins in the food pipe. About 40% of patients do not respond well to carvedilol, the medicine recommended to lower this pressure. Researchers hope metformin could help further lower liver vein pressure in people already taking carvedilol.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Metformin to lower liver blood vessel pressure in people with cirrhosis already taking carvedilol",
+    "goal": "Determine whether metformin can lower high pressure in the liver's blood vessels in people with cirrhosis already taking carvedilol.",
+    "description": "Cirrhosis can raise pressure in the blood vessels of the liver, which can lead to serious complications such as fluid build-up and bleeding. Some people taking the standard medicine carvedilol do not see their pressure fall enough. Researchers hope metformin, a widely known diabetes medicine, could add to the pressure-lowering effect.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "claims_about_existing_treatments",
+     "hard",
+     "standard medicine carvedilol do not"
+    ]
+   ],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06941441",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 primary outcomes"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": "Physical therapy",
+    "short_title": "Remotely monitored home exercise for people with pulmonary arterial hypertension",
+    "goal": "Evaluate whether a remotely monitored home exercise program is practical for people with pulmonary arterial hypertension.",
+    "description": "People with pulmonary arterial hypertension who are already starting sotatercept treatment are the group studied. Researchers hope a tailored home exercise program, tracked with a wrist-worn fitness tracker that also measures blood oxygen levels, could be a practical way to support their physical function.",
+    "category_label": "Therapy - Physical therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Lifestyle",
+    "subcategory": "Exercise",
+    "short_title": "At-home exercise program for people with pulmonary arterial hypertension starting sotatercept",
+    "goal": "Evaluate whether a remotely monitored home exercise program is practical for adults with pulmonary arterial hypertension starting a new medicine.",
+    "description": "Pulmonary arterial hypertension is a condition of high blood pressure in the lung arteries, and the record describes exercise during new drug treatment as something still to be explored. Researchers hope a tailored home program, tracked with a wrist-worn fitness tracker and oxygen monitoring, could help people stay active and function better while they start sotatercept.",
+    "category_label": "Lifestyle - Exercise",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "exaggerated_innovation",
+     "evidence": "Goal: \"...adults with pulmonary arterial hypertension starting a new medicine.\" Description: \"...exercise during new drug treatment...\" The record describes sotatercept only as the therapy patients initiate and does not call it new."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07558954",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Family-empowered lung rehabilitation at home for school-age children with asthma",
+    "goal": "Determine whether a family-empowered lung rehabilitation program can improve asthma control in school-age children.",
+    "description": "Good day-to-day asthma control is key to how well children with asthma can live their lives, and it depends on how the condition is managed at home. Researchers hope that involving families through education, skills training and home-based guidance could help children gain better control of their asthma.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Good day-to-day asthma control is key to how well children with asthma can live their lives, and it depends on how the condition is managed at home."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Family-led lung rehabilitation program at home for school-age children with asthma",
+    "goal": "Evaluate whether a family-involved lung rehabilitation program can improve asthma control in school-age children.",
+    "description": "Children with asthma need ongoing care to keep their symptoms under control, and families play a big part in that care. Researchers hope a program that teaches families and guides rehabilitation at home could help children keep their asthma better controlled.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07570394",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 primary outcomes"
+   ]
+  },
+  "review_reason": [
+   "random sample"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Real-world safety tracking of a COPD and asthma medicine, Breztri, in Korea",
+    "goal": "Determine how often side effects occur in Korean patients with COPD or asthma who are treated with Breztri in routine clinical practice.",
+    "description": "Korean regulators asked for this follow-up after approval of Breztri, a medicine used for COPD and asthma, to check its safety in everyday care. Researchers will record side effects, including serious and unexpected ones, and will also look at how well the medicine works in a broader group of patients.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Safety of the Breztri inhaler in everyday use for people with COPD or asthma in Korea",
+    "goal": "Understand how safe the Breztri inhaler is for people with COPD or asthma when used in everyday care in Korea.",
+    "description": "Before a medicine is widely used, it is tested in a limited group of people, so some side effects may only appear in everyday care. Researchers will follow people with COPD or asthma who are using this inhaler as part of their usual care in Korea, to record any side effects and see how well it works in daily practice.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07412119",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "population spans children and adults"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Understanding asthma control and mental health in teenagers with asthma",
+    "goal": "Understand how well teenagers with asthma are controlling their disease and how anxiety and depression relate to it.",
+    "description": "Teenagers with asthma may have negative feelings about their treatment and long-term control, which can affect medication use and disease control. Researchers will ask teenagers with asthma to complete questionnaires on asthma control, anxiety, depression, self-management and readiness for adult care, and want to learn how these factors fit together.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Goal: \"how anxiety and depression relate to it.\" Description: \"want to learn how these factors fit together.\" The record's objectives are to assess disease control, evaluate psychological well-being, and understand self-management and transition readiness, with primary outcomes of anxiety state and depression state. It does not state an aim to examine how anxiety and depression relate to disease control."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Asthma control and mental health in teenagers with asthma, using questionnaires",
+    "goal": "Understand how well teenagers with asthma control their condition, and how their mood, anxiety and self-management skills relate to it.",
+    "description": "Teenagers with asthma may feel negative emotions about long-term treatment, which can affect how regularly they take medicine and how well their asthma is controlled. Researchers will have teenagers complete questionnaires on asthma control, anxiety, depression, self-management and readiness for adult care, to learn more about these links. No treatment is given or changed.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07316049",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "complex design: platform"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "AI decision support tool for clot-removing or clot-dissolving treatment in acute stroke",
+    "goal": "Determine whether an AI-based decision support system can help doctors treat acute ischemic stroke patients with reperfusion therapy and improve recovery at 90 days.",
+    "description": "Doctors must decide quickly which stroke patients can safely receive clot-dissolving or clot-removal treatment, and the timing and safety checks involved are complex. Researchers hope a computer tool that gathers patient information, checks for contraindications and suggests guideline-based options could support these decisions and improve outcomes.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure\""
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": null,
+    "short_title": "AI decision support tool to guide clot-treatment choices for people having an acute ischemic stroke",
+    "goal": "Evaluate whether an AI-based decision support tool used by doctors can improve recovery in people having an acute ischemic stroke.",
+    "description": "When a stroke is caused by a blocked blood vessel, doctors must quickly decide whether and how to restore blood flow, using many pieces of clinical and scan information. Researchers hope an AI tool that organizes this information and shows guideline-based options could support doctors in making these decisions, while the final treatment choice stays with the doctor.",
+    "category_label": "Diagnostic research",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Diagnostic research\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07576647",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Women-centred, aphasia-friendly recruitment materials for stroke research",
+    "goal": "Compare a women-centred, aphasia-friendly recruitment process with the usual approach for enrolling stroke patients in research.",
+    "description": "Women are under-represented in stroke research, which can limit how well treatments work for them, and they are more likely than men to have worse outcomes after a stroke. This study will record how many people agree to join, how long their decisions take, what influences participation, and feedback from patients and research coordinators on the two approaches, which use easy-to-understand videos and brochures or the standard information letter and consent form.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Observational study\""
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Easier-to-understand recruitment materials to help more women join stroke research",
+    "goal": "Determine whether women-focused, easy-to-understand recruitment materials help more people with stroke join a research study than the usual approach.",
+    "description": "Women are under-represented in stroke research, which limits what is known about how treatments work for them. This study looks at how many people join, how long they take to decide, and what influences their choice, using a brochure and video made with stroke survivors, compared with the usual consent materials.\n\nResearchers want to learn how to make stroke studies more inclusive.\n\n**Note:** this study tests a way of inviting people to take part in research, not a medical treatment.\n\n**Participants:** people with stroke or transient ischemic attack.\n\n**Measures:** enrollment, decision time, and feedback from patients and coordinators.\n\n**Hope:** more inclusive research.\n\n**Outcome:** understanding of recruitment.\n\n**Category note:** observational.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "observational_description_hopes",
+     "hard",
+     ""
+    ],
+    [
+     "description_length",
+     "hard",
+     "110 words"
+    ]
+   ],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Observational study\" and \"**Category note:** observational.\" The registry record lists studyType INTERVENTIONAL with an intervention of type OTHER (a randomized-style comparison of two recruitment processes), not an observational study."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07691411",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Smartphone app using real-time symptom tracking and AI to support self-care after stroke",
+    "goal": "Evaluate whether a personalized self-care app can be practical and acceptable for stroke survivors.",
+    "description": "Stroke survivors can face depression, thinking difficulties and trouble with daily activities during recovery. Researchers hope that tracking these symptoms in real time and using computer analysis of the answers to suggest personalized self-care tips could help people better manage them.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Lifestyle",
+    "subcategory": null,
+    "short_title": "Smartphone app with personalized self-care messages for people recovering from a stroke",
+    "goal": "Evaluate whether a smartphone self-care program using personalized messages is practical and can help stroke survivors manage mood, thinking and daily activities.",
+    "description": "Stroke survivors can face low mood, thinking difficulties and trouble with daily activities during recovery. Researchers hope an app that tracks symptoms through brief daily surveys and sends tailored self-care suggestions could help people manage these challenges themselves.",
+    "category_label": "Lifestyle",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Evaluate whether a smartphone self-care program using personalized messages is practical and can help stroke survivors manage mood, thinking and daily activities."
+    },
+    {
+     "type": "phase_confusion",
+     "evidence": "Evaluate whether a smartphone self-care program using personalized messages is practical and can help stroke survivors manage mood, thinking and daily activities."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06987318",
+  "route": {
+   "tier": "cheap",
+   "score": 3,
+   "reasons": [
+    "default cheap tier (score 3 < 4)",
+    "complex mechanism: monoclonal",
+    "early or combined phase (safety vs effectiveness framing)",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Antiviral",
+    "short_title": "Lab-made antibody infusions to control HIV after pausing HIV medicines in people treated early",
+    "goal": "Determine whether two lab-made antibodies can safely help control HIV when HIV medicines are paused.",
+    "description": "This trial focuses on people with HIV who began treatment during early infection and will have a planned pause in their HIV medicines. Researchers hope the two antibodies, given through a vein, could help keep the virus under control during such pauses.",
+    "category_label": "Medicine - Antiviral",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Immunotherapy",
+    "short_title": "Two antibody infusions to help control HIV during a planned break from HIV medicine",
+    "goal": "Evaluate whether two lab-made antibodies are safe and can help control HIV in people who pause their HIV medicines.",
+    "description": "People living with HIV usually need to take HIV medicines every day to keep the virus under control. Researchers hope these antibodies, given through a drip into a vein, could help the body keep the virus suppressed during a planned, closely monitored pause in those medicines.",
+    "category_label": "Medicine - Immunotherapy",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "\"Two antibody infusions to help control HIV during a planned break from HIV medicine\""
+    },
+    {
+     "type": "unsupported_claim",
+     "evidence": "\"People living with HIV usually need to take HIV medicines every day to keep the virus under control.\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT04513626",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Switching HIV patients to a two-drug combination, doravirine plus raltegravir, to keep the virus suppressed",
+    "goal": "Determine whether switching HIV-positive patients with suppressed virus to a two-drug combination, doravirine plus raltegravir, can keep the virus under control.",
+    "description": "Long-term HIV treatment with three-drug regimens can cause side effects such as bone, kidney and heart problems, and can interact with other medicines people take. Researchers hope a simpler two-drug combination could keep the virus controlled while reducing these long-term risks.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Long-term HIV treatment with three-drug regimens can cause side effects such as bone, kidney and heart problems"
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": "Antiviral",
+    "short_title": "Two-drug HIV treatment (doravirine and raltegravir) for adults whose HIV is already controlled",
+    "goal": "Determine whether switching to a two-drug combination of doravirine and raltegravir keeps HIV under control in adults whose virus is already suppressed.",
+    "description": "People with HIV usually take three or more drugs for life, and researchers are concerned about long-term side effects and interactions with other medicines. Researchers hope a simpler two-drug combination could keep the virus controlled while using fewer drugs.",
+    "category_label": "Medicine - Antiviral",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06145841",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": "Blood test",
+    "short_title": "Blood-based pathogen sequencing to guide treatment in AIDS patients with pneumonia or sepsis",
+    "goal": "Evaluate whether blood sequencing detects infection-causing germs in AIDS patients with severe pneumonia or sepsis.",
+    "description": "Choosing the right anti-infection treatment depends on finding the germ causing the infection, which can be difficult in people with AIDS who have severe pneumonia or sepsis. This study uses a test called metagenomic next-generation sequencing, which reads genetic material from a blood sample to look for germs. Researchers hope the test can help guide anti-infection treatment in real-world care.",
+    "category_label": "Diagnostic research - Blood test",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Choosing the right anti-infection treatment depends on finding the germ causing the infection, which can be difficult in people with AIDS who have severe pneumonia or sepsis."
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": "Genetic testing",
+    "short_title": "Genetic sequencing of blood to find infection causes in people with AIDS and severe pneumonia or sepsis",
+    "goal": "Evaluate whether a blood test that reads the genetic material of germs can help find the cause of severe infections in people with AIDS.",
+    "description": "Severe lung infections and blood poisoning (sepsis) in people with AIDS can be caused by many different germs, which can make the exact cause hard to identify. Researchers hope this test could help doctors detect the germs involved and guide which infection treatments are used.",
+    "category_label": "Diagnostic research - Genetic testing",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "which can make the exact cause hard to identify"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06983769",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku hard flag",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Therapy",
+    "subcategory": null,
+    "short_title": "Compare CPAP and a dental jaw device on thinking skills in sleep apnea patients with mild cognitive impairment",
+    "goal": "Compare CPAP, a mask-and-machine treatment for sleep apnea, with a dental device that holds the lower jaw forward to see which better improves thinking skills.",
+    "description": "Sleep apnea causes breathing to repeatedly pause during sleep, and it is linked to a higher risk of cognitive impairment. CPAP is the standard treatment, but some patients find it uncomfortable or hard to use, so researchers hope a custom-fitted dental device could offer a workable alternative that also helps protect memory and thinking.",
+    "category_label": "Therapy",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "claims_about_existing_treatments",
+     "hard",
+     "standard treatment, but some patients find it uncomfortable or hard"
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Procedure",
+    "subcategory": null,
+    "short_title": "Breathing machine versus mouth device for sleep apnea in people with memory and thinking problems",
+    "goal": "Compare a nighttime breathing mask machine with a custom mouth device for improving memory and thinking in people with sleep apnea and mild cognitive impairment.",
+    "description": "Sleep apnea causes breathing to repeatedly stop during sleep, and many people find the standard breathing mask machine hard to use. Researchers hope a custom-fitted mouth device that moves the lower jaw forward could be another way to help protect memory and thinking in people with sleep apnea.",
+    "category_label": "Procedure",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "misleading_category",
+     "evidence": "\"category_label\": \"Procedure\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06811948",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "4 conditions"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Sleep breathing problems and long-term fatigue in people after stroke",
+    "goal": "Investigate whether breathing disturbances during sleep measured early after stroke are linked to later fatigue.",
+    "description": "Breathing pauses during sleep, such as obstructive sleep apnea, are common after a stroke or mini-stroke, and long-term fatigue affects daily function and quality of life, with no clearly effective treatment yet. Stroke inpatients wear a sleep pad under the mattress and a wrist device that measures blood oxygen overnight, then return one year later to report fatigue, mood and stroke-related care, so researchers can learn whether early sleep breathing patterns relate to later fatigue.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Breathing problems during sleep and long-term tiredness after stroke",
+    "goal": "Understand whether breathing problems during sleep soon after a stroke are linked to long-term tiredness in people who have had a stroke.",
+    "description": "Tiredness after a stroke is a long-term problem that affects daily function and quality of life, and the record states there is no clearly effective treatment. This study will measure breathing during sleep in the hospital soon after a stroke, then ask about tiredness and mood one year later, to learn whether the two are connected.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT04335994",
+  "route": {
+   "tier": "cheap",
+   "score": 1,
+   "reasons": [
+    "default cheap tier (score 1 < 4)",
+    "7 conditions"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": null,
+    "short_title": "Home sleep apnea test compared with lab sleep study for people with cognitive impairment",
+    "goal": "Determine whether home sleep apnea testing helps more people with memory disorders complete testing than in-lab testing.",
+    "description": "Sleep apnea, which causes pauses in breathing during sleep, is common in people with memory-related conditions and can worsen their thinking problems, but these patients often do not get tested. The standard in-lab sleep study is inconvenient for many of them, so researchers hope a home sleep test, which can be done in a familiar environment, could make testing easier to complete.",
+    "category_label": "Diagnostic research",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": null,
+    "short_title": "Home sleep apnea testing versus lab testing for people with memory and thinking problems",
+    "goal": "Determine whether testing for sleep apnea at home helps more people with memory and thinking problems complete sleep testing than testing in a sleep lab.",
+    "description": "Sleep apnea, which causes pauses in breathing during sleep, can worsen thinking problems, but many people with dementia or cognitive impairment are never tested because an overnight stay in a sleep lab can be hard for them. Researchers hope a simpler test done at home could make testing easier to complete.}",
+    "category_label": "Diagnostic research",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "many people with dementia or cognitive impairment are never tested"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06880653",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "3 study arms",
+    "6 conditions",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Lifestyle",
+    "subcategory": "Exercise",
+    "short_title": "Different weekly amounts of guided physical activity to ease arthritis symptoms in adults",
+    "goal": "Determine how different weekly amounts of physical activity affect arthritis symptoms and walking ability in adults with arthritis.",
+    "description": "Arthritis and related conditions can cause ongoing symptoms that affect how well people move and function day to day. It is not yet clear how much weekly physical activity may help ease these symptoms. Researchers hope this study could help clarify how much activity may be helpful for people with arthritis.",
+    "category_label": "Lifestyle - Exercise",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Lifestyle",
+    "subcategory": "Exercise",
+    "short_title": "Different amounts of weekly physical activity to manage arthritis symptoms in adults",
+    "goal": "Determine how much weekly physical activity is needed to ease symptoms in adults with arthritis and related conditions.",
+    "description": "People with arthritis often live with pain and trouble moving, and it is unclear how much activity works best for them. Researchers hope this walking-based program, with coaching and an activity tracker, can show which amount of activity helps most.",
+    "category_label": "Lifestyle - Exercise",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "objective_misrepresented",
+     "evidence": "Determine how much weekly physical activity is needed to ease symptoms in adults with arthritis and related conditions."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07839221",
+  "route": {
+   "tier": "cheap",
+   "score": 2,
+   "reasons": [
+    "default cheap tier (score 2 < 4)",
+    "3 interventions"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": null,
+    "short_title": "Combined blood test and lung ultrasound to screen for early lung disease in rheumatoid arthritis and systemic sclerosis",
+    "goal": "Determine whether a blood marker combined with lung ultrasound can accurately detect early, symptom-free lung disease in people with rheumatoid arthritis or systemic sclerosis.",
+    "description": "Lung scarring can develop in people with rheumatoid arthritis or systemic sclerosis before any symptoms appear, and detailed CT scans are the current standard for finding it. Researchers hope a combined screening approach using a blood test for GDF-15 and lung ultrasound could one day offer a simpler way to screen for this early lung involvement.",
+    "category_label": "Diagnostic research",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Diagnostic research",
+    "subcategory": null,
+    "short_title": "Lung ultrasound and a blood test to find early lung disease in rheumatoid arthritis and systemic sclerosis",
+    "goal": "Determine whether a lung ultrasound combined with a blood test can detect early lung disease in people with rheumatoid arthritis or systemic sclerosis.",
+    "description": "Lung disease can develop silently in people with rheumatoid arthritis or systemic sclerosis, before any symptoms appear, and is usually found with a CT scan of the lungs. Researchers hope a lung ultrasound plus a blood marker could offer a simpler way to screen for it, and will compare the results with the CT scan.",
+    "category_label": "Diagnostic research",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "and is usually found with a CT scan of the lungs"
+    },
+    {
+     "type": "unsupported_claim",
+     "evidence": "could offer a simpler way to screen for it"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07397741",
+  "route": {
+   "tier": "cheap",
+   "score": 3,
+   "reasons": [
+    "default cheap tier (score 3 < 4)",
+    "conflicting source information: registered observational but lists a drug/device/procedure intervention"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Blood levels of CCR6 and CCL20 measured in people with rheumatoid arthritis",
+    "goal": "Identify whether CCR6 gene activity and CCL20 levels in the blood differ in people with rheumatoid arthritis compared with healthy people.",
+    "description": "Rheumatoid arthritis is an autoimmune disorder with ongoing inflammation that can harm the joints and other organs. This study measures CCR6 gene activity in blood cells and CCL20 levels in the blood, which are thought to help draw inflammatory immune cells into the joints, to see whether they could act as measurable signs of the disease (biomarkers).",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "jargon_in_description",
+     "soft",
+     "biomarkers"
+    ],
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Blood markers of inflammation in adults with rheumatoid arthritis compared with healthy people",
+    "goal": "Identify whether levels of a gene and an immune signaling protein in the blood differ in people with rheumatoid arthritis compared with healthy people.",
+    "description": "Rheumatoid arthritis is an autoimmune disease with long-lasting inflammation that can harm the joints and other organs. Researchers will take a blood sample to measure the activity of one gene and the level of one related protein, to learn whether they could one day serve as markers of the disease.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07666412",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": null,
+    "short_title": "Argon plasma coagulation versus cyst removal for ovarian endometrioma cysts",
+    "goal": "Compare argon plasma coagulation and cyst removal in preserving egg supply in women with ovarian endometrioma.",
+    "description": "Endometriomas are cysts on the ovary that can gradually damage healthy ovarian tissue, and the usual surgery to remove them can also take away healthy tissue, reducing ovarian reserve. Researchers hope argon plasma coagulation, which uses a high-energy argon gas jet to vaporize the surface of the cyst, may preserve more of the ovary's remaining egg supply than cyst removal.",
+    "category_label": "Surgery",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": null,
+    "short_title": "Two surgical methods for ovarian endometriosis cysts, comparing effects on egg supply",
+    "goal": "Compare two surgical methods, removing the cyst or burning its lining with an argon gas jet, for how well they protect egg supply in women with ovarian endometriosis cysts.",
+    "description": "Surgery for endometriosis cysts on the ovary can remove healthy ovarian tissue and lower a woman's egg supply (ovarian reserve). Researchers hope the argon gas method, which treats only the cyst lining, may protect more healthy ovarian tissue than removing the cyst.",
+    "category_label": "Surgery",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT07318688",
+  "route": {
+   "tier": "cheap",
+   "score": 3,
+   "reasons": [
+    "default cheap tier (score 3 < 4)",
+    "3 study arms",
+    "complex mechanism: monoclonal",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "Monoclonal antibody drug for moderate to severe endometriosis pain in women",
+    "goal": "Investigate whether a monoclonal antibody drug can reduce endometriosis-related pain in women.",
+    "description": "Women with endometriosis can have moderate to severe pain, including painful periods and ongoing pelvic pain. Researchers hope this lab-made antibody drug could ease these symptoms in women with endometriosis-associated pain.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Medicine",
+    "subcategory": null,
+    "short_title": "New antibody medicine for women with moderate to severe endometriosis pain",
+    "goal": "Investigate whether a new antibody medicine can reduce period pain and pelvic pain in women with endometriosis.",
+    "description": "Endometriosis can cause painful periods and ongoing pelvic pain that affect daily life. Researchers hope this antibody medicine, which targets a specific protein in the body, could help ease these types of pain.",
+    "category_label": "Medicine",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "this antibody medicine, which targets a specific protein in the body"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07179419",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Long-term effects of focused ultrasound treatment on quality of life for adults with rectal endometriosis",
+    "goal": "Understand how quality of life changes over the long term after focused ultrasound treatment in adults with rectal endometriosis.",
+    "description": "Rectal endometriosis is endometriosis that affects the rectum, the lower part of the bowel. This study will compare participants' quality of life before high-intensity focused ultrasound (HIFU) treatment, which uses focused sound waves to treat tissue, with their quality of life in the long term afterwards, measured with the SF-36, a standard questionnaire about health and daily activities.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Long-term follow-up of focused ultrasound treatment for rectal endometriosis",
+    "goal": "Understand how women with rectal endometriosis who had high-intensity focused ultrasound treatment feel and function over the long term.",
+    "description": "This study follows people with endometriosis affecting the rectum, a condition where tissue similar to the womb lining grows on the bowel. Researchers will compare quality-of-life scores from before the ultrasound treatment with scores collected years later, to learn more about its long-term effects.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Researchers will compare quality-of-life scores from before the ultrasound treatment with scores collected years later"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT04763993",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Haiku hard flag",
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": null,
+    "short_title": "Gastric bypass versus sleeve gastrectomy for reflux in patients with obesity",
+    "goal": "Determine whether reflux disease worsens more after sleeve gastrectomy than after gastric bypass in people with obesity.",
+    "description": "People with severe obesity who also have gastroesophageal reflux disease, where stomach acid flows back into the food pipe, often need weight-loss surgery. Researchers hope to learn which of two common operations is better for reflux in these patients, which could help guide the choice of surgery.",
+    "category_label": "Surgery",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "claims_condition_is_common",
+     "hard",
+     "common"
+    ]
+   ],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "People with severe obesity who also have gastroesophageal reflux disease, where stomach acid flows back into the food pipe, often need weight-loss surgery."
+    },
+    {
+     "type": "unsupported_claim",
+     "evidence": "Researchers hope to learn which of two common operations is better for reflux in these patients"
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Surgery",
+    "subcategory": null,
+    "short_title": "Gastric bypass versus sleeve gastrectomy for acid reflux in adults with severe obesity",
+    "goal": "Compare whether gastric bypass or sleeve gastrectomy leads to better acid reflux outcomes in adults with severe obesity and reflux disease.",
+    "description": "Adults with severe obesity often also have acid reflux, and weight-loss surgery may change how reflux behaves afterward. Researchers hope to learn whether one of these two stomach operations is less likely to worsen reflux.",
+    "category_label": "Surgery",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Adults with severe obesity often also have acid reflux"
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06241144",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)",
+    "thin record: stays on cheap tier; missing information is left out, not guessed"
+   ]
+  },
+  "review_reason": [
+   "Haiku AI-check issue",
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Lifestyle",
+    "subcategory": null,
+    "short_title": "Digital support for lifestyle change in women with obesity after delivery",
+    "goal": "Investigate whether a digital support system can help women with obesity manage their weight after childbirth.",
+    "description": "Women already receive conventional lifestyle education after delivery, but this trial tests whether adding a digital health behavior change support system, which uses information and communication technology, can help women with obesity change their lifestyle after childbirth. Researchers hope this support could help women manage their weight during the postpartum period.",
+    "category_label": "Lifestyle",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "too_technical",
+     "evidence": "this trial tests whether adding a digital health behavior change support system, which uses information and communication technology, can help women with obesity change their lifestyle after childbirth"
+    }
+   ]
+  },
+  "strong": {
+   "card": {
+    "category": "Lifestyle",
+    "subcategory": null,
+    "short_title": "A digital support system for healthier lifestyle after childbirth in women with obesity",
+    "goal": "Investigate whether a digital support system can help women with obesity change their lifestyle and lose weight after giving birth.",
+    "description": "Women with obesity may find it hard to change their lifestyle after having a baby, even with standard lifestyle education. Researchers hope a digital support system added to that education could help women make healthier choices and manage their weight.",
+    "category_label": "Lifestyle",
+    "subcategory_off_list": false
+   },
+   "flags": [],
+   "ai": [
+    {
+     "type": "unsupported_claim",
+     "evidence": "Women with obesity may find it hard to change their lifestyle after having a baby, even with standard lifestyle education."
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT07803185",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [
+   "Sonnet flagged"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Tracking mood and emotional eating in adults starting GLP-1 weight-loss medicines",
+    "goal": "Understand how anhedonia, meaning reduced ability to feel pleasure, and emotional eating change in adults starting GLP-1 weight-loss medicines.",
+    "description": "This study follows adults who are starting GLP-1 receptor agonist medicines for weight loss. Their anhedonia and emotional eating are measured at the start of treatment and again after 6 months, using standardized questionnaires. Researchers want to learn how these experiences change over time.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Changes in mood and emotional eating in adults starting GLP-1 weight-loss medicines",
+    "goal": "Understand how losing the ability to feel pleasure and eating in response to emotions change in adults starting GLP-1 medicines for weight loss.",
+    "description": "This study follows adults who are starting a GLP-1 medicine (a type of weight-loss drug) as part of their own care, and measures their ability to feel pleasure and their emotional eating through questionnaires at the start and after six months. Researchers want to learn how these feelings and eating habits change over time during treatment.\n\n No treatment is given as part of the study.\n\n Please see the trial record for details.\n\n Participants fill out standard questionnaires.\n\n Researchers want to learn more about how these changes relate to weight-loss treatment.\n\n Participants are adults.\n\n The medicine is not provided by the study.\n\n The study measures only.\n\n End.\n\n",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "description_length",
+     "hard",
+     "109 words"
+    ],
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": [
+    {
+     "type": "generic_or_repetitive",
+     "evidence": "\"Participants fill out standard questionnaires.\\n\\n Researchers want to learn more about how these changes relate to weight-loss treatment.\\n\\n Participants are adults.\\n\\n The medicine is not provided by the study.\\n\\n The study measures only.\\n\\n End.\""
+    }
+   ]
+  }
+ },
+ {
+  "nct": "NCT06302270",
+  "route": {
+   "tier": "cheap",
+   "score": 0,
+   "reasons": [
+    "default cheap tier (score 0 < 4)"
+   ]
+  },
+  "review_reason": [],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Monitoring newborns and mothers exposed to cystic fibrosis medicines during pregnancy and breastfeeding",
+    "goal": "Understand how cystic fibrosis medicines taken during pregnancy and through breast milk affect mothers and their newborn babies.",
+    "description": "Women with cystic fibrosis now often take newer medicines that help the body work better, but their effects on a baby during pregnancy and breastfeeding are not yet well known. Researchers will follow mothers and their children to record maternal health and any health effects in the newborn, including effects passed through breast milk.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Following women with cystic fibrosis and their babies when CFTR modulator medicine is used in pregnancy and breastfeeding",
+    "goal": "Understand how a cystic fibrosis medicine taken during pregnancy and breastfeeding affects the health of mothers and their newborn babies.",
+    "description": "Researchers will follow women with cystic fibrosis who take a CFTR modulator, a medicine that helps the faulty protein behind the disease work better, during pregnancy and after birth. They will record the mothers' health and the health of their babies, including babies exposed to the medicine through breast milk.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  }
+ },
+ {
+  "nct": "NCT06683092",
+  "route": {
+   "tier": "strong",
+   "score": 5,
+   "reasons": [
+    "3 study arms",
+    "3 interventions",
+    "population spans children and adults",
+    "4 primary outcomes"
+   ]
+  },
+  "review_reason": [
+   "routed to Sonnet"
+  ],
+  "cheap": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Monitoring mood, liver and thinking when restarting cystic fibrosis triple therapy",
+    "goal": "Understand how often mental health problems, liver injury or thinking changes occur when people with cystic fibrosis start a newer triple-therapy medicine after side effects with an earlier one.",
+    "description": "Some people with cystic fibrosis have had mental health symptoms or liver injury while taking one triple-therapy medicine, which led to lowering the dose or stopping it. This study follows people starting a newer triple-therapy medicine, using diaries, regular surveys, thinking tests and some liver tests to record mental health, liver and cognitive changes over time.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  },
+  "strong": {
+   "card": {
+    "category": "Observational study",
+    "subcategory": null,
+    "short_title": "Monitoring mental health, brain function and liver health in people with cystic fibrosis restarting triple therapy",
+    "goal": "Understand how often mental health, thinking or liver problems return in people with cystic fibrosis who restart a triple-drug treatment after earlier side effects.",
+    "description": "Some people with cystic fibrosis had mental health, thinking or liver problems while taking an earlier triple-drug treatment, which led to changes or stopping of their usual dose. This study follows people starting a newer triple-drug treatment, using daily diaries, surveys, thinking tests and liver blood tests, to learn how many have these problems again. No treatment is given as part of the study.",
+    "category_label": "Observational study",
+    "subcategory_off_list": false
+   },
+   "flags": [
+    [
+     "effect_without_hope_framing",
+     "soft",
+     ""
+    ]
+   ],
+   "ai": []
+  }
+ }
+]

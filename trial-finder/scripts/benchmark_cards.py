@@ -35,9 +35,9 @@ TOPICS = ["type 2 diabetes", "major depression", "asthma", "rheumatoid arthritis
           "atrial fibrillation", "polycystic ovary syndrome", "dry eye", "peanut allergy", "postpartum depression"]
 
 
-def fetch_pool(n, seed):
+def fetch_pool(n, seed, exclude=frozenset(), per_topic=2):
     rng = random.Random(seed)
-    skip = {e["nct_id"] for e in json.loads(g.FIXTURES.read_text())["examples"]}
+    skip = {e["nct_id"] for e in json.loads(g.FIXTURES.read_text())["examples"]} | set(exclude)
     picked, seen = [], set()
     for t in rng.sample(TOPICS, len(TOPICS)):
         q = urllib.parse.urlencode({"query.cond": t, "filter.overallStatus": "RECRUITING|NOT_YET_RECRUITING",
@@ -51,7 +51,7 @@ def fetch_pool(n, seed):
             if nct in skip or nct in seen or bc.classify(s) != "card":
                 continue
             picked.append(s); seen.add(nct); take += 1
-            if take == 2:
+            if take == per_topic:
                 break
         if len(picked) >= n:
             break
@@ -62,13 +62,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sample", type=int)
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--pool", help="pool file (default data/benchmark/pool.json)")
+    ap.add_argument("--exclude", nargs="*", default=[], help="pool files whose trials must not be sampled again")
+    ap.add_argument("--per-topic", type=int, default=2)
+    ap.add_argument("--review-only", action="store_true",
+                    help="report only trials routed strong, flagged by any check, plus a 12%% random sample")
     ap.add_argument("--only-notes", help="rerun only the trials in this notes JSON (nct digits -> what the owner flagged)")
     ap.add_argument("--report", help="report file name inside reports/")
     args = ap.parse_args()
+    pool_path = Path(args.pool) if args.pool else POOL
     if args.sample:
-        POOL.parent.mkdir(parents=True, exist_ok=True)
-        POOL.write_text(json.dumps({"seed": args.seed, "studies": fetch_pool(args.sample, args.seed)}))
-    studies = json.loads(POOL.read_text())["studies"]
+        excl = {x["protocolSection"]["identificationModule"]["nctId"]
+                for f in args.exclude for x in json.loads(Path(f).read_text())["studies"]}
+        pool_path.parent.mkdir(parents=True, exist_ok=True)
+        pool_path.write_text(json.dumps({"seed": args.seed, "studies": fetch_pool(args.sample, args.seed, excl, args.per_topic)}))
+    studies = json.loads(pool_path.read_text())["studies"]
     notes = json.loads(Path(args.only_notes).read_text()) if args.only_notes else {}
     if notes:
         studies = [x for x in studies if x["protocolSection"]["identificationModule"]["nctId"][3:] in notes]
@@ -133,11 +141,32 @@ def main():
           f"${cost['cheap']:.3f}, Sonnet cards ${cost['strong']:.3f}, AI checks ${cost['checks']:.3f}. "
           f"Per card: Haiku ${cost['cheap'] / n_gen:.4f}, Sonnet ${cost['strong'] / n_gen:.4f}. "
           "Part of each total is the one-off cost of writing the shared prompt to the cache.", ""]
+    rng = random.Random(args.seed)
     for r in rows:
+        ch = r["cheap"]
+        why = []
+        if r["route"]["tier"] == "strong":
+            why.append("routed to Sonnet")
+        if ck.hard(ch["flags"]):
+            why.append("Haiku hard flag")
+        if ch["ai"]:
+            why.append("Haiku AI-check issue")
+        if ck.hard(r["strong"]["flags"]) or r["strong"]["ai"]:
+            why.append("Sonnet flagged")
+        r["why"] = why or (["random sample"] if rng.random() < 0.12 else [])
+    json.dump([{"nct": r["n"], "route": {k: r["route"][k] for k in ("tier", "score", "reasons")},
+                "review_reason": r["why"],
+                **{t: {"card": r[t]["card"], "flags": r[t]["flags"], "ai": r[t]["ai"]} for t in ("cheap", "strong")}}
+               for r in rows], open(pool_path.with_name(pool_path.stem + "_results.json"), "w"), indent=1, default=list)
+    show = [r for r in rows if r["why"]] if args.review_only else rows
+    L.insert(4, f"**This report shows {len(show)} of {len(rows)} trials**" +
+             (" (those routed to Sonnet, flagged by any check, or picked at random). The rest are saved in the results file."
+              if args.review_only else "."))
+    for r in show:
         s = by[r["n"]]["protocolSection"]
         L += [f"## {r['n']}", ""] + ([f"**You flagged:** {notes[r['n'][3:]]}  "] if notes else []) + [f"**Registry title:** {s['identificationModule']['briefTitle']}  ",
               f"**Conditions:** {', '.join(s['conditionsModule'].get('conditions', [])[:4])}  ",
-              f"**Routing decision:** {r['route']['tier']} (score {r['route']['score']}): {'; '.join(r['route']['reasons'])}", "",
+              f"**Why this is in your review:** {', '.join(r['why']) or 'all trials shown'}  ", f"**Routing decision:** {r['route']['tier']} (score {r['route']['score']}): {'; '.join(r['route']['reasons'])}", "",
               "| Field | Haiku | Sonnet |", "|---|---|---|"]
         for f in ("category_label", "short_title", "goal", "description"):
             a, b = (r[t]["card"][f] if r[t]["card"] else "FAILED" for t in ("cheap", "strong"))
