@@ -33,6 +33,11 @@ ADULT = re.compile(r"\badults?\b", re.I)
 WOMEN = re.compile(r"\b(women|woman|female|girls?|mothers?)\b", re.I)
 MEN = re.compile(r"\b(men|man|male|boys?|fathers?)\b", re.I)
 
+EXISTING_TX = re.compile(
+    r"\b(current|existing|standard|available|usual|many|most)\b[^.]{0,40}\b(treatments?|therapies|medications?|medicines?|options|drugs)\b"
+    r"[^.]{0,60}\b(do(es)? not|don't|fail\w*|limited|insufficient|not enough|few|hard|difficult|lack\w*|cannot|can't|do not work)\b", re.I)
+COMMON = re.compile(r"\b(common|commonly|frequent|frequently|widespread|leading cause)\b", re.I)
+DIE = re.compile(r"\b(die|dies|dying|died)\b", re.I)
 ISSUE_TYPES = [
     "misleading_category", "objective_misrepresented", "unsupported_claim", "phase_confusion",
     "treatment_groups_wrong", "too_technical", "generic_or_repetitive", "exaggerated_innovation",
@@ -54,7 +59,9 @@ Issue types:
 - misleading_category: the category/subcategory does not match what the patient would actually experience \
 (operation = Surgery, non-surgical procedure = Procedure, a drug = Medicine, etc.; population never decides category).
 - objective_misrepresented: the goal asks a different question than the record's primary objective.
-- unsupported_claim: a fact, number or detail in the card that the record does not support.
+- unsupported_claim: a fact, number or detail in the card that the record does not support, including \
+statements about how well current treatments work, how common or hard to treat a condition is, or what care \
+people should get.
 - phase_confusion: confuses safety, feasibility or effectiveness (e.g. an early safety study described as proving benefit, \
 or a feasibility study described as testing whether it works).
 - treatment_groups_wrong: wrong description of who gets what (placebo, sham, usual care, comparison treatment).
@@ -103,12 +110,15 @@ def deterministic_checks(card, study):
         add("category_not_on_list", "hard", card["category"])
     if g.off_list(card):
         add("subcategory_not_on_list", "hard", str(card["subcategory"]))
+    if card["subcategory"] and card["subcategory"].strip().lower() in {c.lower() for c in g.CATEGORIES}:
+        add("subcategory_repeats_category_name", "hard", card["subcategory"])
     if card["category"] == "Observational study" and card["subcategory"]:
         add("observational_has_subcategory", "hard", str(card["subcategory"]))
     design = p.get("designModule", {})
     interventions = p.get("armsInterventionsModule", {}).get("interventions", [])
     itypes = {i.get("type") for i in interventions}
-    if design.get("studyType") == "INTERVENTIONAL" and card["category"] == "Observational study":
+    real_tx = itypes & {"DRUG", "BIOLOGICAL", "GENETIC", "PROCEDURE", "DEVICE", "RADIATION", "BEHAVIORAL", "DIETARY_SUPPLEMENT"}
+    if design.get("studyType") == "INTERVENTIONAL" and card["category"] == "Observational study" and real_tx:
         add("interventional_called_observational", "hard")
     if design.get("studyType") == "OBSERVATIONAL" and card["category"] in ("Medicine", "Surgery", "Procedure", "Supplement"):
         add("observational_registry_but_treatment_category", "soft", card["category"])
@@ -125,6 +135,16 @@ def deterministic_checks(card, study):
         add("jargon_in_description", "soft", m.group(0))
     for m in HYPE.finditer(all_text):
         add("hype_word", "hard", m.group(0))
+    for m in EXISTING_TX.finditer(text["description"] + " " + text["goal"]):
+        add("claims_about_existing_treatments", "hard", m.group(0)[:80])
+    if COMMON.search(text["description"] + " " + text["goal"]) and not COMMON.search(source_blob(study)):
+        add("claims_condition_is_common", "hard", COMMON.search(text["description"] + " " + text["goal"]).group(0))
+    for m in DIE.finditer(all_text):
+        add("uses_die", "hard", m.group(0))
+    if re.search(r"thinking training", all_text, re.I):
+        add("thinking_training_wording", "hard")
+    if card["category"] == "Observational study" and re.search(r"\bhope", text["description"], re.I):
+        add("observational_description_hopes", "hard")
     for m in PROMISE.finditer(all_text):
         add("promise_language", "soft", m.group(0))
     gw, dw, tw = len(_words(text["goal"])), len(_words(text["description"])), len(_words(text["short_title"]))

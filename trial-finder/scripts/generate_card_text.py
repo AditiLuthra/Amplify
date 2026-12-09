@@ -52,12 +52,21 @@ the trial fits two. Categorize what is being TESTED, not who it is for: the \
 patient population never decides the category (a rehab program for people on \
 dialysis is Therapy - Physical therapy). But if the new thing tested is a way \
 of giving a procedure (e.g. a new dialysis schedule to help rehab work), the \
-procedure is the category (Procedure - Dialysis).
-- Medicine: receiving a medicinal treatment (new or repurposed drug). \
+procedure is the category (Procedure - Dialysis). A subcategory is never \
+the same word as a category name (no "Surgery - Procedure").
+- Medicine: receiving a medicinal treatment (new or repurposed drug), including \
+a drug injected into muscle. When several subcategories are correct, choose the \
+one that describes the treatment actually given, not its mechanism (engineered \
+immune cells given to a patient = Cell therapy); if none is clearly better for \
+a patient, use no subcategory. Herbal and traditional medicines are NOT \
+Medicine: see Supplement. \
 Subcategory only if one fits: Psychedelic, Vaccine, Immunotherapy, Hormone therapy, \
 Gene therapy, Cell therapy, Stem cell therapy (only when no surgery is involved), \
 Antibiotic, Antiviral. Otherwise null.
-- Surgery: undergoing an operation. Cells or devices implanted by an operation \
+- Surgery: undergoing an operation, when the operation itself (its technique, \
+device or approach) is what is tested. If the tested item is something used \
+during or around an operation that patients are already having (e.g. a dye to \
+find a structure, a nerve block), it is Procedure, not Surgery. Cells or devices implanted by an operation \
 (e.g. stem cells transplanted into the brain) are Surgery, not Medicine. \
 Gene therapy is Surgery only if brain (or other) surgery is needed to deliver \
 it; otherwise Medicine - Gene therapy. Subcategory: when the surgery delivers a \
@@ -70,7 +79,11 @@ stimulation). Spell a procedure name out in full, with any abbreviation \
 after it in brackets, e.g. "Transcranial magnetic stimulation (TMS)". Subcategory = the specific \
 procedure name only when it is recognizable and helps a patient find the trial \
 (e.g. "Dialysis", "IVF"); otherwise null.
-- Supplement: subcategory = the recognizable supplement name (e.g. Melatonin).
+- Supplement: subcategory = the recognizable supplement name (e.g. Melatonin). \
+Herbal and traditional medicines (e.g. traditional Chinese herbal capsules) are \
+Supplement with subcategory "Herbal medicine", even when the registry calls them \
+a drug or they are approved in another country: the category follows how the \
+patient experiences them. Say what they are in plain words in the description.
 - Therapy: therapeutic treatment or structured therapeutic activities. \
 Subcategory only if one fits: Physical therapy, Virtual reality, Talk therapy, \
 Occupational therapy, Acupuncture. Otherwise null.
@@ -83,7 +96,8 @@ light sensitivity). Subcategory only if one fits: Blood test, Genetic testing, \
 Imaging. If researchers only collect measurements to understand a disease, \
 use Observational study instead.
 - Observational study: researchers follow or measure participants to understand \
-a condition; no treatment is given. Subcategory always null.
+a condition, or to measure what happens during an exposure (e.g. wearing a VR \
+headset during a brain recording); no treatment is given. Subcategory always null.
 Never force a subcategory; null is better than a poor fit."""
 
 
@@ -140,14 +154,32 @@ parts. Missing details is fine; being too detailed is not. Examples: \
 "Investigate whether virtual reality can help older adults with depression." \
 "Investigate whether taking melatonin can improve sleep and recovery in teens \
 after major surgery." The goals in the owner's examples below are the MOST \
-detail allowed; prefer shorter. Do not say why it matters: that belongs in description, so the two \
+detail allowed; prefer shorter. If the trial tests one specific named or \
+designed program or protocol, say so ("a personalized online program", "one \
+home-based program"), not the whole approach; if it compares two versions or \
+formats of something, say that is what is compared. Write complete, \
+grammatical sentences. Never use the verb "die": say "deaths" or "survival". \
+Say "brain training", not "thinking training". Do not mention surgery or any \
+other option as an alternative unless the record does. Do not say why it matters: that belongs in description, so the two \
 fields never repeat each other.
 - description: one or two sentences: the problem patients face today, then \
 what researchers hope this could change. State the hope as a hope, attributed \
 and conditional ("Researchers hope ..."), never as a fact or promise of benefit. \
 No study logistics: no participant numbers, ages, phase, blinding, control \
 group, study length, or what happens after the study. \
-Use only facts in the record; do not invent numbers.
+Use only facts in the record; do not invent numbers. Do NOT claim how well \
+current treatments work, how common or hard to treat a condition is, or what \
+care people should get, unless the record says it; describe the problem only \
+with what the record states, and keep the hope modest. Do not suggest what the \
+results would mean for patients' care. Explain any technical term from the \
+registry title (e.g. gait, prep) in plain words; describe a drug by what it \
+does ("numbing medicine") rather than only by its name, unless the name is \
+widely known. If the record says participants are already having a surgery or \
+treatment regardless of the study, say so in one clause ("People already having \
+this surgery ..."), because it tells patients the trial is relevant to them. \
+For an Observational study category: no "researchers hope" and no promise of \
+benefit; say what will be measured or followed, in whom, and what the \
+researchers want to learn.
 
 {taxonomy}
 

@@ -62,11 +62,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sample", type=int)
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--only-notes", help="rerun only the trials in this notes JSON (nct digits -> what the owner flagged)")
+    ap.add_argument("--report", help="report file name inside reports/")
     args = ap.parse_args()
     if args.sample:
         POOL.parent.mkdir(parents=True, exist_ok=True)
         POOL.write_text(json.dumps({"seed": args.seed, "studies": fetch_pool(args.sample, args.seed)}))
     studies = json.loads(POOL.read_text())["studies"]
+    notes = json.loads(Path(args.only_notes).read_text()) if args.only_notes else {}
+    if notes:
+        studies = [x for x in studies if x["protocolSection"]["identificationModule"]["nctId"][3:] in notes]
+    report = g.ROOT / "reports" / args.report if args.report else REPORT
     examples = json.loads(g.FIXTURES.read_text())["examples"]
     static = cp.static_prompt(examples)
     router = cp.Router()
@@ -129,7 +135,7 @@ def main():
           "Part of each total is the one-off cost of writing the shared prompt to the cache.", ""]
     for r in rows:
         s = by[r["n"]]["protocolSection"]
-        L += [f"## {r['n']}", "", f"**Registry title:** {s['identificationModule']['briefTitle']}  ",
+        L += [f"## {r['n']}", ""] + ([f"**You flagged:** {notes[r['n'][3:]]}  "] if notes else []) + [f"**Registry title:** {s['identificationModule']['briefTitle']}  ",
               f"**Conditions:** {', '.join(s['conditionsModule'].get('conditions', [])[:4])}  ",
               f"**Routing decision:** {r['route']['tier']} (score {r['route']['score']}): {'; '.join(r['route']['reasons'])}", "",
               "| Field | Haiku | Sonnet |", "|---|---|---|"]
@@ -142,8 +148,8 @@ def main():
             L.append(f"| {name} automatic flags (* = would escalate) | {fl} | |" if t == "cheap" else f"| {name} automatic flags | | {fl} |")
             L.append(f"| {name} AI check | {ai if t == 'cheap' else ''} | {ai if t == 'strong' else ''} |")
         L += ["", "**Your verdict:** [ ] Haiku is fine  [ ] Sonnet is better  [ ] both wrong  [ ] other — notes: ", ""]
-    REPORT.write_text("\n".join(L))
-    print(f"wrote {REPORT.relative_to(g.ROOT)}")
+    report.write_text("\n".join(L))
+    print(f"wrote {report.relative_to(g.ROOT)}")
     for k, v in summ.items():
         print(f"  {k}: {v}")
     print({k: round(v, 4) for k, v in cost.items()})
