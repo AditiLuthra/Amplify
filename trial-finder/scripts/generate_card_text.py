@@ -177,6 +177,7 @@ does ("numbing medicine") rather than only by its name, unless the name is \
 widely known. If the record says participants are already having a surgery or \
 treatment regardless of the study, say so in one clause ("People already having \
 this surgery ..."), because it tells patients the trial is relevant to them. \
+If the study itself includes implanting a device or any other operation, say so plainly. \
 For an Observational study category: no "researchers hope" and no promise of \
 benefit; say what will be measured or followed, in whom, and what the \
 researchers want to learn.

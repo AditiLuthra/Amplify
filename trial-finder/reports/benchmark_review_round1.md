@@ -21,3 +21,4 @@ Haiku vs Sonnet on 40 unseen trials (reports/benchmark_cheap_vs_strong.md). Owne
 - No category fits 07451093 (VR headset and seizure risk).
 - Website must explain that summaries are AI-assisted, why they are written this way, that they help people bookmark trials to look into, and that details may contain small inconsistencies; source text always one click away.
 - Avoid the verb "die" (06780046); avoid "thinking training" (06849128).
+- 07087678 resolved by owner: the device is implanted as part of the study (headache diary, then implant and programming, then diary after 3 months of stimulation), so Surgery is correct. Rule added: say plainly when the study itself includes an implant or operation.
