@@ -1,0 +1,797 @@
+{
+ "_comment": "Fixed regression set: trials with a human verdict. Rerun after every prompt change and compare against these verdicts. Verdict values name the model whose card the reviewer preferred in the original comparison (round 1: reports/benchmark_review_round1.md; round 2: owner messages 2026-12-10/11 and ChatGPT review).",
+ "trials": [
+  {
+   "nct": "NCT06341517",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Don't say apathy/motivation is hard to treat unless the record says so; Sonnet was clearer.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07795554",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Sonnet title better; Haiku explained the reduce-cravings idea; Sonnet description flowed better.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07821697",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06647069",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "'Current treatments do not work for everyone' is unsupported; Sonnet clearer otherwise.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06350110",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Sonnet description not grammatical but clearer, more beginner level.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06849128",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "'Thinking training program' is weird wording.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07389473",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Neither easy to understand; Sonnet keeps making unsupported claims; Haiku got the goal / why wrong-ish.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07144904",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Dye used during a surgery patients are already having: Procedure; check 'scar-like tissue'.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06605963",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07780890",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Sonnet better, but these are not common eye conditions.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT05786196",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Haiku used 'Procedure' as a subcategory of Surgery; canaloplasty is eye surgery.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07369713",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Odd to mention surgery as an option for depression.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07515638",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Haiku had jargon; Sonnet better.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06951919",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Is the question home-based programs in general, or this particular program?",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06364644",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06428188",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Category should be Cell therapy (treatment given, not mechanism); Sonnet misdescribed how it works.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07858123",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT05624931",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Haiku did not define 'prep'.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07603063",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06937385",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": "Muscle injection of numbing medicine: Medicine, not Procedure - Nerve block.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07418658",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "sonnet_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT04897334",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "haiku_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07028216",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "haiku_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07736079",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "haiku_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07596680",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "haiku_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07932145",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "haiku_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT05552547",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "haiku_better",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06780046",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "The word 'die' feels extreme.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07114120",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "Herbal capsules: should be Supplement, not Medicine.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06832735",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07055113",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "Compares one-on-one vs group virtual PT, not home vs usual care.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07113548",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "Should say it tests this particular online program (personalized vs standard), not online therapy in general.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06699407",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "Chinese herbal pills: Supplement, not Medicine.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07083531",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "Sonnet's 'earlier checks or care' looked made up (it was not in the record).",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06213402",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "Observational: no 'researchers hope'; say what is measured.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07087678",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "Check what is measured, the true goal and the hope (is surgery part of it?).",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07316296",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "equivalent",
+   "owner_note": "Sonnet explained 'gait' (jargon in the title); keep that.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07795125",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "mixed",
+   "owner_note": "Haiku description not overstated; Sonnet title and goal clearer.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07301255",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "mixed",
+   "owner_note": "Haiku goal had slightly more detail; Sonnet short title more accessible.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07451093",
+   "round": 1,
+   "pool": "data/benchmark/pool.json",
+   "owner_verdict": "no_verdict",
+   "owner_note": "No category fit; now Observational study.",
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07909200",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07121712",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "haiku_bad_description",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06563310",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": "Therapy",
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07015996",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06256146",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT03936998",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07913074",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07505394",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": "Diagnostic research",
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06481540",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07715266",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07917052",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06664073",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06772194",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "haiku",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07363603",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT05664854",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "category_discussion",
+   "owner_note": null,
+   "category_ruling": "open: diagnostic research during surgery; surgery tag proposed",
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07228845",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "category_discussion",
+   "owner_note": null,
+   "category_ruling": "open: Device category proposed",
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT05775367",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet_slight",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06394310",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07333196",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07526493",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT04123314",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06090591",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06500988",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06631287",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT04362150",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06883513",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07652034",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet_slight",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07751497",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07568496",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07280780",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07595549",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06576583",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06683092",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet_slight",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT04763993",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07666412",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06983769",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": "Device (proposed; category discussed)",
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06145841",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT04513626",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet_slight",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT06987318",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "haiku",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07691411",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "haiku",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07316049",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "owner_note": null,
+   "category_ruling": "Diagnostic research",
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07412119",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "mixed",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT07558954",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "equivalent",
+   "owner_note": null,
+   "category_ruling": null,
+   "reviewer": "owner"
+  },
+  {
+   "nct": "NCT05507840",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "reviewer": "ChatGPT (blind A/B, unblinded afterward), not owner",
+   "owner_note": null,
+   "category_ruling": null
+  },
+  {
+   "nct": "NCT07786116",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "reviewer": "ChatGPT (blind A/B, unblinded afterward), not owner",
+   "owner_note": null,
+   "category_ruling": "Observational study"
+  },
+  {
+   "nct": "NCT07550231",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "haiku_marginal",
+   "reviewer": "ChatGPT (blind A/B, unblinded afterward), not owner",
+   "owner_note": null,
+   "category_ruling": null
+  },
+  {
+   "nct": "NCT07936799",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "haiku",
+   "reviewer": "ChatGPT (blind A/B, unblinded afterward), not owner",
+   "owner_note": null,
+   "category_ruling": null
+  },
+  {
+   "nct": "NCT06941441",
+   "round": 2,
+   "pool": "data/benchmark/pool_round2.json",
+   "owner_verdict": "sonnet",
+   "reviewer": "ChatGPT (blind A/B, unblinded afterward), not owner",
+   "owner_note": null,
+   "category_ruling": "Lifestyle - Exercise (ChatGPT, consistent with owner ruling)"
+  }
+ ]
+}

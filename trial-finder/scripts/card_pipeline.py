@@ -244,11 +244,29 @@ def gen_request(rid, tier, static, study, hints=None):
     return {"id": rid, "model": model_for(tier), "system": static, "user": user, "schema": g.SCHEMA}
 
 
+_STRAY_TAIL = re.compile(r"(?:\s*(?:\}|\]|</?\w+/?>|\*\*Category note:\*\*[^\n]*))+\s*$")
+
+
+def clean_text(t):
+    """Remove stray formatting the model sometimes appends (a trailing } or HTML tag, a markdown note)."""
+    if not isinstance(t, str):
+        return t
+    t = re.sub(r"\n\s*\n\s*\*\*.*$", "", t, flags=re.S)       # "\n\n**Category note:** ..." and anything after
+    t = _STRAY_TAIL.sub("", t)
+    return t.strip()
+
+
 def parse_card(text):
     try:
         c = json.loads(text)
     except Exception:
         return None
+    for k in ("short_title", "goal", "description"):
+        if k in c:
+            cleaned = clean_text(c[k])
+            if cleaned != c[k]:
+                c.setdefault("cleaned_fields", []).append(k)
+            c[k] = cleaned
     c["category_label"] = g.display_label(c["category"], c["subcategory"])
     c["subcategory_off_list"] = g.off_list(c)
     return c

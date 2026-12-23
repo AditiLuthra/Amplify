@@ -127,6 +127,15 @@ def deterministic_checks(card, study):
     if card["category"] == "Supplement" and "DIETARY_SUPPLEMENT" not in itypes:
         add("supplement_category_without_supplement_type", "soft")
 
+    # stray formatting (the cleaner in card_pipeline removes most of it; anything left is a defect)
+    for k, v in text.items():
+        if re.search(r"[{}\[\]<>*#\\]", v) or "\n" in v.strip():
+            add("stray_characters", "hard", k)
+    if card.get("cleaned_fields"):
+        add("stray_characters_removed", "soft", ",".join(card["cleaned_fields"]))
+    if re.search(r"\b(?:people|persons?|adults?|patients|children|teens|adolescents|individuals|women|men)\s+with\s+overweight\b", all_text, re.I):
+        add("overweight_wording", "hard", "say 'people who are overweight'")
+
     # wording
     for k in ("short_title", "goal"):
         for m in JARGON.finditer(text[k]):
