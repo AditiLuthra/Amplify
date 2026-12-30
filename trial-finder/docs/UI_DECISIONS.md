@@ -329,7 +329,9 @@ Notes and caveats:
 ## D16 — Search: condition first, follow-up questions narrow the condition (decided 2026-12-30)
 
 - **First screen:** one large, simple search bar for the condition name. Not an upfront form.
-- **Follow-up questions narrow the condition itself**, so a broad search like "blindness" does not return thousands of results. They are not eligibility questions. (How the questions are derived, and when to stop asking, is still open.)
+- **The patient enters their exact diagnosis**, and at most **two** follow-up questions are asked after it (owner's estimate of what patients will answer). The questions help meet inclusion and exclusion criteria; they are not an upfront form. (Corrected 2026-12-30: an earlier draft said the questions narrow the condition. They do not.)
+- **A comprehensive patient profile** (temporary or saved) is the main way to narrow results and exclude trials the patient does not meet the criteria for. The profile does the heavy lifting so the search itself stays light.
+- **Layout like Google:** a single centered search bar first; once a search is run, the bar moves to the top and a results page follows.
 - **Age, sex and location are optional filters**, not follow-up questions, and are not the focus. They are also not required to search.
 - **Profile:** a patient or caregiver can make a profile, temporary or saved. A caregiver says whose details are being entered. Saved profiles stay on the device in the first version (see TAGGING_SPEC §7 correction).
 - **Few results:** if a search returns **3 or fewer** trials, widen it. When a location filter was set, include trials farther away and highlight them as outside the area. When widening, also show the **most promising trial worldwide regardless of distance**. "Most promising" follows the D13 order (later stage first, plain facts only, never "best"); exact tie-breaking is still open.
