@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>amplify: enlarged prostate trials</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFF7F0;color:#231F2E;font-family:'DM Sans',system-ui,sans-serif}
+h1,h2,h3,.disp{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.4px;margin:0}
+a{color:#231F2E}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border-radius:999px;border:2px solid #231F2E;background:transparent;padding:8px 18px;font-weight:700;font-size:15px}
+button.solid{background:#231F2E;color:#fff}
+[hidden]{display:none!important}
+header{display:flex;flex-wrap:wrap;gap:20px;align-items:center;max-width:1280px;margin:0 auto;padding:20px}
+.bar{flex:1 1 300px;display:flex;gap:10px;background:#fff;border-radius:999px;padding:6px 6px 6px 22px;box-shadow:0 6px 24px rgba(35,31,46,.1)}
+.bar input{flex:1;border:0;outline:0;font-size:18px;min-width:0;background:transparent}
+#home{max-width:640px;margin:18vh auto 0;padding:20px;text-align:center;display:flex;flex-direction:column;gap:18px}
+#home h1{font-size:40px}
+.muted{color:#5E5870;font-size:14px;line-height:1.45}
+main{display:flex;flex-wrap:wrap;gap:28px;max-width:1280px;margin:0 auto;padding:4px 20px 60px;align-items:flex-start}
+#list{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:18px}
+aside{flex:1 1 300px;max-width:380px;background:#fff;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:18px}
+.card{background:#fff;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:11px;box-shadow:0 2px 12px rgba(35,31,46,.06)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{position:relative;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:700;background:#E6E0FF;color:#3B2A8C;border:0;cursor:help}
+.pill .box{display:none;position:absolute;left:0;top:calc(100% + 8px);z-index:5;width:250px;background:#231F2E;color:#fff;border-radius:12px;padding:10px 12px;font-weight:400;font-size:13px;line-height:1.4;text-align:left}
+.pill:hover .box,.pill:focus .box{display:block}
+.card h3{font-size:22px;line-height:1.2}
+.box1{border-radius:14px;padding:12px 16px;font-size:15px;line-height:1.45}
+.early{background:#FFF1E8;color:#5A2A12}.caution{background:#FFF8DD;color:#4A3900}.check{background:#EFE8FF}
+.chip{border:1.5px solid #CFC6DC;background:transparent;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500}
+.chip[aria-pressed=true]{background:#231F2E;border-color:#231F2E;color:#fff}
+.q{font-size:15px;line-height:1.4;margin:0 0 8px;font-weight:700}
+input.f,select.f{width:100%;border:1.5px solid #CFC6DC;border-radius:12px;padding:9px 12px;background:#fff;font-size:15px}
+pre{white-space:pre-wrap;font-family:inherit;font-size:14px;line-height:1.5;margin:8px 0 0}
+details summary{cursor:pointer;font-size:14px}
+.drawer{background:#fff;border:2px dashed #D9CFE8;border-radius:24px;padding:18px 24px}
+.hrow{border-top:1px solid #EEE7F5;padding-top:12px;margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.red{color:#B3261E;font-size:14px;font-weight:500}
+a.btn{display:inline-block;border-radius:999px;background:#231F2E;color:#fff;padding:10px 20px;font-weight:700;font-size:15px;text-decoration:none}
+#toggle{display:none}
+@media(max-width:900px){#toggle{display:block;flex:1 1 100%}aside{order:-1;flex:1 1 100%;max-width:none}aside:not(.open){display:none}#list{flex-basis:100%}}
+</style>
+</head>
+<body>
+<div id="home">
+  <h1>amplify</h1>
+  <div class="muted">Search clinical trials in plain language.</div>
+  <form class="bar" data-search><input aria-label="Condition" placeholder="Type a condition" autofocus><button class="solid">Search</button></form>
+  <div class="muted" id="homemsg">This test version only covers enlarged prostate (BPH).</div>
+</div>
+<div id="results" hidden>
+  <header><div class="disp" style="font-weight:700;font-size:26px">amplify</div>
+    <form class="bar" data-search><input aria-label="Condition"><button class="solid">Search</button></form></header>
+  <main>
+    <button type="button" id="toggle" aria-controls="side">Answer 2 questions and set your location</button>
+    <div id="list"></div>
+    <aside id="side"></aside>
+  </main>
+</div>
+<script>
+"use strict";
+const DATA=/*DATA*/null;
+const $=s=>document.querySelector(s);
+const el=(tag,attrs={},...kids)=>{const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k.startsWith("on"))e[k]=v;else e.setAttribute(k,v)}e.append(...kids.filter(k=>k!==null&&k!==false&&k!==undefined));return e};
+const BPH=/(enlarged?|big|swollen)\s+prostate|prostate\s+(enlargement|is enlarged)|\bbph\b|benign prostat/i;
+const KEY="amplify-profile";
+let P={},unhid={},open=false;
+try{P=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+P.health=P.health||{};P.saved=P.saved||[];
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
+const miles=(a,b,c,d)=>{const r=x=>x*Math.PI/180;const h=Math.sin(r(c-a)/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(r(d-b)/2)**2;return 7918*Math.asin(Math.sqrt(h))};
+const nearest=t=>{const c=DATA.cities[P.city];if(!c)return null;let best=null;for(const s of t.sites){if(s[1]===null)continue;const m=miles(c[0],c[1],s[1],s[2]);if(!best||m<best.m)best={m,name:s[0]}}return best};
+const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if(t.sex==="FEMALE")return"Only for women";if(t.cancer)return"Also about prostate cancer";return null};
+const matches=t=>DATA.questions.filter(q=>P.health[q.id]==="Yes"&&t.check[q.id]).map(q=>({q,line:t.check[q.id]}));
+
+function card(t,why){
+  const near=nearest(t);
+  const c=el("article",{class:"card"});
+  c.append(el("div",{class:"row"},
+    el("span",{class:"pill",tabindex:"0"},t.phase+" ⓘ",el("span",{class:"box",role:"tooltip"},t.phaseTip)),
+    el("span",{class:"muted"},t.category||""),
+    why&&el("span",{class:"red"},"Unhidden · "+why)));
+  c.append(el("h3",{},t.title));
+  if(t.ai){c.append(el("div",{class:"muted"},t.official),el("div",{style:"font-size:17px;font-weight:500;line-height:1.45"},t.goal),el("div",{style:"line-height:1.5"},t.desc));}
+  else c.append(el("div",{class:"muted"},"We don't have a plain-language summary for this trial yet. This is the registry's own text."),el("div",{style:"line-height:1.5"},t.summary));
+  if(t.early)c.append(el("div",{class:"box1 early"},"This is an early-stage study. It is not designed to prove the treatment works."));
+  for(const m of matches(t))c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: you answered yes to "+m.q.short+". "),"The trial's exclusion list says: “"+m.line+"”"));
+  const where=near?near.name+" ("+Math.round(near.m)+" mi)":t.sites.length?t.sites[0][0]:"Location not listed";
+  c.append(el("div",{class:"muted"},t.status+" · "+(near?"Nearest site: ":"Site: ")+where+" · "+t.sites.length+" site"+(t.sites.length===1?"":"s")));
+  const saved=P.saved.includes(t.id);
+  const save=el("button",{"aria-pressed":saved,onclick:()=>{P.saved=saved?P.saved.filter(i=>i!==t.id):P.saved.concat(t.id);store();render()}},saved?"Saved ✓":"Save");
+  const url="https://clinicaltrials.gov/study/"+t.id;
+  const contact=t.email?el("a",{class:"btn",href:"mailto:"+t.email+"?subject="+encodeURIComponent("Question about trial "+t.id)},"Email the study team"):el("a",{class:"btn",href:url,target:"_blank",rel:"noopener"},"Contacts on the registry");
+  c.append(el("div",{class:"row"},save,contact));
+  if(t.caution)c.append(el("div",{class:"box1 caution"},el("b",{},"Take caution"),el("div",{},"This study meets "+t.caution.length+" of the factors we review: "+t.caution.join("; ")+". ",el("a",{href:"#criteria",onclick:()=>{$("#criteria").open=true}},"See our criteria")),el("div",{class:"muted",style:"color:#5C4A12"},"This comes from our own analysis against criteria that are still in development. We don't always get this right, and it is not a finding or statement of fact about this study or its sponsor. Please check the registry record and ask the study team.")));
+  c.append(el("details",{},el("summary",{},(t.ai?"Summary written with AI to be easier to read. ":"")+"Original registry text and eligibility rules"),el("pre",{},t.official+"\n\n"+t.summary+"\n\n"+t.elig),el("a",{href:url,target:"_blank",rel:"noopener"},"Open "+t.id+" on ClinicalTrials.gov")));
+  return c;
+}
+
+function render(){
+  const shown=[],hidden=[];
+  for(const t of DATA.trials){const r=hideReason(t);if(r&&!unhid[t.id])hidden.push([t,r]);else shown.push([t,r])}
+  let near=shown,far=[];
+  if(P.city&&P.radius){near=shown.filter(([t])=>{const n=nearest(t);return n&&n.m<=P.radius});far=shown.filter(x=>!near.includes(x)).sort((a,b)=>(nearest(a[0])?.m??1e9)-(nearest(b[0])?.m??1e9))}
+  const L=$("#list");L.replaceChildren(
+    el("div",{class:"row",style:"justify-content:space-between"},el("h2",{},near.length+" trials"+(P.city&&P.radius?" within "+P.radius+" miles":""),el("span",{class:"muted"},"  Later-stage first")),el("a",{href:"#hidden",class:"muted",onclick:()=>{open=true;render()}},hidden.length+" hidden · Show")),
+    el("div",{class:"muted"},"Open to join now or by invitation. We don't tell you whether you qualify; only the study team can."));
+  for(const[t,r]of near)L.append(card(t,r));
+  if(far.length){
+    if(near.length<=3){L.append(el("h2",{},"Outside your area"));for(const[t,r]of far.slice(0,10))L.append(card(t,r))}
+    else L.append(el("details",{class:"drawer"},el("summary",{},far.length+" more trials farther away"),...far.map(([t,r])=>card(t,r))));
+  }
+  const d=el("div",{class:"drawer",id:"hidden"},el("button",{style:"border:0;padding:0",onclick:()=>{open=!open;render()}},hidden.length+" trials hidden · "+(open?"Hide list":"Show list")));
+  if(open)for(const[t,r]of hidden)d.append(el("div",{class:"hrow"},el("div",{style:"flex:1 1 300px"},el("b",{},t.title),el("div",{class:"red"},r)),el("button",{onclick:()=>{unhid[t.id]=true;render()}},"Unhide")));
+  L.append(d,
+    el("details",{class:"drawer",id:"criteria"},el("summary",{},"Our “Take caution” criteria (still in development)"),el("div",{class:"muted"},"We show it when a study's registry record meets 4 or more of: "+Object.values(DATA.criteria).join("; ")+".")),
+    el("div",{class:"muted"},"Where a trial shows “Take caution”, that is based on our analysis against criteria we are still developing. We don't always get it right, and it is not a statement of fact about any study or sponsor. Summaries are written with AI; the registry text is always one click away. This is not medical advice. Registry records pulled "+DATA.pulled+"."));
+}
+
+function side(){
+  const chips=(value,opts,set)=>el("div",{class:"row"},...opts.map(o=>el("button",{class:"chip",type:"button","aria-pressed":value===o[0],onclick:()=>{set(value===o[0]?null:o[0]);store();side();render()}},o[1])));
+  const age=el("input",{class:"f",type:"number",min:"18",max:"110",placeholder:"Your age (optional)",value:P.age||"","aria-label":"Your age"});
+  age.onchange=()=>{P.age=Number(age.value)||null;store();render()};
+  const city=el("input",{class:"f",list:"cities",placeholder:"Nearest big city",value:P.city||"","aria-label":"Nearest big city"});
+  const note=el("div",{class:"muted"},P.city&&!DATA.cities[P.city]?"Pick a city from the list. It only has cities with a study site.":"");
+  city.onchange=()=>{P.city=city.value;if(P.city&&!P.radius)P.radius=50;store();side();render()};
+  $("#side").replaceChildren(
+    el("h2",{},"Your profile"),el("div",{class:"muted"},"Saved on this device only. Every answer is optional."),
+    el("div",{},el("p",{class:"q"},"Two quick questions"),...DATA.questions.flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text),chips(P.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>P.health[q.id]=v)])),
+    el("div",{},el("p",{class:"q"},"About you"),age),
+    el("div",{},el("p",{class:"q"},"Where"),city,el("datalist",{id:"cities"},...Object.keys(DATA.cities).sort().map(c=>el("option",{value:c}))),note,el("div",{style:"height:8px"}),chips(P.radius||null,[[25,"25 mi"],[50,"50 mi"],[100,"100 mi"],[500,"500 mi"]],v=>P.radius=v)),
+    el("button",{type:"button",onclick:()=>{P={health:{},saved:[]};unhid={};store();side();render()}},"Clear profile"));
+}
+
+$("#toggle").onclick=()=>$("#side").classList.toggle("open");
+document.querySelectorAll("[data-search]").forEach(f=>f.onsubmit=e=>{
+  e.preventDefault();const q=f.querySelector("input").value.trim();if(!q)return;
+  document.querySelectorAll("[data-search] input").forEach(i=>i.value=q);
+  $("#home").hidden=true;$("#results").hidden=false;
+  if(BPH.test(q)){$("#side").hidden=false;$("#toggle").hidden=false;side();render()}
+  else{$("#side").hidden=true;$("#toggle").hidden=true;$("#list").replaceChildren(el("div",{class:"card"},el("h3",{},"We can't search that yet"),el("div",{},"This test version only covers enlarged prostate (BPH). Try “enlarged prostate”.")))}
+});
+</script>
+</body>
+</html>
