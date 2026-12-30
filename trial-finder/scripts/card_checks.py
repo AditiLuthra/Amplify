@@ -138,8 +138,10 @@ def deterministic_checks(card, study):
 
     # stray formatting (the cleaner in card_pipeline removes most of it; anything left is a defect)
     for k, v in text.items():
-        if re.search(r"[{}\[\]<>*#\\]", v) or "\n" in v.strip():
+        if re.search(r"[{}\[\]<>*#\\]|\|\||:::|[\u200b-\u200f\u2060-\u2064\ufeff]", v) or "\n" in v.strip():
             add("stray_characters", "hard", k)
+        if re.search(r"[a-z]{2}\.[A-Z][a-z]", v):
+            add("missing_space_between_sentences", "hard", k)
     if card.get("cleaned_fields"):
         add("stray_characters_removed", "soft", ",".join(card["cleaned_fields"]))
     if re.search(r"\b(?:people|persons?|adults?|patients|children|teens|adolescents|individuals|women|men)\s+with\s+overweight\b", all_text, re.I):

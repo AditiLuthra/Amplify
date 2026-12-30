@@ -8,7 +8,7 @@ The judgments below are Claude's reading of the cards against the owner notes. T
 - 103 cards made, 1 trial excluded as cancer (NCT04904588). NCT06145841 failed in the full run and passed on a retry.
 - Owner notes (27): 20 met, 4 partly met, 3 not met.
 - Settled category rulings: 3 cards differ from a ruling, and 2 more differ from a category given in an owner note.
-- 19 cards are marked `needs_review`. I found no code in `scripts/` or `web/` that holds these back from being shown.
+- 19 cards are marked `needs_review`. At the time of the run nothing held them back; `public_card()` now does (added after the run). The website in `web/` does not read card files yet, so none of these cards are on the site.
 - Reported cost: $0.862 for the full run, $0.027 for the single-trial test and $0.003 for the retry, $0.89 in total. These are list-price calculations with an assumed cache-write price, not a billing figure, and they leave out the failed first attempt on NCT06145841.
 
 ## Review status (103 cards)

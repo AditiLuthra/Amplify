@@ -247,10 +247,17 @@ def gen_request(rid, tier, static, study, hints=None):
 _STRAY_TAIL = re.compile(r"(?:\s*(?:\}|\]|</?\w+/?>|\*\*Category note:\*\*[^\n]*))+\s*$")
 
 
+# invisible characters (zero-width spaces and joiners, byte-order mark) and separator-style tails ("||| X", "::: x")
+_INVISIBLE = re.compile("[\u200b-\u200f\u2060-\u2064\ufeff]")
+_SEPARATOR_TAIL = re.compile(r"\s*(?:\|{2,}|:{3,}).*$", re.S)
+
+
 def clean_text(t):
     """Remove stray formatting the model sometimes appends (a trailing } or HTML tag, a markdown note)."""
     if not isinstance(t, str):
         return t
+    t = _INVISIBLE.sub("", t).rstrip()
+    t = _SEPARATOR_TAIL.sub("", t)
     t = re.sub(r"\n\s*\n\s*\*\*.*$", "", t, flags=re.S)       # "\n\n**Category note:** ..." and anything after
     t = _STRAY_TAIL.sub("", t)
     return t.strip()
@@ -288,8 +295,11 @@ def audit_pick(nct):
 
 
 def public_card(rec):
-    """What a patient-facing page may use: no routing, cost, check or review data."""
-    c = rec["card"]
+    """What a patient-facing page may use: no routing, cost, check or review data.
+    None when there is no card to show: none was generated, or it failed a hard check (needs_review)."""
+    c = rec.get("card")
+    if not c or rec.get("internal", {}).get("review_status") == "needs_review":
+        return None
     return {"nct_id": rec["nct_id"], "category": c["category_label"], "short_title": c["short_title"],
             "subtitle": rec["subtitle"], "goal": c["goal"], "description": c["description"],
             "generated_by_ai": True, "source_url": rec["source"]["url"]}
