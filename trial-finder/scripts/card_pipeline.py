@@ -25,7 +25,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import card_checks as ck
-import generate_card_text as g
+from prompt_module import g
 
 CONFIG = json.loads((Path(__file__).parent / "model_config.json").read_text())
 

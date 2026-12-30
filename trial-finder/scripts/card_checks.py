@@ -12,7 +12,7 @@ Nothing here trusts the generating model's own confidence.
 import json
 import re
 
-import generate_card_text as g
+from prompt_module import g
 
 HYPE = re.compile(
     r"\b(breakthrough|revolutionary|cutting[- ]edge|groundbreaking|game[- ]chang\w*|miracle|"
