@@ -325,3 +325,12 @@ Notes and caveats:
 - Matching a product type is never enough alone: the patient label needs the core/supporting combination (see oversight rubric work). Wording stays neutral ("Worth a closer look"), never "predatory" or "questionable".
 - Several source pages are 4 to 6 years old: check dates and re-read the full pages before citing them in published criteria. Only search-result summaries were read so far.
 - Related research: Turner 2017 (pay-to-participate listings); Gill 2012, Miller 2015, Kendall 2025 show late registration and missing results are common in legitimate research, so those stay supporting signals only.
+
+## D16 — Search: condition first, follow-up questions narrow the condition (decided 2026-12-30)
+
+- **First screen:** one large, simple search bar for the condition name. Not an upfront form.
+- **Follow-up questions narrow the condition itself**, so a broad search like "blindness" does not return thousands of results. They are not eligibility questions. (How the questions are derived, and when to stop asking, is still open.)
+- **Age, sex and location are optional filters**, not follow-up questions, and are not the focus. They are also not required to search.
+- **Profile:** a patient or caregiver can make a profile, temporary or saved. A caregiver says whose details are being entered. Saved profiles stay on the device in the first version (see TAGGING_SPEC §7 correction).
+- **Few results:** if a search returns **3 or fewer** trials, widen it. When a location filter was set, include trials farther away and highlight them as outside the area. When widening, also show the **most promising trial worldwide regardless of distance**. "Most promising" follows the D13 order (later stage first, plain facts only, never "best"); exact tie-breaking is still open.
+- Healthy-volunteer check: Tier A only when the person says they do not have the condition and the trial does not accept healthy volunteers. A trial that says it accepts healthy volunteers is never hidden for a patient.
