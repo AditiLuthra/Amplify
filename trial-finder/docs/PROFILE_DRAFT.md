@@ -4,11 +4,10 @@ Drafted 2026-12-30 from counts over 3,656 recruiting trials across 40 conditions
 
 ## Principles (from D16 and the spec)
 - Purpose: narrow results more accurately against complex inclusion and exclusion criteria. Every item is optional and allows "I don't know".
-- Matches from these answers **move trials down with the quoted criterion shown; they never hide** a trial. Only age, sex and healthy-volunteer mismatches may hide (TAGGING_SPEC §5).
+- **Hide with an unhide button (owner decision 2026-12-30, supersedes move-down):** a trial whose exclusion criterion clearly matches a profile answer is hidden from the main list. A small red blurb on the hidden trial says why in plain words (for example "Doesn't allow pregnant patients", "Doesn't allow patients with a mental health condition"). If several reasons apply, only the **first** is shown. A button unhides it. The count of hidden trials is always visible. See D17 in UI_DECISIONS.md for the safeguards I recommend.
 - Temporary profiles live in the browser session; saved profiles stay on the device. Nothing is sent to a server (spec §7 correction).
-- Each question shows a one-line reason, for example "Some studies don't accept people who are pregnant."
 - For a caregiver, wording switches to the person being searched for ("Are they ...").
-- Never shown the whole list at once: group them and reveal a few at a time.
+- Never shown the whole list at once: group them and reveal a few at a time. No per-question reason line (owner decision 2026-12-30).
 
 ## Always asked first
 1. Who is this for? Me / Someone I care for
