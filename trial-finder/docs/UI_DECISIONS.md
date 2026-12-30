@@ -295,3 +295,19 @@ Decided: a VR/headset exposure study with no treatment (NCT07451093) is **Observ
 Also decided (2026-12-09): herbal and traditional medicines are **Supplement - Herbal medicine** even when the registry calls them drugs (category follows the patient's experience). A tested item used during or around an operation patients are already having (a dye, a nerve block) is **Procedure**; **Surgery** only when the operation itself (technique, device, approach) is what is tested. Descriptions say when participants are already having the surgery or treatment. Implemented in generate_card_text.py and card_checks.py; rerun in reports/benchmark_round1_rerun.md.
 
 **Website messaging (required):** cards are written to be simple, for browsing and for saving trials of interest. Some trials are more complex, span several categories and have more to say; the card gives the essence, and there is more reading to do once the list is narrowed, which the site helps with. Cards are AI-assisted, written to be easier to understand, and may contain small inconsistencies, so check the original registry text (always one click away). Emailing a trial's contact is not a commitment.
+
+## D13 — Default result order: later stage first (decided 2026-12-30)
+
+- **Filters come first.** Anything the patient enters (condition, location, eligibility, status) filters the results; distance is a filter, not a sort key. If an early-stage trial is the only one that fits, it is the only one shown.
+- **Default order within the results:** later stage first. Phase 3 (including Phase 2/3), then Phase 2, then Phase 1 and Early Phase 1. Phase 4 (an already-approved treatment) sits with Phase 3 unless the owner says otherwise.
+- **Trials with no phase** (behavioral, device, diet, observational) get a middle score: not pushed up or down. Other factors (fit, status) decide their order within a tier.
+- **Sponsor track record** demotes suspect sponsors within their stage tier. No "well-rated" badge; only plain facts are shown (for example years active, trials completed). Trials on the internal review list are demoted, never hidden.
+- **Wording:** describe the sort as "Later-stage first", because later phases carry more accumulated evidence. Never use "better" or "best". This reconciles the order with the spec's statement that phases are not labelled better or worse while also stating that later phases have more evidence behind them.
+- Owner's reasoning: later-stage trials are generally more promising even though they more often include a placebo group.
+
+## D14 — Placebo information is not part of the card summary (decided 2026-12-30)
+
+- The placebo statement (TAG 2) is **not** shown on the card face or in the summary. It is covered in the trial's study-design section and in the educational "about clinical trials" pages. Owner's reasoning: it makes the summary confusing and is not essential to discovery.
+- The stage pill (TAG 1) stays on the card face as its short plain label.
+- **This departs from** the TAGGING_SPEC_v0.5 display rule that TAG 1 and TAG 2 must render adjacent to each other. The owner made this decision knowingly after the rule was raised. The spec text has not been edited yet; this decision supersedes it for the card summary.
+- Consequence to remember: because D13 ranks later stages first, and later stages more often include a placebo group, the study-design section and the educational pages must explain placebo clearly.
