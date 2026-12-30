@@ -329,7 +329,7 @@ Notes and caveats:
 ## D16 — Search: exact diagnosis first, at most two follow-up questions, profile does the narrowing (decided 2026-12-30)
 
 - **First screen:** one large, simple search bar for the condition name. Not an upfront form.
-- **The patient enters their exact diagnosis**, and at most **two** follow-up questions are asked after it (owner's estimate of what patients will answer). The questions help meet inclusion and exclusion criteria; they are not an upfront form. (Corrected 2026-12-30: an earlier draft said the questions narrow the condition. They do not.)
+- **The patient enters a diagnosis**, and at most **two** follow-up questions are asked after it (owner's estimate of what patients will answer). Patients often will not enter an exact diagnosis, so the questions do one of two jobs: if the term is **broad** (for example "blindness"), they narrow it down in a simple way; if it is **specific**, they help meet inclusion and exclusion criteria. Every question allows **"I don't know"**, which is a fine answer and never blocks results. They are not an upfront form. (Revised 2026-12-30 twice: questions are not only for narrowing, and not only for eligibility.)
 - **A comprehensive patient profile** (temporary or saved) is the main way to narrow results and exclude trials the patient does not meet the criteria for. The profile does the heavy lifting so the search itself stays light.
 - **Layout like Google:** a single centered search bar first; once a search is run, the bar moves to the top and a results page follows.
 - **Age, sex and location are optional filters**, not follow-up questions, and are not the focus. They are also not required to search.
