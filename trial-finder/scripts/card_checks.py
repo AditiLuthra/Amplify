@@ -21,7 +21,7 @@ JARGON = re.compile(
     r"\b(efficacy|tolerability|pharmacokinetic\w*|pharmacodynamic\w*|immunogenicity|elucidate\w*|"
     r"characteri[sz]e|endpoints?|cohorts?|biomarkers?|randomi[sz]ed|double[- ]blind|"
     r"placebo[- ]controlled|sham|feasibility|acceptability|adjuvant|neoadjuvant|prophylactic|"
-    r"etiology|comorbid\w*|titrat\w*|open[- ]label|dose[- ]escalation|phase [123]\b|"
+    r"etiology|comorbid\w*|titrat\w*|open[- ]label|dose[- ]escalation|"
     r"mechanism of action|subjects)\b", re.I)
 PROMISE = re.compile(r"\b(will (improve|cure|help|reduce|prevent|treat)|guarantee\w*|proven to|ensures?)\b", re.I)
 EFFECT = re.compile(r"\b(improv\w*|reduc\w*|treat\w*|prevent\w*|slow\w*|lower\w*|increas\w*|help\w*|cure\w*)\b", re.I)
@@ -36,6 +36,10 @@ MEN = re.compile(r"\b(men|man|male|boys?|fathers?)\b", re.I)
 EXISTING_TX = re.compile(
     r"\b(current|existing|standard|available|usual|many|most)\b[^.]{0,40}\b(treatments?|therapies|medications?|medicines?|options|drugs)\b"
     r"[^.]{0,60}\b(do(es)? not|don't|fail\w*|limited|insufficient|not enough|few|hard|difficult|lack\w*|cannot|can't|do not work)\b", re.I)
+PHASE_LABEL = re.compile(r"\bphase (?:[1-4]|i{1,3}|iv)\b", re.I)
+COMFORT = re.compile(r"\b(minimally[- ]invasive|painless|pain[- ]free|gentle|gently|easy|easily|simple procedure|quick procedure|safe)\b", re.I)
+FIRST_TIME = re.compile(r"\b(first time in (people|humans)|first[- ]in[- ]human|first[- ]in[- ]man)\b", re.I)
+NONFEASIBLE_AIM = re.compile(r"feasib|pilot|dose[- ]finding|dose[- ]escalation|find(ing)? the (right|best|most suitable) dose", re.I)
 COMMON = re.compile(r"\b(common|commonly|frequent|frequently|widespread|leading cause)\b", re.I)
 DIE = re.compile(r"\b(die|dies|dying|died)\b", re.I)
 ISSUE_TYPES = [
@@ -71,6 +75,9 @@ or a feasibility study described as testing whether it works).
 - unsupported_patient_benefit: promises or implies a health benefit the record does not state (hopes must be framed as hopes).
 - eligibility_implication_wrong: the card implies who can or cannot join in a way the record contradicts \
 (age, sex, health status).
+For unsupported_claim, `evidence` must quote the card words AND quote the nearest record text you checked \
+(or say which record field holds nothing on it); do not report it if you cannot do that. Wording the record \
+does not contradict, and plain explanations of an intervention or condition, are not issues.
 If the record lacks information, that is not an issue; only things the card states or implies count."""
 
 
@@ -124,6 +131,8 @@ def deterministic_checks(card, study):
         add("observational_registry_but_treatment_category", "soft", card["category"])
     if itypes == {"DIETARY_SUPPLEMENT"} and card["category"] != "Supplement":
         add("supplement_only_but_other_category", "soft", card["category"])
+    if "DEVICE" in itypes and card["category"] not in ("Device", "Surgery", "Procedure", "Diagnostic research", "Observational study", "Therapy"):
+        add("device_type_but_other_category", "soft", card["category"])
     if card["category"] == "Supplement" and "DIETARY_SUPPLEMENT" not in itypes:
         add("supplement_category_without_supplement_type", "soft")
 
@@ -139,7 +148,13 @@ def deterministic_checks(card, study):
     # wording
     for k in ("short_title", "goal"):
         for m in JARGON.finditer(text[k]):
-            add("jargon", "hard", f"{k}: {m.group(0)}")
+            add("jargon_in_title_or_goal", "soft", f"{k}: {m.group(0)}")   # owner ruling: soft; explain in brackets if needed
+    for m in PHASE_LABEL.finditer(all_text):
+        add("phase_label_in_text", "hard", m.group(0))   # the stage pill carries the phase
+    blob_l = source_blob(study)
+    for m in COMFORT.finditer(all_text):
+        if not re.search(re.escape(m.group(0)), blob_l, re.I):
+            add("comfort_word_not_in_record", "soft", m.group(0))
     for m in JARGON.finditer(text["description"]):
         add("jargon_in_description", "soft", m.group(0))
     for m in HYPE.finditer(all_text):
@@ -167,8 +182,6 @@ def deterministic_checks(card, study):
     a, b = cw(text["goal"]), cw(text["description"])
     if a and b and len(a & b) / len(a | b) > 0.5:
         add("goal_description_overlap", "soft", f"{len(a & b) / len(a | b):.2f}")
-    if EFFECT.search(text["description"]) and not re.search(r"hope", text["description"], re.I):
-        add("effect_without_hope_framing", "soft")
 
     # numbers must appear in the source
     blob = source_blob(study)
@@ -194,6 +207,13 @@ def deterministic_checks(card, study):
 
     # safety / feasibility / effectiveness framing
     phases = design.get("phases") or []
+    if FIRST_TIME.search(all_text) and "EARLY_PHASE1" not in phases and not FIRST_TIME.search(source_blob(study)):
+        add("first_time_in_people_not_supported", "hard", FIRST_TIME.search(all_text).group(0))
+    obj = card.get("primary_objective") or ""
+    if NONFEASIBLE_AIM.search(obj) and not re.search(r"practical|feasib|pilot|dose|safe|larger study", text["goal"], re.I):
+        add("goal_misses_primary_aim", "soft", obj[:80])
+    if card["category"] == "Device" and "DEVICE" not in itypes:
+        add("device_category_without_device_type", "soft")
     ident = p.get("identificationModule", {})
     title_blob = f"{ident.get('briefTitle', '')} {ident.get('officialTitle', '')}"
     if phases == ["PHASE1"] and EFFECT.search(text["goal"]) and not SAFETY.search(text["goal"]):

@@ -44,8 +44,11 @@ CANCER_RE = re.compile(
 
 def is_cancer(study):
     p, d = study["protocolSection"], study.get("derivedSection", {}).get("conditionBrowseModule", {})
-    text = " ".join(p.get("conditionsModule", {}).get("conditions", [])
-                    + [m.get("term", "") for m in d.get("meshes", []) + d.get("ancestors", [])])
+    # owner ruling: cancer only when cancer is the PRIMARY condition (first listed condition or first MeSH term),
+    # not a secondary condition or an ancestor term
+    conds = p.get("conditionsModule", {}).get("conditions", [])[:1]
+    meshes = [m.get("term", "") for m in d.get("meshes", [])[:1]]
+    text = " ".join(conds + meshes)
     return bool(CANCER_RE.search(text))
 
 
