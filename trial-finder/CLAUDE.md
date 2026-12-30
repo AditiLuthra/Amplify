@@ -21,9 +21,13 @@ over-engineered and are not:
 
 - The oversight rubric threshold is **4 of 8**. Lowering it flags ordinary
   academic research. Do not "simplify" it into a weighted score.
-- Text-derived exclusions **downrank, never hide**. Only structured-field
-  mismatches (age, sex, healthy-volunteer status) may remove a trial from the
-  main list.
+- Text-derived exclusions hide a trial **only when the criterion clearly
+  matches a profile answer or chosen filter and has no qualifier** (owner
+  decision D17, 2026-12-30). A hidden trial always shows a plain reason and an
+  unhide button, and the hidden count is always visible. Qualified criteria
+  ("uncontrolled", "severe", "within 5 years") never hide: they show a "Worth
+  checking" note. Structured-field mismatches (age, sex, healthy-volunteer
+  status) may also hide. Do not widen this without asking.
 - Cost defaults to **"Not stated"**, never "free".
 - Unrecognized devices default to burden rank **2**, never 1.
 

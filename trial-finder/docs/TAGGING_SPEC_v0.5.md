@@ -20,6 +20,12 @@ principle wins and the rule gets rewritten.
 exclusion means a sick person never learns a trial existed. We accept many
 false inclusions to avoid one false exclusion.
 
+> **Owner exception (D17, 2026-12-30).** A clear text match to a profile answer
+> or chosen filter may hide a trial, with a plain reason and an unhide button.
+> This is a knowing trade of P1 against overload from too many results. It is
+> limited to clear matches (no qualifier); everything else still shows. See §5
+> and `UI_DECISIONS.md` D17.
+
 **P2. Judgments require a published rubric.** We may evaluate trials against
 criteria we define, and we may display an evaluative label. Any such label must
 name its rubric, list the specific criteria the trial met, and be versioned in
@@ -476,7 +482,7 @@ knowing whether people use it is a known early mistake.
 
 ## 5. Exclusion rubric
 
-Four confidence tiers. Only Tier A may remove a trial from the main list.
+Four confidence tiers. Tier A (structured) and a **clear** Tier B match to a profile answer or chosen filter (D17) may remove a trial from the main list; each shows a reason and an unhide button. Qualified criteria (Tier C) and unasked criteria (Tier D) never hide.
 
 ### Tier A — Definite (structured; may hide)
 
@@ -488,10 +494,14 @@ Four confidence tiers. Only Tier A may remove a trial from the main list.
 
 Hidden trials appear under **Excluded Trials** with the specific reason.
 
-### Tier B — Probable (text; downrank, never hide)
+### Tier B — Probable (text; hides only when clear, with unhide — D17)
 
-Criterion clearly matches user-provided information. Show inline, downranked,
-criterion sentence displayed.
+Criterion clearly matches user-provided information, with no qualifier
+("uncontrolled", "severe", "within 5 years" make it Tier C). **Hidden** from the
+main list (D17) with a small red one-line reason and an unhide button; if
+several reasons apply, only the first is shown. The hidden count is always
+visible, the verbatim criterion is available from the reason, and unhides are
+logged anonymously.
 
 ### Tier C — Ambiguous (show, flagged)
 
@@ -537,9 +547,10 @@ Never render "You do not qualify." Per tier:
 - **A** — trial moves to **Excluded trials** with a plain one-sentence
   reason naming the trial's limit and the user's answer (e.g. "This trial is
   for ages 35 and up. You told us you're 30.") and the override control.
-- **B** — trial stays in the main list, sorted below trials without a B
-  match, with a note on the card. The reason must stay visible — never
-  downrank silently:
+- **B** — (changed by D17) trial is **hidden** from the main list with a small
+  red reason in plain words (for example "Doesn't allow pregnant patients") and
+  an unhide button; only the first reason is shown. When unhidden, the card
+  carries this note, so the reason is never lost:
 
   > **This trial may not be open to you.** Its exclusion criteria include:
   > *"{verbatim criterion sentence}"*
