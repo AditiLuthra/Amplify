@@ -5,23 +5,23 @@ The judgments below are Claude's reading of the cards against the owner notes. T
 
 ## Result in short
 
-- 102 cards made, 1 trial excluded as cancer (NCT04904588), 1 failed (NCT06145841).
+- 103 cards made, 1 trial excluded as cancer (NCT04904588). NCT06145841 failed in the full run and passed on a retry.
 - Owner notes (27): 20 met, 4 partly met, 3 not met.
 - Settled category rulings: 3 cards differ from a ruling, and 2 more differ from a category given in an owner note.
 - 19 cards are marked `needs_review`. I found no code in `scripts/` or `web/` that holds these back from being shown.
-- Reported cost: $0.862 for the full run plus $0.027 for the single-trial test, $0.89 in total. These are list-price calculations with an assumed cache-write price, not a billing figure, and they leave out the failed trial.
+- Reported cost: $0.862 for the full run, $0.027 for the single-trial test and $0.003 for the retry, $0.89 in total. These are list-price calculations with an assumed cache-write price, not a billing figure, and they leave out the failed first attempt on NCT06145841.
 
-## Review status (102 cards)
+## Review status (103 cards)
 
 | Status | Cards |
 |---|---|
-| auto_passed | 52 |
+| auto_passed | 53 |
 | escalated_passed | 20 |
 | needs_review | 19 |
 | escalated_category_changed | 9 |
 | audit_pending | 2 |
 
-No 400 or 403 was seen on the single test, and all other trials except one produced a card. The script does not print or save the error for a failed trial, so the cause for NCT06145841 is unknown. It was not retried.
+No 400 or 403 was seen on the single test. The script does not print or save the error for a failed trial, so the cause of the first failure on NCT06145841 is unknown. The retry was auto_passed.
 
 ## Owner notes
 
@@ -824,7 +824,13 @@ Adults aged 45 and older with moderate-to-severe obstructive sleep apnea (breath
 Researchers hope the mouth appliance will prove to work as well as CPAP for thinking skills.
 
 ### NCT06145841
-No card (generation failed).
+Diagnostic research - Blood test · auto_passed (retry)
+
+**Blood sequencing test for infections in people with advanced HIV and severe pneumonia or sepsis**
+
+Goal: Evaluate how well a blood sequencing test identifies infections in people with HIV and severe pneumonia or sepsis.
+
+Participants have HIV at an advanced stage (AIDS, acquired immunodeficiency syndrome) and severe pneumonia or sepsis. One group has a blood sample tested with metagenomic next-generation sequencing (a method that reads genetic material from the microbes in a sample) alongside usual tests, while the other group has usual tests alone, and groups are based on whether the test was used in routine care. Researchers will compare the germs found by each approach, how often results match the final diagnosis, and follow participants for four weeks.
 
 ### NCT04513626
 Medicine - Antiviral · auto_passed
