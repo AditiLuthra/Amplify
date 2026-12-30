@@ -326,7 +326,7 @@ Notes and caveats:
 - Several source pages are 4 to 6 years old: check dates and re-read the full pages before citing them in published criteria. Only search-result summaries were read so far.
 - Related research: Turner 2017 (pay-to-participate listings); Gill 2012, Miller 2015, Kendall 2025 show late registration and missing results are common in legitimate research, so those stay supporting signals only.
 
-## D16 — Search: condition first, follow-up questions narrow the condition (decided 2026-12-30)
+## D16 — Search: exact diagnosis first, at most two follow-up questions, profile does the narrowing (decided 2026-12-30)
 
 - **First screen:** one large, simple search bar for the condition name. Not an upfront form.
 - **The patient enters their exact diagnosis**, and at most **two** follow-up questions are asked after it (owner's estimate of what patients will answer). The questions help meet inclusion and exclusion criteria; they are not an upfront form. (Corrected 2026-12-30: an earlier draft said the questions narrow the condition. They do not.)
