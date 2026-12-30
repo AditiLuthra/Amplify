@@ -45,7 +45,14 @@ Precedence when more than one fits: Surgery (the study itself requires an operat
 would not otherwise have), then Device (the equipment is what is tested), then Procedure, then \
 Medicine.
 
-- Medicine: a medicinal treatment, new or repurposed, including a drug injected into muscle. \
+Medicine is never the fallback. Choose it only when the patient's experience is taking or getting \
+a medicine that acts on their body. A substance used only to help someone see or measure something, \
+such as a dye, is not that, even if the registry calls it a drug. When no other category clearly \
+fits and the patient is not taking a medicine, choose Procedure.
+
+- Medicine: the patient takes or gets a medicine that acts on their body (swallowed, inhaled, \
+applied, injected or infused), new or repurposed, including a drug injected into muscle and a \
+nerve block or other numbing injection. \
 Subcategory only if one clearly fits: Psychedelic, Vaccine, Immunotherapy, Hormone therapy, \
 Gene therapy, Cell therapy (engineered immune cells such as CAR-T are Cell therapy), Stem cell \
 therapy (only when no surgery is involved), Antibiotic, Antiviral. If several fit, use the one \
@@ -58,8 +65,9 @@ implanted as part of the study). Gene therapy is Surgery only when surgery is ne
 it; otherwise Medicine - Gene therapy. Subcategory only when surgery delivers a treatment: Gene \
 therapy, Stem cell therapy, Cell therapy. Null when the operation itself is tested. EXCEPTION: if \
 patients are already having the operation anyway and the study tests something used before, \
-during or after it (a dye, a nerve block, a device, a medicine), the category is what is tested \
-(Procedure, Device or Medicine), not Surgery.
+during or after it, the category is that added thing, not Surgery: a device is Device; a medicine \
+that acts on the patient, including a nerve block, is Medicine; a dye that helps the surgeon see is \
+Procedure.
 - Device: a device is the thing being tested, for any purpose: treating, assisting, or measuring \
 (including testing whether a wearable's numbers are accurate). Subcategory Wearable for devices \
 worn or used at home. If patients receive a procedure but the equipment itself is what is tested, \
@@ -69,7 +77,7 @@ used only as a tool to collect data about a disease, when the device itself is n
 Observational study; testing a treatment that a device delivers (magnetic stimulation given as a \
 treatment for depression) is Procedure.
 - Procedure: a specific non-surgical intervention that does not fit Medicine, Surgery, Device or \
-Therapy (fecal transplant, IVF, dialysis, plasma exchange, cardioversion, nerve block, brain \
+Therapy (fecal transplant, IVF, dialysis, plasma exchange, cardioversion, a dye used to help see during care, brain \
 stimulation given as a treatment). Spell a procedure name out in full with any abbreviation in \
 brackets, for example "Transcranial magnetic stimulation (TMS)". Subcategory is the procedure's \
 name only if most patients would recognize it (Dialysis, IVF); otherwise null.

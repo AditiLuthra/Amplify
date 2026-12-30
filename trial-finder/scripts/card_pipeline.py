@@ -8,7 +8,8 @@ Flow for each trial that gets a generated card:
   3. deterministic checks (card_checks.py)
   4. cheap-tier cards: independent AI check (separate call, compares card to record)
   5. escalate to the strong tier when a hard flag or an AI-check issue is found; the strong tier is
-     given the problems and told to use only the record (omit what the record does not support)
+     given the problems (never a category objection from
+     the AI check, which is only flagged: status category_disputed) and told to use only the record (omit what the record does not support)
   6. random audit sample of cheap-tier cards that passed everything
 Everything about the process goes in the record's `internal` block; `public_card()` strips it.
 
@@ -32,6 +33,10 @@ CONFIG = json.loads((Path(__file__).parent / "model_config.json").read_text())
 # ---- routing thresholds: first guesses, to be tuned from the benchmark (see reports) ----
 STRONG_AT = 4          # complexity score at or above this goes straight to the strong tier
 AUDIT_RATE = 0.05      # share of cheap-tier cards that passed all checks but are still queued for human audit
+# hard flags that mean the first draft's category itself is broken, so a rewrite may replace it
+CATEGORY_FLAGS = {"category_not_on_list", "subcategory_not_on_list", "subcategory_repeats_category_name",
+                  "observational_has_subcategory", "interventional_called_observational"}
+CATEGORY_FIELDS = ("category", "subcategory", "category_label", "subcategory_off_list")
 MECHANISM = re.compile(
     r"gene therap|cell therap|vector|\bCAR[- ]?T\b|CRISPR|antisense|siRNA|mRNA|monoclonal|bispecific|"
     r"immunotherap|stem cell|oncolytic|radioligand|nanoparticle", re.I)
@@ -351,9 +356,11 @@ def run_pipeline(router, items, static, version, batch=False, force_tier=None, l
     for n in to_check:
         s = state[n]
         hard = ck.hard(s["flags"])
-        if hard or s["ai_issues"] or s["ai_issues"] is None:
+        # owner ruling D19: the AI check only flags a category disagreement; it never triggers a change
+        issues = [i for i in (s["ai_issues"] or []) if i["type"] != "misleading_category"]
+        if hard or issues or s["ai_issues"] is None:
             hints = [f"{c}: {d}" if d else c for c, _, d in hard] + \
-                    [f"{i['type']}: {i['evidence']}" for i in (s["ai_issues"] or [])]
+                    [f"{i['type']}: {i['evidence']}" for i in issues]
             if s["ai_issues"] is None:
                 hints.append("independent check could not run; be especially careful to use only the record")
             esc.append((n, hints))
@@ -366,7 +373,10 @@ def run_pipeline(router, items, static, version, batch=False, force_tier=None, l
         s["first_draft"] = {"model": first_model, "card": s["card"], "flags": s["flags"], "ai_issues": s["ai_issues"]}
         new = parse_card(r["text"]) if r["text"] else None
         if new:
-            s["changed_category"] = new["category_label"] != s["card"]["category_label"]
+            broken = {c for c, _, _ in ck.hard(s["flags"])} & CATEGORY_FLAGS
+            if not broken and new["category_label"] != s["card"]["category_label"]:
+                s["suggested_category"] = new["category_label"]     # recorded for a human, not applied
+                new.update({k: s["card"][k] for k in CATEGORY_FIELDS})
             s["card"], s["model"] = new, model_for("strong")
             s["flags"] = ck.deterministic_checks(new, s["study"])
         s["escalated"] = True
@@ -381,8 +391,8 @@ def run_pipeline(router, items, static, version, batch=False, force_tier=None, l
         hard_left = ck.hard(s["flags"])
         if hard_left:
             status = "needs_review"
-        elif s.get("changed_category"):
-            status = "escalated_category_changed"   # a checker/stronger-model disagreement: a human should look
+        elif s.get("suggested_category") or any(i["type"] == "misleading_category" for i in (s["ai_issues"] or [])):
+            status = "category_disputed"            # a checker/stronger-model disagreement: a human should look
         elif s.get("escalated"):
             status = "escalated_passed"
         elif s["route"]["tier"] == "cheap" and audit_pick(n):
@@ -399,6 +409,7 @@ def run_pipeline(router, items, static, version, batch=False, force_tier=None, l
                                "ai_check_issues": s["ai_issues"], "ai_check_ran": s["ai_issues"] is not None or s["route"]["tier"] != "cheap"},
                    "escalated": bool(s.get("escalated")),
                    "first_draft": s.get("first_draft"),
+                   "suggested_category": s.get("suggested_category"),
                    "history": s["history"], "costs": s["costs"], "cost_usd": total, "batch": batch,
                    "review_status": status, "generated_at": now()}}
         rec["prompt_version"] = version

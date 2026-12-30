@@ -360,3 +360,11 @@ Owner's idea: once someone shortlists trials, a **paid feature** where AI or a p
 - **Phase explainer:** the stage pill carries a small "i". Hover (desktop) or focus/tap (mobile) shows the plain explanation from TAGGING_SPEC TAG 1 (for example Phase 3: "Large-scale confirmation..."). Combined phases use the later phase's label with "Early-to-mid" or "Mid-to-late".
 - **Oversight label wording:** "Take caution" replaces "Worth a closer look" (owner decision; supersedes the TAG 5 prototype wording). It appears at the **bottom of the card**, not in the top pill row, with its basis (which factors the trial met) and a link to the criteria. The spec's rule stands: it must cite its basis and never be used without the published rubric.
 - **Legal notices (owner's sister's concern: defamation risk):** (1) on every "Take caution" block: it comes from our own analysis against criteria that are still in development; we don't always get this right; it is not a finding or statement of fact about the study or its sponsor; check the registry record and ask the study team. (2) A page-level note under the results repeating this, plus that summaries are written with AI and this is not medical advice. Draft wording only: **a lawyer should review the final wording and where it appears** before launch. Prototype: the results-page mockup artifact (sample data).
+
+## D19 — Category follows the patient experience; Medicine is never the fallback (decided 2026-12-30)
+
+- **Medicine** only when the patient's experience is taking or getting a medicine that acts on their body. "Treats, prevents or relieves something" is not the test, since every category does that.
+- **Nerve block is Medicine** (medicine to numb). This replaces the 2026-12-09 ruling that a nerve block is Procedure.
+- **A dye used to help the surgeon see is Procedure,** for now. Owner note: it is almost better blank; revisit if a card may have no category.
+- **Procedure is the catch-all** when nothing else fits and the patient is not taking a medicine.
+- **The AI check only flags category disagreements.** It never changes a category; a person decides. A rewrite keeps the first draft's category unless that category broke a structural rule.
