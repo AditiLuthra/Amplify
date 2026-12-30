@@ -311,3 +311,17 @@ Also decided (2026-12-09): herbal and traditional medicines are **Supplement - H
 - The stage pill (TAG 1) stays on the card face as its short plain label.
 - **This departs from** the TAGGING_SPEC_v0.5 display rule that TAG 1 and TAG 2 must render adjacent to each other. The owner made this decision knowingly after the rule was raised. The spec text has not been edited yet; this decision supersedes it for the card summary.
 - Consequence to remember: because D13 ranks later stages first, and later stages more often include a placebo group, the study-design section and the educational pages must explain placebo clearly.
+
+## D15 — High-risk product list for the oversight flag (decided 2026-12-30)
+
+The oversight rubric's "high-risk product class" factor (factor A) matches registry intervention text against product types the FDA has publicly warned about. Owner decided to include all of the following. This list reads registry fields only; it never uses the card category.
+
+- Human cell and tissue products: umbilical cord, Wharton's jelly, amniotic, placental, cord blood, stromal vascular fraction; exosomes; "regenerative" products. Sources: FDA, "Patient and Consumer Warning about Potential Serious Risks of Harm following Use of Unapproved Products from Human Cells or Tissues"; FDA, "Important Patient and Consumer Information About Regenerative Medicine Therapies".
+- Unapproved injectables: fat-dissolving injections; botulinum toxin products; homeopathic injectables. Sources: FDA, "Using Fat-Dissolving Injections That Are Not FDA Approved Can Be Harmful"; FDA warning letters on botulinum toxin and homeopathic injectables.
+- Products claimed for serious or incurable diseases: chelation products (autism, heart disease); Alzheimer's, diabetes and cancer products; cannabis-derived cancer products; ayurvedic products with heavy metals; bodybuilding products. Sources: FDA, "Questions and Answers on Unapproved Chelation Products"; FDA, "Unproven Alzheimer's Disease Products"; FDA, "Beware of Illegally Marketed Diabetes Treatments"; FDA press announcement on cannabis-derived cancer claims; FDA "Fraudulent Products" page.
+
+Notes and caveats:
+- Most of the second and third groups are consumer marketing warnings, not trials; few registered trials will match. Included at the owner's request, as pattern matches only.
+- Matching a product type is never enough alone: the patient label needs the core/supporting combination (see oversight rubric work). Wording stays neutral ("Worth a closer look"), never "predatory" or "questionable".
+- Several source pages are 4 to 6 years old: check dates and re-read the full pages before citing them in published criteria. Only search-result summaries were read so far.
+- Related research: Turner 2017 (pay-to-participate listings); Gill 2012, Miller 2015, Kendall 2025 show late registration and missing results are common in legitimate research, so those stay supporting signals only.
