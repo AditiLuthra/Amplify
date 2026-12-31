@@ -77,9 +77,9 @@ P.health=P.health||{};P.saved=P.saved||[];
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
 const miles=(a,b,c,d)=>{const r=x=>x*Math.PI/180;const h=Math.sin(r(c-a)/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(r(d-b)/2)**2;return 7918*Math.asin(Math.sqrt(h))};
 const nearest=t=>{const c=DATA.cities[P.city];if(!c)return null;let best=null;for(const s of t.sites){if(s[1]===null)continue;const m=miles(c[0],c[1],s[1],s[2]);if(!best||m<best.m)best={m,name:s[0]}}return best};
-const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if((P.sex==="MALE"||P.sex==="FEMALE")&&t.sex&&t.sex!=="ALL"&&t.sex!==P.sex)return t.sex==="MALE"?"Only for men":"Only for women";if(t.cancer&&P.health.cancer==="No")return"Also about prostate cancer";const q=asked().find(q=>P.health[q.id]==="Yes"&&t.clear.includes(q.id));return q?q.blurb:null};
+const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if((P.sex==="MALE"||P.sex==="FEMALE")&&t.sex&&t.sex!=="ALL"&&t.sex!==P.sex)return t.sex==="MALE"?"Only for men":"Only for women";if(t.cancer&&P.health.cancer==="No")return"Also about prostate cancer";const h=ruled(t);return h?h[1]:null};
 const asked=()=>DATA.questions.filter(q=>!q.only||P.sex===q.only);
-const criterion=t=>{const q=asked().find(q=>P.health[q.id]==="Yes"&&t.clear.includes(q.id));return q?t.check[q.id]:null};
+const ruled=t=>{for(const q of asked()){const h=(t.hide[q.id]||{})[P.health[q.id]];if(h)return h}return null};
 const matches=t=>asked().filter(q=>P.health[q.id]==="Yes"&&t.check[q.id]).map(q=>({q,line:t.check[q.id]}));
 
 function card(t,why){
@@ -94,6 +94,7 @@ function card(t,why){
   else c.append(el("div",{class:"muted"},"We don't have a plain-language summary for this trial yet. This is the registry's own text."),el("div",{style:"line-height:1.5"},t.summary));
   if(t.early)c.append(el("div",{class:"box1 early"},"This is an early-stage study. It is not designed to prove the treatment works."));
   for(const m of matches(t))c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: you answered yes to "+m.q.short+". "),"The trial's exclusion list says: “"+m.line+"”"));
+  if(t.needs&&P.health.planned==="No")c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: this study is for people who need prostate surgery. "),"Its requirements say: “"+t.needs+"”"));
   const where=near?near.name+" ("+Math.round(near.m)+" mi)":t.sites.length?t.sites[0][0]:"Location not listed";
   c.append(el("div",{class:"muted"},t.status+" · "+(near?"Nearest site: ":"Site: ")+where+" · "+t.sites.length+" site"+(t.sites.length===1?"":"s")));
   const saved=P.saved.includes(t.id);
@@ -121,7 +122,7 @@ function render(){
     else L.append(el("details",{class:"drawer"},el("summary",{},far.length+" more trials farther away"),...far.map(([t,r])=>card(t,r))));
   }
   const d=el("div",{class:"drawer",id:"hidden"},el("button",{style:"border:0;padding:0",onclick:()=>{open=!open;render()}},hidden.length+" trials hidden · "+(open?"Hide list":"Show list")));
-  if(open)for(const[t,r]of hidden)d.append(el("div",{class:"hrow"},el("div",{style:"flex:1 1 300px"},el("b",{},t.title),el("div",{class:"red"},r),criterion(t)&&el("details",{},el("summary",{},"See the criterion"),el("div",{class:"muted"},"The trial's exclusion list says: “"+criterion(t)+"”"))),el("button",{onclick:()=>{unhid[t.id]=true;render()}},"Unhide")));
+  if(open)for(const[t,r]of hidden)d.append(el("div",{class:"hrow"},el("div",{style:"flex:1 1 300px"},el("b",{},t.title),el("div",{class:"red"},r),ruled(t)&&el("details",{},el("summary",{},"See the criterion"),el("div",{class:"muted"},"The trial's "+(ruled(t)[2]==="exclusion"?"exclusion list":"requirements")+" say"+(ruled(t)[2]==="exclusion"?"s":"")+": “"+ruled(t)[0]+"”"))),el("button",{onclick:()=>{unhid[t.id]=true;render()}},"Unhide")));
   L.append(d,
     el("details",{class:"drawer",id:"criteria"},el("summary",{},"Our “Take caution” criteria (still in development)"),el("div",{class:"muted"},"We show it when a study's registry record meets 4 or more of: "+Object.values(DATA.criteria).join("; ")+".")),
     el("div",{class:"muted"},"Where a trial shows “Take caution”, that is based on our analysis against criteria we are still developing. We don't always get it right, and it is not a statement of fact about any study or sponsor. Summaries are written with AI; the registry text is always one click away. This is not medical advice. Registry records pulled "+DATA.pulled+"."));
@@ -137,7 +138,7 @@ function side(){
   $("#side").replaceChildren(
     el("h2",{},"Your profile"),el("div",{class:"muted"},"Saved on this device only. Every answer is optional."),
     el("div",{},el("p",{class:"q"},"About you"),age,el("p",{style:"margin:10px 0 8px;font-size:15px"},"Sex"),chips(P.sex||null,[["MALE","Male"],["FEMALE","Female"],["NA","Prefer not to say"]],v=>P.sex=v)),
-    el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"A “Yes” hides trials that clearly rule it out, and notes others worth checking."),...asked().flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text),chips(P.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>P.health[q.id]=v)])),
+    el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"Your answers hide trials that clearly rule you out, and note others worth checking. The questions that narrow the most come first."),...asked().flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text,q.pct>=10?el("span",{class:"muted"}," Could narrow these by "+q.pct+"%."):null),chips(P.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>P.health[q.id]=v)])),
     el("div",{},el("p",{class:"q"},"Where"),city,el("datalist",{id:"cities"},...Object.keys(DATA.cities).sort().map(c=>el("option",{value:c}))),note,el("div",{style:"height:8px"}),chips(P.radius||null,[[25,"25 mi"],[50,"50 mi"],[100,"100 mi"],[500,"500 mi"]],v=>P.radius=v)),
     el("button",{type:"button",onclick:()=>{P={health:{},saved:[]};unhid={};store();side();render()}},"Clear profile"));
 }

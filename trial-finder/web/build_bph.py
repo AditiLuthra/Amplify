@@ -24,17 +24,20 @@ QUESTIONS = [
      "text": "Have you had surgery or a procedure on your prostate (not counting a biopsy)?",
      "blurb": "Doesn't allow patients who've had prostate surgery before",
      "rx": r"(previous|prior|history of|past|undergone|had)[^\n]{0,70}(prostat\w*[^\n]{0,30}(surg|procedure|resection|intervention|therap|treatment)|\bTURP\b|HoLEP)|(previous|prior|history of)[^\n]{0,20}BPH surgery",
-     "hide": "06865430 07592299 06839768 07654413 07627178 07650968 07663097 07741656 06601179 07722884 07648875 07648888 07890103 07417449 06668142 07638865 06564415 07416227 06565741 07214675 07065682 07973849 05574244 06820606 07020364 06424912"},
+     "hide": "06865430 07592299 06839768 07654413 07627178 07650968 07663097 07741656 06601179 07722884 07648875 07648888 07890103 07417449 06668142 07638865 06564415 07416227 06565741 07214675 07065682 07973849 05574244 06820606 07020364 06424912 07723378"},
+    {"id": "planned", "short": "no prostate surgery scheduled",
+     "text": "Are you scheduled to have prostate surgery or a prostate procedure?",
+     "blurb": "", "rx": r"(?!)", "hide": ""},
     {"id": "nerve", "short": "a nerve condition that affects your bladder",
      "text": "Do you have a nerve condition that affects your bladder, for example from a stroke, Parkinson's or multiple sclerosis?",
      "blurb": "Doesn't allow patients with a nerve condition affecting the bladder",
      "rx": r"neurogenic|neurologic\w* (condition|disease|disorder)|parkinson|multiple sclerosis",
-     "hide": "07283484 07592299 05531240 06839768 07654413 07627178 07650968 07663097 04560907 07741656 06689514 07688447 07722884 07580404 07648875 07648888 06511141 07890103 07583706 07759752 06668142 06867315 06725212 06983444 06769997 04757116 07638865 07603011 07425015 07699718 07694752 07973849 05148156 06817733 06649357 05686525 06820606 07565961 07016620 06312722 04084938 07944963"},
+     "hide": "07283484 07592299 05531240 06839768 07654413 07627178 07650968 07663097 04560907 07741656 06689514 07688447 07722884 07580404 07648875 07648888 06511141 07890103 07583706 07759752 06668142 06867315 06725212 06983444 06769997 04757116 07638865 07603011 07425015 07699718 07694752 07973849 05148156 06817733 06649357 05686525 06820606 07565961 07016620 06312722 04084938 07944963 07723378"},
     {"id": "cancer", "short": "prostate cancer",
      "text": "Have you ever been diagnosed with prostate cancer?",
      "blurb": "Doesn't allow patients who've had prostate cancer",
      "rx": r"prostat\w* (cancer|carcinoma|adenocarcinoma|malignan)|(cancer|carcinoma) of the prostate|prostat\w*,? or (bladder|urothelial) (cancer|malignan)|malignancy including prostate|prostate, bladder or urethral cancer|history of lower urinary tract or pelvic malignancy|suffered from tumor of urinary system",
-     "hide": "07654413 07627178 07663097 07293442 07741656 07638865 07722884 07592299 06062875 04757116 05574244 07016620 03297281 07416227 06820606 07890103 06983444 06867315 06944145 05531240 06689514 07629479 06565741 06668142 07650968 07973849"},
+     "hide": "07654413 07627178 07663097 07293442 07741656 07638865 07722884 07592299 06062875 04757116 05574244 07016620 03297281 07416227 06820606 07890103 06983444 06867315 06944145 05531240 06689514 07629479 06565741 06668142 07650968 07973849 07723378"},
     {"id": "diabetes", "short": "diabetes", "text": "Do you have diabetes?",
      "blurb": "Doesn't allow patients with diabetes",
      "rx": r"diabet(es|ic)", "hide": "06944145 07722884"},
@@ -56,14 +59,56 @@ QUESTIONS = [
 ]
 
 
+# Requirements read on 2026-12-31 (D21). The study needs this, so answering "No" hides it.
+REQUIRES = {
+    ("surgery", "Only for people who've already had prostate surgery"): "07357324 07016620",
+    ("planned", "Only for people already scheduled for prostate surgery"):
+        "07460518 07956884 05719220 06656689 06852859 06865430 07071207 07293442 07377929 07417449 "
+        "07603011 07631286 07632742 07643415 07663097 07789041 07944963 07699718 07242807",
+}
+# For people who need surgery but may not have a date: answering "No" only adds a note.
+NEEDS = ("03297281 04560907 05169892 05201131 06224218 06565741 06668142 06983444 07020364 07159165 "
+         "07565961 07688447 07741656 07890103 07728071 07629479 06649357 05574244")
+SURGERY_RX = r"surg|HoLEP|TURP|enucleat|resection|aquablation|rez[uū]m|minimally[- ]invasive|prostatectomy|vaporization|candidate"
+
+
+def inclusion_line(text):
+    head = re.split(r"(?i)(?:non-inclusion|exclusion) criteria", text, maxsplit=1)[0]
+    for x in head.split("\n"):
+        x = re.sub(r"^[\s*\\\-\d.)]+", "", x).strip()
+        if re.search(SURGERY_RX, x, re.I) and not x.endswith(":") and not re.match(r"(?i)inclusion", x):
+            return x.replace("\\", "")
+    return None
+
+
 def exclusion_line(text, rx):
-    parts = re.split(r"(?i)exclusion criteria", text, maxsplit=1)
+    parts = re.split(r"(?i)(?:non-inclusion|exclusion) criteria", text, maxsplit=1)
     lines = [x for x in (parts[1].split("\n") if len(parts) > 1 else [])
              if re.search(rx, x.strip(), re.I) and not x.rstrip().endswith(":")]
     if not lines:
         return None
     line = next((x for x in lines if "except" not in x.lower()), lines[0])
     return re.sub(r"^[\s*\-\d.)]+", "", line.replace("\\", "")).strip()
+
+
+def hide_rules(nct, text):
+    out = {}
+    for q in QUESTIONS:
+        if nct[3:] in q["hide"].split():
+            line = exclusion_line(text, q["rx"])
+            assert line, (nct, q["id"])
+            out.setdefault(q["id"], {})["Yes"] = [line, q["blurb"], "exclusion"]
+    for (qid, blurb), ids in REQUIRES.items():
+        if nct[3:] in ids.split():
+            line = inclusion_line(text)
+            assert line, (nct, qid)
+            out.setdefault(qid, {})["No"] = [line, blurb, "requirements"]
+    return out
+
+
+def impact(qid, trials):
+    """Share of trials the most useful answer to a question would hide."""
+    return max(sum(a in t["hide"].get(qid, {}) for t in trials) for a in ("Yes", "No")) / len(trials)
 
 
 def main():
@@ -118,22 +163,24 @@ def main():
             "sex": elig.get("sex"),
             "cancer": bool(re.search(r"cancer|carcinoma", " ".join(p.get("conditionsModule", {}).get("conditions", [])) + " " + ident["briefTitle"], re.I)),
             "check": {q["id"]: line for q in QUESTIONS if (line := exclusion_line(elig.get("eligibilityCriteria", ""), q["rx"]))},
-            "clear": [q["id"] for q in QUESTIONS if nct[3:] in q["hide"].split()],
+            "hide": hide_rules(nct, elig.get("eligibilityCriteria", "")),
+            "needs": inclusion_line(elig.get("eligibilityCriteria", "")) if nct[3:] in NEEDS.split() else None,
             "sites": sites,
             "email": emails[0] if emails else None,
             "caution": [CRITERIA[k] for k, v in over["criteria"].items() if v is True] if over["status"] == "flagged" else None,
         })
     trials.sort(key=lambda t: (-t["rank"], t["id"]))
+    # most narrowing question first, computed from this condition's own trials
+    ranked = sorted(QUESTIONS, key=lambda q: -impact(q["id"], trials))
     data = {"trials": trials, "cities": cities, "criteria": CRITERIA, "pulled": "2026-12-30",
-            "questions": [{k: q[k] for k in ("id", "short", "text", "blurb", "only") if k in q} for q in QUESTIONS]}
+            "questions": [{**{k: q[k] for k in ("id", "short", "text", "only") if k in q},
+                           "pct": round(100 * impact(q["id"], trials))} for q in ranked]}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     html = (ROOT / "web/bph_template.html").read_text().replace("/*DATA*/null", blob)
     (ROOT / "web/bph.html").write_text(html)
     print(len(trials), "trials;", sum(t["ai"] for t in trials), "AI cards;",
-          sum(bool(t["caution"]) for t in trials), "caution;", sum(t["cancer"] for t in trials), "cancer;",
-          {q["id"]: (sum(q["id"] in t["clear"] for t in trials), sum(q["id"] in t["check"] for t in trials)) for q in QUESTIONS}, len(html) // 1024, "KB")
-    for t in trials:
-        assert all(k in t["check"] for k in t["clear"]), (t["id"], t["clear"], list(t["check"]))
+          sum(bool(t["caution"]) for t in trials), "caution;", len(html) // 1024, "KB")
+    print("narrowing:", ", ".join(f'{q["id"]} {q["pct"]}%' for q in data["questions"]))
 
 
 if __name__ == "__main__":

@@ -374,3 +374,8 @@ Owner's idea: once someone shortlists trials, a **paid feature** where AI or a p
 - If the person's doctor chooses the treatment as normal care and the study only watches or measures, the category is **Observational study**, even if the registry calls it interventional. The card also shows "Observational" in place of a phase.
 - The automatic check for an interventional record labelled Observational now flags for review and no longer holds the card back.
 - Seven BPH cards were relabelled by hand on this rule (NCT06001619, NCT06656689, NCT07538622, NCT07723378, NCT07255508, NCT05768776, NCT07377929). Left unchanged pending review: NCT05719220, NCT07016620.
+
+## D21 — Ask about surgery, and put the questions that narrow most first (decided 2026-12-31)
+
+- Profile asks both "have you had prostate surgery" and "are you scheduled for it". A trial that **requires** either is hidden on a clear "No" (this extends D17 from exclusions to requirements). "Needs surgery" or "candidate" wording only adds a "Worth checking" note.
+- Questions are ordered by the share of the condition's trials that an answer would hide, computed at build time, and show it as a percentage (D16).
