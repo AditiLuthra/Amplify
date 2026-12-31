@@ -108,9 +108,10 @@ function card(t,why){
 
 function render(){
   const shown=[],hidden=[];
-  for(const t of DATA.trials){const r=hideReason(t);if(r&&!unhid[t.id])hidden.push([t,r]);else shown.push([t,r])}
+  const order=(a,b)=>b.rank-a.rank||(a.status!=="Recruiting")-(b.status!=="Recruiting")||matches(a).length-matches(b).length||a.id.localeCompare(b.id);
+  for(const t of [...DATA.trials].sort(order)){const r=hideReason(t);if(r&&!unhid[t.id])hidden.push([t,r]);else shown.push([t,r])}
   let near=shown,far=[];
-  if(P.city&&P.radius){near=shown.filter(([t])=>{const n=nearest(t);return n&&n.m<=P.radius});far=shown.filter(x=>!near.includes(x)).sort((a,b)=>(nearest(a[0])?.m??1e9)-(nearest(b[0])?.m??1e9))}
+  if(P.city&&P.radius){near=shown.filter(([t])=>{const n=nearest(t);return n&&n.m<=P.radius});far=shown.filter(x=>!near.includes(x))}
   const L=$("#list");L.replaceChildren(
     el("div",{class:"row",style:"justify-content:space-between"},el("h2",{},near.length+" trials"+(P.city&&P.radius?" within "+P.radius+" miles":""),el("span",{class:"muted"},"  Later-stage first")),el("a",{href:"#hidden",class:"muted",onclick:()=>{open=true;render()}},hidden.length+" hidden · Show")),
     el("div",{class:"muted"},"Open to join now or by invitation. We don't tell you whether you qualify; only the study team can."));

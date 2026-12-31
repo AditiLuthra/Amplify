@@ -109,7 +109,8 @@ def main():
             "phase": label,
             "phaseTip": "Researchers watch and record; they do not assign a treatment." if observational
                         else ph.get("explanation", "The registry does not list a phase."),
-            "rank": {"PHASE4": 4, "PHASE3": 3, "PHASE2": 2, "PHASE1": 1, "EARLY_PHASE1": 1}.get(resolved, 0),
+            # D13: Phase 3 and 4 first; Phase 2 and no-phase share the middle; Phase 1 last
+            "rank": {"PHASE4": 3, "PHASE3": 3, "PHASE1": 1, "EARLY_PHASE1": 1}.get(resolved, 2),
             "early": resolved in ("PHASE1", "EARLY_PHASE1"),
             "min": tt.parse_age_to_years(elig.get("minimumAge")), "minText": (elig.get("minimumAge") or "").lower().replace(" years", ""),
             "max": tt.parse_age_to_years(elig.get("maximumAge")), "maxText": (elig.get("maximumAge") or "").lower().replace(" years", ""),
