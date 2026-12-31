@@ -72,6 +72,8 @@ const el=(tag,attrs={},...kids)=>{const e=document.createElement(tag);for(const[
 const BPH=/(enlarged?|big|swollen)\s+prostate|prostate\s+(enlargement|is enlarged)|\bbph\b|benign prostat/i;
 const KEY="ctp-profile";
 let P={},unhid={},open=false;
+const picked=new Set();
+const catOf=t=>(t.category||"Not yet sorted").split(" - ")[0];
 try{P=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 P.health=P.health||{};P.saved=P.saved||[];
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(P.keep?P:{saved:P.saved}))}catch(e){}};
@@ -111,11 +113,18 @@ function render(){
   const shown=[],hidden=[];
   const order=(a,b)=>b.rank-a.rank||(a.status!=="Recruiting")-(b.status!=="Recruiting")||matches(a).length-matches(b).length||a.id.localeCompare(b.id);
   for(const t of [...DATA.trials].sort(order)){const r=hideReason(t);if(r&&!unhid[t.id])hidden.push([t,r]);else shown.push([t,r])}
+  // category filter: counts reflect the profile, so a chip never promises hidden trials
+  const counts={};for(const[t]of shown)counts[catOf(t)]=(counts[catOf(t)]||0)+1;
+  for(const c of picked)counts[c]=counts[c]||0;
+  const filter=el("div",{class:"row",id:"cats",role:"group","aria-label":"Filter by category"},
+    ...Object.keys(counts).sort((a,b)=>counts[b]-counts[a]).map(c=>el("button",{class:"chip",type:"button","aria-pressed":picked.has(c),onclick:()=>{picked.has(c)?picked.delete(c):picked.add(c);render()}},c+" ("+counts[c]+")")),
+    picked.size?el("button",{class:"chip",type:"button",onclick:()=>{picked.clear();render()}},"Show all"):null);
+  if(picked.size)shown.splice(0,shown.length,...shown.filter(([t])=>picked.has(catOf(t))));
   let near=shown,far=[];
   if(P.city&&P.radius){near=shown.filter(([t])=>{const n=nearest(t);return n&&n.m<=P.radius});far=shown.filter(x=>!near.includes(x))}
   const L=$("#list");L.replaceChildren(
     el("div",{class:"row",style:"justify-content:space-between"},el("h2",{},near.length+" trials"+(P.city&&P.radius?" within "+P.radius+" miles":""),el("span",{class:"muted"},"  Later-stage first")),el("a",{href:"#hidden",class:"muted",onclick:()=>{open=true;render()}},hidden.length+" hidden · Show")),
-    el("div",{class:"muted"},"Open to join now or by invitation. We don't tell you whether you qualify; only the study team can."));
+    el("div",{class:"muted"},"Open to join now or by invitation. We don't tell you whether you qualify; only the study team can."),filter);
   for(const[t,r]of near)L.append(card(t,r));
   if(far.length){
     if(near.length<=3){L.append(el("h2",{},"Outside your area"));for(const[t,r]of far.slice(0,10))L.append(card(t,r))}
