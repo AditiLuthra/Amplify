@@ -74,7 +74,7 @@ const KEY="ctp-profile";
 let P={},unhid={},open=false;
 try{P=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 P.health=P.health||{};P.saved=P.saved||[];
-const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(P.keep?P:{saved:P.saved}))}catch(e){}};
 const miles=(a,b,c,d)=>{const r=x=>x*Math.PI/180;const h=Math.sin(r(c-a)/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(r(d-b)/2)**2;return 7918*Math.asin(Math.sqrt(h))};
 const nearest=t=>{const c=DATA.cities[P.city];if(!c)return null;let best=null;for(const s of t.sites){if(s[1]===null)continue;const m=miles(c[0],c[1],s[1],s[2]);if(!best||m<best.m)best={m,name:s[0]}}return best};
 const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if((P.sex==="MALE"||P.sex==="FEMALE")&&t.sex&&t.sex!=="ALL"&&t.sex!==P.sex)return t.sex==="MALE"?"Only for men":"Only for women";if(t.cancer&&P.health.cancer==="No")return"Also about prostate cancer";const h=ruled(t);return h?h[1]:null};
@@ -136,10 +136,12 @@ function side(){
   const note=el("div",{class:"muted"},P.city&&!DATA.cities[P.city]?"Pick a city from the list. It only has cities with a study site.":"");
   city.onchange=()=>{P.city=city.value;if(P.city&&!P.radius)P.radius=50;store();side();render()};
   $("#side").replaceChildren(
-    el("h2",{},"Your profile"),el("div",{class:"muted"},"Saved on this device only. Every answer is optional."),
+    el("h2",{},"Your profile"),el("div",{class:"muted"},"Every answer is optional and changes the results right away."),
     el("div",{},el("p",{class:"q"},"About you"),age,el("p",{style:"margin:10px 0 8px;font-size:15px"},"Sex"),chips(P.sex||null,[["MALE","Male"],["FEMALE","Female"],["NA","Prefer not to say"]],v=>P.sex=v)),
     el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"Your answers hide trials that clearly rule you out, and note others worth checking. The questions that narrow the most come first."),...asked().flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text,q.pct>=10?el("span",{class:"muted"}," Could narrow these by "+q.pct+"%."):null),chips(P.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>P.health[q.id]=v)])),
     el("div",{},el("p",{class:"q"},"Where"),city,el("datalist",{id:"cities"},...Object.keys(DATA.cities).sort().map(c=>el("option",{value:c}))),note,el("div",{style:"height:8px"}),chips(P.radius||null,[[25,"25 mi"],[50,"50 mi"],[100,"100 mi"],[500,"500 mi"]],v=>P.radius=v)),
+    el("button",{type:"button",class:"solid",onclick:()=>{P.keep=true;store();side()}},P.keep?"Profile saved ✓":"Save profile"),
+    el("div",{class:"muted",role:"status"},P.keep?"Saved on this device only. Later changes are saved too.":"Not saved yet. Your answers are forgotten when you close the page."),
     el("button",{type:"button",onclick:()=>{P={health:{},saved:[]};unhid={};store();side();render()}},"Clear profile"));
 }
 
