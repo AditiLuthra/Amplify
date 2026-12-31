@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>amplify: enlarged prostate trials</title>
+<title>Clinical Trial Project: enlarged prostate trials</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
@@ -20,6 +20,8 @@ header{display:flex;flex-wrap:wrap;gap:20px;align-items:center;max-width:1280px;
 .bar input{flex:1;border:0;outline:0;font-size:18px;min-width:0;background:transparent}
 #home{max-width:640px;margin:18vh auto 0;padding:20px;text-align:center;display:flex;flex-direction:column;gap:18px}
 #home h1{font-size:40px}
+#home .bar{flex:none}
+#home .bar button{white-space:nowrap}
 .muted{color:#5E5870;font-size:14px;line-height:1.45}
 main{display:flex;flex-wrap:wrap;gap:28px;max-width:1280px;margin:0 auto;padding:4px 20px 60px;align-items:flex-start}
 #list{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:18px}
@@ -48,13 +50,13 @@ a.btn{display:inline-block;border-radius:999px;background:#231F2E;color:#fff;pad
 </head>
 <body>
 <div id="home">
-  <h1>amplify</h1>
+  <h1>Clinical Trial Project</h1>
   <div class="muted">Search clinical trials in plain language.</div>
   <form class="bar" data-search><input aria-label="Condition" placeholder="Type a condition" autofocus><button class="solid">Search</button></form>
   <div class="muted" id="homemsg">This test version only covers enlarged prostate (BPH).</div>
 </div>
 <div id="results" hidden>
-  <header><div class="disp" style="font-weight:700;font-size:26px">amplify</div>
+  <header><div class="disp" style="font-weight:700;font-size:22px">Clinical Trial Project</div>
     <form class="bar" data-search><input aria-label="Condition"><button class="solid">Search</button></form></header>
   <main>
     <button type="button" id="toggle" aria-controls="side">Your profile: questions and location</button>
@@ -68,7 +70,7 @@ const DATA={"trials": [{"id": "NCT06001619", "ai": true, "title": "Prostate medi
 const $=s=>document.querySelector(s);
 const el=(tag,attrs={},...kids)=>{const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k.startsWith("on"))e[k]=v;else e.setAttribute(k,v)}e.append(...kids.filter(k=>k!==null&&k!==false&&k!==undefined));return e};
 const BPH=/(enlarged?|big|swollen)\s+prostate|prostate\s+(enlargement|is enlarged)|\bbph\b|benign prostat/i;
-const KEY="amplify-profile";
+const KEY="ctp-profile";
 let P={},unhid={},open=false;
 try{P=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 P.health=P.health||{};P.saved=P.saved||[];
