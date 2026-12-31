@@ -57,7 +57,7 @@ a.btn{display:inline-block;border-radius:999px;background:#231F2E;color:#fff;pad
   <header><div class="disp" style="font-weight:700;font-size:26px">amplify</div>
     <form class="bar" data-search><input aria-label="Condition"><button class="solid">Search</button></form></header>
   <main>
-    <button type="button" id="toggle" aria-controls="side">Answer 2 questions and set your location</button>
+    <button type="button" id="toggle" aria-controls="side">Your profile: questions and location</button>
     <div id="list"></div>
     <aside id="side"></aside>
   </main>
@@ -75,8 +75,10 @@ P.health=P.health||{};P.saved=P.saved||[];
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
 const miles=(a,b,c,d)=>{const r=x=>x*Math.PI/180;const h=Math.sin(r(c-a)/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(r(d-b)/2)**2;return 7918*Math.asin(Math.sqrt(h))};
 const nearest=t=>{const c=DATA.cities[P.city];if(!c)return null;let best=null;for(const s of t.sites){if(s[1]===null)continue;const m=miles(c[0],c[1],s[1],s[2]);if(!best||m<best.m)best={m,name:s[0]}}return best};
-const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if(t.sex==="FEMALE")return"Only for women";if(t.cancer)return"Also about prostate cancer";return null};
-const matches=t=>DATA.questions.filter(q=>P.health[q.id]==="Yes"&&t.check[q.id]).map(q=>({q,line:t.check[q.id]}));
+const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if((P.sex==="MALE"||P.sex==="FEMALE")&&t.sex&&t.sex!=="ALL"&&t.sex!==P.sex)return t.sex==="MALE"?"Only for men":"Only for women";if(t.cancer&&P.health.cancer==="No")return"Also about prostate cancer";const q=asked().find(q=>P.health[q.id]==="Yes"&&t.clear.includes(q.id));return q?q.blurb:null};
+const asked=()=>DATA.questions.filter(q=>!q.only||P.sex===q.only);
+const criterion=t=>{const q=asked().find(q=>P.health[q.id]==="Yes"&&t.clear.includes(q.id));return q?t.check[q.id]:null};
+const matches=t=>asked().filter(q=>P.health[q.id]==="Yes"&&t.check[q.id]).map(q=>({q,line:t.check[q.id]}));
 
 function card(t,why){
   const near=nearest(t);
@@ -116,7 +118,7 @@ function render(){
     else L.append(el("details",{class:"drawer"},el("summary",{},far.length+" more trials farther away"),...far.map(([t,r])=>card(t,r))));
   }
   const d=el("div",{class:"drawer",id:"hidden"},el("button",{style:"border:0;padding:0",onclick:()=>{open=!open;render()}},hidden.length+" trials hidden · "+(open?"Hide list":"Show list")));
-  if(open)for(const[t,r]of hidden)d.append(el("div",{class:"hrow"},el("div",{style:"flex:1 1 300px"},el("b",{},t.title),el("div",{class:"red"},r)),el("button",{onclick:()=>{unhid[t.id]=true;render()}},"Unhide")));
+  if(open)for(const[t,r]of hidden)d.append(el("div",{class:"hrow"},el("div",{style:"flex:1 1 300px"},el("b",{},t.title),el("div",{class:"red"},r),criterion(t)&&el("details",{},el("summary",{},"See the criterion"),el("div",{class:"muted"},"The trial's exclusion list says: “"+criterion(t)+"”"))),el("button",{onclick:()=>{unhid[t.id]=true;render()}},"Unhide")));
   L.append(d,
     el("details",{class:"drawer",id:"criteria"},el("summary",{},"Our “Take caution” criteria (still in development)"),el("div",{class:"muted"},"We show it when a study's registry record meets 4 or more of: "+Object.values(DATA.criteria).join("; ")+".")),
     el("div",{class:"muted"},"Where a trial shows “Take caution”, that is based on our analysis against criteria we are still developing. We don't always get it right, and it is not a statement of fact about any study or sponsor. Summaries are written with AI; the registry text is always one click away. This is not medical advice. Registry records pulled "+DATA.pulled+"."));
@@ -131,8 +133,8 @@ function side(){
   city.onchange=()=>{P.city=city.value;if(P.city&&!P.radius)P.radius=50;store();side();render()};
   $("#side").replaceChildren(
     el("h2",{},"Your profile"),el("div",{class:"muted"},"Saved on this device only. Every answer is optional."),
-    el("div",{},el("p",{class:"q"},"Two quick questions"),...DATA.questions.flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text),chips(P.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>P.health[q.id]=v)])),
-    el("div",{},el("p",{class:"q"},"About you"),age),
+    el("div",{},el("p",{class:"q"},"About you"),age,el("p",{style:"margin:10px 0 8px;font-size:15px"},"Sex"),chips(P.sex||null,[["MALE","Male"],["FEMALE","Female"],["NA","Prefer not to say"]],v=>P.sex=v)),
+    el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"A “Yes” hides trials that clearly rule it out, and notes others worth checking."),...asked().flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text),chips(P.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>P.health[q.id]=v)])),
     el("div",{},el("p",{class:"q"},"Where"),city,el("datalist",{id:"cities"},...Object.keys(DATA.cities).sort().map(c=>el("option",{value:c}))),note,el("div",{style:"height:8px"}),chips(P.radius||null,[[25,"25 mi"],[50,"50 mi"],[100,"100 mi"],[500,"500 mi"]],v=>P.radius=v)),
     el("button",{type:"button",onclick:()=>{P={health:{},saved:[]};unhid={};store();side();render()}},"Clear profile"));
 }

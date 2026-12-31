@@ -16,23 +16,54 @@ CRITERIA = {
     "unapproved_device": "it uses a device that is not approved",
     "participant_pays": "the record indicates participants may pay",
 }
-# Owner to confirm: the two follow-up questions, picked from common exclusion topics.
+# Profile health questions. "hide" lists trials whose exclusion line was read on
+# 2026-12-31 and has no qualifier (D17: hide clear matches only). Every other
+# matching line only shows "Worth checking". Re-read these if the data is refreshed.
 QUESTIONS = [
     {"id": "surgery", "short": "earlier prostate surgery or procedure",
-     "text": "Have you had surgery or a procedure on your prostate before?",
-     "rx": r"(previous|prior|history of|past)[^\n]{0,60}(prostat\w*[^\n]{0,30}(surg|procedure|resection|intervention)|\bTURP\b|HoLEP)"},
-    {"id": "nerve", "short": "a condition that affects bladder nerves",
-     "text": "Has a doctor told you a condition affects your bladder nerves, such as a stroke, Parkinson's or multiple sclerosis?",
-     "rx": r"neurogenic|parkinson|multiple sclerosis|\bstroke\b|spinal cord"},
+     "text": "Have you had surgery or a procedure on your prostate (not counting a biopsy)?",
+     "blurb": "Doesn't allow patients who've had prostate surgery before",
+     "rx": r"(previous|prior|history of|past|undergone|had)[^\n]{0,70}(prostat\w*[^\n]{0,30}(surg|procedure|resection|intervention|therap|treatment)|\bTURP\b|HoLEP)|(previous|prior|history of)[^\n]{0,20}BPH surgery",
+     "hide": "06865430 07592299 06839768 07654413 07627178 07650968 07663097 07741656 06601179 07722884 07648875 07648888 07890103 07417449 06668142 07638865 06564415 07416227 06565741 07214675 07065682 07973849 05574244 06820606 07020364 06424912"},
+    {"id": "nerve", "short": "a nerve condition that affects your bladder",
+     "text": "Do you have a nerve condition that affects your bladder, for example from a stroke, Parkinson's or multiple sclerosis?",
+     "blurb": "Doesn't allow patients with a nerve condition affecting the bladder",
+     "rx": r"neurogenic|neurologic\w* (condition|disease|disorder)|parkinson|multiple sclerosis",
+     "hide": "07283484 07592299 05531240 06839768 07654413 07627178 07650968 07663097 04560907 07741656 06689514 07688447 07722884 07580404 07648875 07648888 06511141 07890103 07583706 07759752 06668142 06867315 06725212 06983444 06769997 04757116 07638865 07603011 07425015 07699718 07694752 07973849 05148156 06817733 06649357 05686525 06820606 07565961 07016620 06312722 04084938 07944963"},
+    {"id": "cancer", "short": "prostate cancer",
+     "text": "Have you ever been diagnosed with prostate cancer?",
+     "blurb": "Doesn't allow patients who've had prostate cancer",
+     "rx": r"prostat\w* (cancer|carcinoma|adenocarcinoma|malignan)|(cancer|carcinoma) of the prostate|prostat\w*,? or (bladder|urothelial) (cancer|malignan)|malignancy including prostate|prostate, bladder or urethral cancer|history of lower urinary tract or pelvic malignancy|suffered from tumor of urinary system",
+     "hide": "07654413 07627178 07663097 07293442 07741656 07638865 07722884 07592299 06062875 04757116 05574244 07016620 03297281 07416227 06820606 07890103 06983444 06867315 06944145 05531240 06689514 07629479 06565741 06668142 07650968 07973849"},
+    {"id": "diabetes", "short": "diabetes", "text": "Do you have diabetes?",
+     "blurb": "Doesn't allow patients with diabetes",
+     "rx": r"diabet(es|ic)", "hide": "06944145 07722884"},
+    {"id": "heart", "short": "heart disease", "text": "Has a doctor told you that you have heart disease?",
+     "blurb": "Doesn't allow patients with heart problems",
+     "rx": r"cardiac|heart (disease|failure|attack|problem)|myocardial|angina|cardiovascular|arrhythmi|coronary", "hide": "06161506"},
+    {"id": "thinners", "short": "taking a blood thinner", "text": "Do you take a blood thinner?",
+     "blurb": "Doesn't allow patients on blood thinners",
+     "rx": r"anticoagul|antiplatelet|anti-platelet|blood[- ]thin|warfarin|clopidogrel", "hide": "07632742 06424912"},
+    {"id": "kidney", "short": "kidney disease", "text": "Do you have kidney disease?",
+     "blurb": "Doesn't allow patients with kidney disease",
+     "rx": r"renal (insufficiency|failure|impairment|disease|dysfunction)|kidney (disease|failure|insufficiency|dysfunction)|^renal:|dialysis", "hide": ""},
+    {"id": "mental", "short": "a mental health or memory condition", "text": "Do you have a mental health or memory condition?",
+     "blurb": "Doesn't allow patients with a mental health condition",
+     "rx": r"psychiatr|mental|schizophren|dementia|cognitive", "hide": ""},
+    {"id": "pregnant", "short": "pregnancy or breastfeeding", "text": "Are you pregnant or breastfeeding?",
+     "blurb": "Doesn't allow pregnant patients", "only": "FEMALE",
+     "rx": r"pregnan", "hide": "07425015"},
 ]
 
 
 def exclusion_line(text, rx):
     parts = re.split(r"(?i)exclusion criteria", text, maxsplit=1)
-    for line in (parts[1].split("\n") if len(parts) > 1 else []):
-        if re.search(rx, line, re.I):
-            return re.sub(r"^[\s*\-\d.)]+", "", line.replace("\\", "")).strip()
-    return None
+    lines = [x for x in (parts[1].split("\n") if len(parts) > 1 else [])
+             if re.search(rx, x.strip(), re.I) and not x.rstrip().endswith(":")]
+    if not lines:
+        return None
+    line = next((x for x in lines if "except" not in x.lower()), lines[0])
+    return re.sub(r"^[\s*\-\d.)]+", "", line.replace("\\", "")).strip()
 
 
 def main():
@@ -85,19 +116,22 @@ def main():
             "sex": elig.get("sex"),
             "cancer": bool(re.search(r"cancer|carcinoma", " ".join(p.get("conditionsModule", {}).get("conditions", [])) + " " + ident["briefTitle"], re.I)),
             "check": {q["id"]: line for q in QUESTIONS if (line := exclusion_line(elig.get("eligibilityCriteria", ""), q["rx"]))},
+            "clear": [q["id"] for q in QUESTIONS if nct[3:] in q["hide"].split()],
             "sites": sites,
             "email": emails[0] if emails else None,
             "caution": [CRITERIA[k] for k, v in over["criteria"].items() if v is True] if over["status"] == "flagged" else None,
         })
     trials.sort(key=lambda t: (-t["rank"], t["id"]))
     data = {"trials": trials, "cities": cities, "criteria": CRITERIA, "pulled": "2026-12-30",
-            "questions": [{k: q[k] for k in ("id", "short", "text")} for q in QUESTIONS]}
+            "questions": [{k: q[k] for k in ("id", "short", "text", "blurb", "only") if k in q} for q in QUESTIONS]}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     html = (ROOT / "web/bph_template.html").read_text().replace("/*DATA*/null", blob)
     (ROOT / "web/bph.html").write_text(html)
     print(len(trials), "trials;", sum(t["ai"] for t in trials), "AI cards;",
           sum(bool(t["caution"]) for t in trials), "caution;", sum(t["cancer"] for t in trials), "cancer;",
-          {q["id"]: sum(q["id"] in t["check"] for t in trials) for q in QUESTIONS}, len(html) // 1024, "KB")
+          {q["id"]: (sum(q["id"] in t["clear"] for t in trials), sum(q["id"] in t["check"] for t in trials)) for q in QUESTIONS}, len(html) // 1024, "KB")
+    for t in trials:
+        assert all(k in t["check"] for k in t["clear"]), (t["id"], t["clear"], list(t["check"]))
 
 
 if __name__ == "__main__":
