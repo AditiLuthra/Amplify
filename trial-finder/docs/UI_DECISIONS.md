@@ -368,3 +368,9 @@ Owner's idea: once someone shortlists trials, a **paid feature** where AI or a p
 - **A dye used to help the surgeon see is Procedure,** for now. Owner note: it is almost better blank; revisit if a card may have no category.
 - **Procedure is the catch-all** when nothing else fits and the patient is not taking a medicine.
 - **The AI check only flags category disagreements.** It never changes a category; a person decides. A rewrite keeps the first draft's category unless that category broke a structural rule.
+
+## D20 — Normal care that a study only watches is an Observational study (decided 2026-12-31)
+
+- If the person's doctor chooses the treatment as normal care and the study only watches or measures, the category is **Observational study**, even if the registry calls it interventional. The card also shows "Observational" in place of a phase.
+- The automatic check for an interventional record labelled Observational now flags for review and no longer holds the card back.
+- Seven BPH cards were relabelled by hand on this rule (NCT06001619, NCT06656689, NCT07538622, NCT07723378, NCT07255508, NCT05768776, NCT07377929). Left unchanged pending review: NCT05719220, NCT07016620.

@@ -1972,12 +1972,12 @@
   "built_at": "2026-12-30T17:25:08+00:00",
   "card": {
    "primary_objective": "The main aim is to find out whether using MOSES 2.0 technology during holmium laser prostate surgery (HoLEP) improves the chance of going home the same day, compared with surgery done without it. This is an observational study that compares outcomes between two groups and does not assign a treatment.",
-   "category": "Device",
+   "category": "Observational study",
    "subcategory": null,
    "short_title": "Holmium laser enucleation of the prostate (HoLEP) with MOSES 2.0 technology for enlarged prostate",
    "goal": "Investigate whether using MOSES 2.0 technology affects the chance of same-day discharge after HoLEP surgery for enlarged prostate.",
    "description": "Men with an enlarged prostate who are already scheduled for this laser surgery, which removes prostate tissue that blocks urine flow, may take part. The study compares surgeries done with MOSES 2.0 technology, which is described as improving control of bleeding, with earlier surgeries done without it. Researchers will record whether patients go home the same day, how long they stay in hospital, and details of the operation such as surgery time, laser use and energy used.",
-   "category_label": "Device",
+   "category_label": "Observational study",
    "subcategory_off_list": false
   },
   "generated_by_ai": true,
@@ -2087,7 +2087,11 @@
    "cost_usd": 0.002171,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_override": {
+    "rule": "D20",
+    "was": "Device"
+   }
   }
  },
  "NCT05155891": {
@@ -13014,12 +13018,12 @@
   "built_at": "2026-12-30T17:26:48+00:00",
   "card": {
    "primary_objective": "The main aim is to learn how well and how safely Rezum water vapor thermal therapy works in men with an enlarged prostate, by following patients who are scheduled to receive it. This is an observational study, so researchers measure outcomes but do not assign or change the treatment.",
-   "category": "Surgery",
+   "category": "Observational study",
    "subcategory": null,
    "short_title": "Water vapor thermal therapy (Rezum) for enlarged prostate in men aged 50 and older",
    "goal": "Evaluate how well and how safely water vapor thermal therapy (Rezum) works for men with an enlarged prostate.",
    "description": "Men aged 50 or older who are already scheduled for Rezum, a treatment that injects steam into the prostate to reduce its size, can take part in this observational study. The procedure is done as day surgery under anesthesia, with a thin lighted tube (cystoscope) used to guide the needle, and researchers will follow participants for at least three months afterwards. Researchers will measure urine flow, symptom scores, and side effects to learn whether the treatment is effective and safe.",
-   "category_label": "Surgery",
+   "category_label": "Observational study",
    "subcategory_off_list": false
   },
   "generated_by_ai": true,
@@ -13129,7 +13133,11 @@
    "cost_usd": 0.00214,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_override": {
+    "rule": "D20",
+    "was": "Surgery"
+   }
   }
  },
  "NCT06001619": {
@@ -13148,12 +13156,12 @@
   "built_at": "2026-12-30T17:26:48+00:00",
   "card": {
    "primary_objective": "The main aim is to find out how prostate hormone medicines (5-alpha-reductase inhibitors for enlarged prostate, and degarelix for prostate cancer) affect the bacteria living in the gut. This is a non-randomized study in which participants receive medicines their clinician has decided to start, and samples are taken before and after treatment.",
-   "category": "Medicine",
-   "subcategory": "Hormone therapy",
+   "category": "Observational study",
+   "subcategory": null,
    "short_title": "Prostate medicines and gut bacteria in men with enlarged prostate or prostate cancer",
    "goal": "Understand how prostate medicines affect gut bacteria in men with enlarged prostate or prostate cancer.",
    "description": "Men whose clinician has decided to start one of these prostate medicines will give samples of gut bacteria and related substances before starting treatment and again after about 2 months. Blood tests for PSA (a prostate marker) are also taken during follow-up, and men with enlarged prostate will have their prostate size measured by ultrasound. Researchers want to learn whether the medicines change the gut bacteria and whether those bacteria may relate to how patients respond to treatment.",
-   "category_label": "Medicine - Hormone therapy",
+   "category_label": "Observational study",
    "subcategory_off_list": false
   },
   "generated_by_ai": true,
@@ -13251,7 +13259,11 @@
    "cost_usd": 0.001808,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_override": {
+    "rule": "D20",
+    "was": "Medicine - Hormone therapy"
+   }
   }
  },
  "NCT04391114": {
@@ -17245,12 +17257,12 @@
   "built_at": "2026-12-30T17:28:28+00:00",
   "card": {
    "primary_objective": "This observational study is mainly measuring how well prostate artery embolization using the SQUIDPERI liquid embolic agent works in people starting this procedure for the first time, tracking urinary symptoms and quality of life over time. The main question is its clinical success at 3 months, and no treatment is assigned by the study.",
-   "category": "Device",
+   "category": "Observational study",
    "subcategory": null,
    "short_title": "Prostate artery embolization with the SQUIDPERI liquid agent for urinary symptoms of enlarged prostate",
    "goal": "Evaluate whether prostate artery embolization with SQUIDPERI improves urinary symptoms in people with an enlarged prostate.",
    "description": "People who are already scheduled to have prostate artery embolization as part of routine care can take part in this observational study, which follows them after the procedure. The procedure blocks blood flow to the prostate and uses SQUIDPERI, a liquid embolic agent (a liquid that blocks blood vessels). Researchers will track urinary symptoms using the International Prostate Symptom Score (IPSS) questionnaire and a related quality of life question, from before treatment to 12 months afterwards.",
-   "category_label": "Device",
+   "category_label": "Observational study",
    "subcategory_off_list": false
   },
   "generated_by_ai": true,
@@ -17348,7 +17360,11 @@
    "cost_usd": 0.001879,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_override": {
+    "rule": "D20",
+    "was": "Device"
+   }
   }
  },
  "NCT07973849": {
@@ -18961,12 +18977,12 @@
   "built_at": "2026-12-30T17:28:28+00:00",
   "card": {
    "primary_objective": "The researchers are mainly looking at real-world results of Rezūm water vapor therapy in men treated in Russia, to find which factors are linked to treatment failure and to develop combined criteria for defining success. This is a single-group registry study with no comparison group.",
-   "category": "Surgery",
+   "category": "Observational study",
    "subcategory": null,
    "short_title": "Steam treatment for urinary symptoms from an enlarged prostate in Russia",
    "goal": "Identify factors linked to Rezūm water vapor therapy failure in men with an enlarged prostate in Russia.",
    "description": "Rezūm uses water vapor (steam) delivered through the urethra, the tube that carries urine out of the body, to treat urinary symptoms caused by an enlarged prostate. Men receive this treatment as part of routine care at study centers in Russia, and there is no comparison group. Researchers will follow them for 12 months, recording whether further treatment is needed, any difficulty passing urine after the catheter is removed, and changes in ejaculation.",
-   "category_label": "Surgery",
+   "category_label": "Observational study",
    "subcategory_off_list": false
   },
   "generated_by_ai": true,
@@ -19074,7 +19090,11 @@
    "cost_usd": 0.002346,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_override": {
+    "rule": "D20",
+    "was": "Surgery"
+   }
   }
  },
  "NCT06607094": {
@@ -20524,12 +20544,12 @@
   "built_at": "2026-12-30T17:28:28+00:00",
   "card": {
    "primary_objective": "To watch and measure what happens to men who are already planning to have Botox injected into the bladder at the same time as prostate surgery (TURP or Aquablation). The main question is whether the combination is linked to fewer irritative urinary symptoms after surgery. This is an observational study and no treatment is assigned by the study.",
-   "category": "Medicine",
+   "category": "Observational study",
    "subcategory": null,
    "short_title": "Following men who have Botox during prostate surgery for urinary symptoms",
    "goal": "Understand how men do after having Botox in the bladder at the same time as prostate surgery for urinary symptoms.",
    "description": "Men who are already scheduled for prostate surgery (either a TURP, which removes prostate tissue, or Aquablation, which uses a waterjet) together with a Botox injection into the bladder muscle are followed for about 4 months. At visits 1, 4 and 12 weeks after surgery, researchers check how well the bladder empties and ask participants to fill out symptom questionnaires. They also record any hospital stays and episodes when the bladder could not empty.",
-   "category_label": "Medicine",
+   "category_label": "Observational study",
    "subcategory_off_list": false
   },
   "generated_by_ai": true,
@@ -20753,7 +20773,11 @@
    "cost_usd": 0.014037,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_override": {
+    "rule": "D20",
+    "was": "Medicine"
+   }
   }
  },
  "NCT07745621": {
@@ -24383,12 +24407,12 @@
   "built_at": "2026-12-30T17:30:11+00:00",
   "card": {
    "primary_objective": "The researchers are mainly observing and recording how the Zenflow Spring System performs in everyday medical practice, including change in urinary symptom scores and device-related serious side effects over 12 months. This is an observational registry, so no treatment is assigned by the study.",
-   "category": "Device",
+   "category": "Observational study",
    "subcategory": null,
    "short_title": "Zenflow Spring System implant for urinary symptoms from enlarged prostate",
    "goal": "Understand how the Zenflow Spring System performs in routine care for adults with urinary symptoms from enlarged prostate.",
    "description": "The Zenflow Spring System is a device implanted during a minimally invasive procedure for urinary symptoms linked to an enlarged prostate (benign prostatic hyperplasia, a non-cancerous enlargement). This registry follows people who receive the device as part of their usual care, with visits at 1, 3, 6 and 12 months. Researchers will record symptom scores (International Prostate Symptom Score, IPSS), how quickly people return to normal activities, their satisfaction, and any problems or side effects related to the device.",
-   "category_label": "Device",
+   "category_label": "Observational study",
    "subcategory_off_list": false
   },
   "generated_by_ai": true,
@@ -24486,7 +24510,11 @@
    "cost_usd": 0.001599,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_override": {
+    "rule": "D20",
+    "was": "Device"
+   }
   }
  },
  "NCT07242807": {

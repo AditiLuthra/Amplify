@@ -126,7 +126,7 @@ def deterministic_checks(card, study):
     itypes = {i.get("type") for i in interventions}
     real_tx = itypes & {"DRUG", "BIOLOGICAL", "GENETIC", "PROCEDURE", "DEVICE", "RADIATION", "BEHAVIORAL", "DIETARY_SUPPLEMENT"}
     if design.get("studyType") == "INTERVENTIONAL" and card["category"] == "Observational study" and real_tx:
-        add("interventional_called_observational", "hard")
+        add("interventional_called_observational", "soft")
     if design.get("studyType") == "OBSERVATIONAL" and card["category"] in ("Medicine", "Surgery", "Procedure", "Supplement"):
         add("observational_registry_but_treatment_category", "soft", card["category"])
     if itypes == {"DIETARY_SUPPLEMENT"} and card["category"] != "Supplement":

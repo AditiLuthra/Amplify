@@ -92,7 +92,8 @@ def main():
             if g:
                 cities.setdefault(name, [g["lat"], g["lon"]])
         emails = [c["email"] for c in loc.get("centralContacts", []) if c.get("email")]
-        observational = p["designModule"].get("studyType") == "OBSERVATIONAL"
+        observational = (p["designModule"].get("studyType") == "OBSERVATIONAL"
+                         or card.get("category") == "Observational study")
         resolved = ph.get("resolved_phase", "NA")
         label = "Observational" if observational else ph.get("label", "Phase not listed").split(" — ")[0]
         trials.append({

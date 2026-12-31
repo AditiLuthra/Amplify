@@ -95,7 +95,9 @@ of learning something new about the participants. Subcategory only if one fits: 
 Genetic testing, Imaging. If researchers only collect measurements to understand a disease, it is \
 Observational study.
 - Observational study: researchers follow or measure participants, or measure what happens during \
-an exposure; no treatment is given. No subcategory."""
+an exposure; the study itself gives no treatment. If the person's doctor chooses the treatment as \
+normal care and the study only watches or measures, it is Observational study, even if the registry \
+calls it interventional. No subcategory."""
 
 SCHEMA = {
     "type": "object",
