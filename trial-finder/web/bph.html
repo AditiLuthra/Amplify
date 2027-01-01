@@ -135,7 +135,7 @@ function followUp(){
   const pick=v=>{P.surg=draft.surg=v;store();side();render()};
   $("#list").replaceChildren(el("div",{class:"card",id:"followup"},
     el("div",{class:"muted"},"One quick question"),el("h3",{},SURG_Q),
-    el("div",{},"This includes studies of a type of surgery, and studies of people before, during or after surgery. It does not include treatments usually done in a doctor's office, such as Rezum (steam) or UroLift (small implants)."),
+    el("div",{},"This includes studies of a type of surgery, and studies of people before, during or after surgery. Results will still include treatments usually done in a doctor's office, such as Rezum (steam) or UroLift (small implants)."),
     el("div",{class:"muted"},"Answering “No” leaves out "+DATA.surgPct+"% of these trials."),
     el("div",{class:"row"},el("button",{class:"solid",type:"button",onclick:()=>pick("Yes")},"Yes, show them"),el("button",{type:"button",onclick:()=>pick("No")},"No, leave them out"),el("button",{type:"button",onclick:()=>pick("Unsure")},"I don't know"))));
 }
