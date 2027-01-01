@@ -30,3 +30,8 @@ Related: UI_DECISIONS D14 expects educational pages to explain placebo clearly.
   Wording rules (owner): say only what the record says is asked of the participant; never add checks or risks
   (e.g. "be checked for bleeding") that it doesn't state. Use "The study decides which one you get", not
   "You don't choose which".
+
+## Risks section (owner, 2027-01-01, later)
+
+Maybe a feature of the saved-trials section, not the search cards. Saved trials also still need accounts,
+a dashboard and email updates.
