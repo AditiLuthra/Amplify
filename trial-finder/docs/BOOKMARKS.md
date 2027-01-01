@@ -18,3 +18,7 @@ Related: UI_DECISIONS D14 expects educational pages to explain placebo clearly.
   Proposed card text: "Take caution. Slow down and ask the study team questions before deciding. This is our own
   screening, not a finding about this study or its sponsor." Keep the criteria published at the bottom of the
   page. Replaces the "cite its basis" rule (TAG 5, D18): update the spec first. Include in the lawyer review.
+- "Context" drop-down (owner, 2027-01-01): closed, right after the description, before the stage pill and
+  "How the study works". Holds why researchers are comparing and what it could mean for the reader; label what
+  comes from the study record and what from outside research (with a link). Show none when nothing reliable.
+  The difference between the treatments stays in the description itself. Outside facts need checking first.
