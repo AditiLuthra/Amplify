@@ -379,3 +379,8 @@ Owner's idea: once someone shortlists trials, a **paid feature** where AI or a p
 
 - Profile asks both "have you had prostate surgery" and "are you scheduled for it". A trial that **requires** either is hidden on a clear "No" (this extends D17 from exclusions to requirements). "Needs surgery" or "candidate" wording only adds a "Worth checking" note.
 - Questions are ordered by the share of the condition's trials that an answer would hide, computed at build time, and show it as a percentage (D16).
+
+## D22 — No location filter; profile applies on "Save & search" (decided 2027-01-01)
+
+- The results page has no city or distance filter. Cards still name the study sites. This replaces the location filter in D13 and D16 for this version.
+- Profile answers apply, and are saved on the device, when the person presses **Save & search**.

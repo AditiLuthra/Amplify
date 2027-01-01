@@ -59,7 +59,7 @@ a.btn{display:inline-block;border-radius:999px;background:#231F2E;color:#fff;pad
   <header><div class="disp" style="font-weight:700;font-size:22px">Clinical Trial Project</div>
     <form class="bar" data-search><input aria-label="Condition"><button class="solid">Search</button></form></header>
   <main>
-    <button type="button" id="toggle" aria-controls="side">Your profile: questions and location</button>
+    <button type="button" id="toggle" aria-controls="side">Your profile</button>
     <div id="list"></div>
     <aside id="side"></aside>
   </main>
@@ -75,17 +75,16 @@ let P={},unhid={},open=false;
 const picked=new Set();
 const catOf=t=>(t.category||"Not yet sorted").split(" - ")[0];
 try{P=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-P.health=P.health||{};P.saved=P.saved||[];
+P.health=P.health||{};P.saved=P.saved||[];delete P.city;delete P.radius;
+const copy=p=>JSON.parse(JSON.stringify(p));
+let draft=copy(P); // answers being edited; results change on Save & search
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(P.keep?P:{saved:P.saved}))}catch(e){}};
-const miles=(a,b,c,d)=>{const r=x=>x*Math.PI/180;const h=Math.sin(r(c-a)/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(r(d-b)/2)**2;return 7918*Math.asin(Math.sqrt(h))};
-const nearest=t=>{const c=DATA.cities[P.city];if(!c)return null;let best=null;for(const s of t.sites){if(s[1]===null)continue;const m=miles(c[0],c[1],s[1],s[2]);if(!best||m<best.m)best={m,name:s[0]}}return best};
 const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if((P.sex==="MALE"||P.sex==="FEMALE")&&t.sex&&t.sex!=="ALL"&&t.sex!==P.sex)return t.sex==="MALE"?"Only for men":"Only for women";if(t.cancer&&P.health.cancer==="No")return"Also about prostate cancer";const h=ruled(t);return h?h[1]:null};
-const asked=()=>DATA.questions.filter(q=>!q.only||P.sex===q.only);
+const asked=(p=P)=>DATA.questions.filter(q=>!q.only||p.sex===q.only);
 const ruled=t=>{for(const q of asked()){const h=(t.hide[q.id]||{})[P.health[q.id]];if(h)return h}return null};
 const matches=t=>asked().filter(q=>P.health[q.id]==="Yes"&&t.check[q.id]).map(q=>({q,line:t.check[q.id]}));
 
 function card(t,why){
-  const near=nearest(t);
   const c=el("article",{class:"card"});
   c.append(el("div",{class:"row"},
     el("span",{class:"pill",tabindex:"0"},t.phase+" ⓘ",el("span",{class:"box",role:"tooltip"},t.phaseTip)),
@@ -97,8 +96,8 @@ function card(t,why){
   if(t.early)c.append(el("div",{class:"box1 early"},"This is an early-stage study. It is not designed to prove the treatment works."));
   for(const m of matches(t))c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: you answered yes to "+m.q.short+". "),"The trial's exclusion list says: “"+m.line+"”"));
   if(t.needs&&P.health.planned==="No")c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: this study is for people who need prostate surgery. "),"Its requirements say: “"+t.needs+"”"));
-  const where=near?near.name+" ("+Math.round(near.m)+" mi)":t.sites.length?t.sites[0][0]:"Location not listed";
-  c.append(el("div",{class:"muted"},t.status+" · "+(near?"Nearest site: ":"Site: ")+where+" · "+t.sites.length+" site"+(t.sites.length===1?"":"s")));
+  const names=t.sites.slice(0,3).map(s=>s[0]).join("; ")+(t.sites.length>3?"; and "+(t.sites.length-3)+" more":"");
+  c.append(el("div",{class:"muted"},t.status+" · "+(t.sites.length?(t.sites.length===1?"Site: ":"Sites: ")+names:"Location not listed")));
   const saved=P.saved.includes(t.id);
   const save=el("button",{"aria-pressed":saved,onclick:()=>{P.saved=saved?P.saved.filter(i=>i!==t.id):P.saved.concat(t.id);store();render()}},saved?"Saved ✓":"Save");
   const url="https://clinicaltrials.gov/study/"+t.id;
@@ -120,16 +119,10 @@ function render(){
     ...Object.keys(counts).sort((a,b)=>counts[b]-counts[a]).map(c=>el("button",{class:"chip",type:"button","aria-pressed":picked.has(c),onclick:()=>{picked.has(c)?picked.delete(c):picked.add(c);render()}},c+" ("+counts[c]+")")),
     picked.size?el("button",{class:"chip",type:"button",onclick:()=>{picked.clear();render()}},"Show all"):null);
   if(picked.size)shown.splice(0,shown.length,...shown.filter(([t])=>picked.has(catOf(t))));
-  let near=shown,far=[];
-  if(P.city&&P.radius){near=shown.filter(([t])=>{const n=nearest(t);return n&&n.m<=P.radius});far=shown.filter(x=>!near.includes(x))}
   const L=$("#list");L.replaceChildren(
-    el("div",{class:"row",style:"justify-content:space-between"},el("h2",{},near.length+" trials"+(P.city&&P.radius?" within "+P.radius+" miles":""),el("span",{class:"muted"},"  Later-stage first")),el("a",{href:"#hidden",class:"muted",onclick:()=>{open=true;render()}},hidden.length+" hidden · Show")),
+    el("div",{class:"row",style:"justify-content:space-between"},el("h2",{},shown.length+" trials",el("span",{class:"muted"},"  Later-stage first")),el("a",{href:"#hidden",class:"muted",onclick:()=>{open=true;render()}},hidden.length+" hidden · Show")),
     el("div",{class:"muted"},"Open to join now or by invitation. We don't tell you whether you qualify; only the study team can."),filter);
-  for(const[t,r]of near)L.append(card(t,r));
-  if(far.length){
-    if(near.length<=3){L.append(el("h2",{},"Outside your area"));for(const[t,r]of far.slice(0,10))L.append(card(t,r))}
-    else L.append(el("details",{class:"drawer"},el("summary",{},far.length+" more trials farther away"),...far.map(([t,r])=>card(t,r))));
-  }
+  for(const[t,r]of shown)L.append(card(t,r));
   const d=el("div",{class:"drawer",id:"hidden"},el("button",{style:"border:0;padding:0",onclick:()=>{open=!open;render()}},hidden.length+" trials hidden · "+(open?"Hide list":"Show list")));
   if(open)for(const[t,r]of hidden)d.append(el("div",{class:"hrow"},el("div",{style:"flex:1 1 300px"},el("b",{},t.title),el("div",{class:"red"},r),ruled(t)&&el("details",{},el("summary",{},"See the criterion"),el("div",{class:"muted"},"The trial's "+(ruled(t)[2]==="exclusion"?"exclusion list":"requirements")+" say"+(ruled(t)[2]==="exclusion"?"s":"")+": “"+ruled(t)[0]+"”"))),el("button",{onclick:()=>{unhid[t.id]=true;render()}},"Unhide")));
   L.append(d,
@@ -138,20 +131,17 @@ function render(){
 }
 
 function side(){
-  const chips=(value,opts,set)=>el("div",{class:"row"},...opts.map(o=>el("button",{class:"chip",type:"button","aria-pressed":value===o[0],onclick:()=>{set(value===o[0]?null:o[0]);store();side();render()}},o[1])));
-  const age=el("input",{class:"f",type:"number",min:"18",max:"110",placeholder:"Your age (optional)",value:P.age||"","aria-label":"Your age"});
-  age.onchange=()=>{P.age=Number(age.value)||null;store();render()};
-  const city=el("input",{class:"f",list:"cities",placeholder:"Nearest big city",value:P.city||"","aria-label":"Nearest big city"});
-  const note=el("div",{class:"muted"},P.city&&!DATA.cities[P.city]?"Pick a city from the list. It only has cities with a study site.":"");
-  city.onchange=()=>{P.city=city.value;if(P.city&&!P.radius)P.radius=50;store();side();render()};
+  const chips=(value,opts,set)=>el("div",{class:"row"},...opts.map(o=>el("button",{class:"chip",type:"button","aria-pressed":value===o[0],onclick:()=>{set(value===o[0]?null:o[0]);side()}},o[1])));
+  const age=el("input",{class:"f",type:"number",min:"18",max:"110",placeholder:"Your age (optional)",value:draft.age||"","aria-label":"Your age"});
+  age.oninput=()=>{draft.age=Number(age.value)||null};
+  const apply=()=>{draft.saved=P.saved;draft.keep=true;P=copy(draft);unhid={};store();side();render();$("#side").classList.remove("open");scrollTo(0,0)};
   $("#side").replaceChildren(
-    el("h2",{},"Your profile"),el("div",{class:"muted"},"Every answer is optional and changes the results right away."),
-    el("div",{},el("p",{class:"q"},"About you"),age,el("p",{style:"margin:10px 0 8px;font-size:15px"},"Sex"),chips(P.sex||null,[["MALE","Male"],["FEMALE","Female"],["NA","Prefer not to say"]],v=>P.sex=v)),
-    el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"Your answers hide trials that clearly rule you out, and note others worth checking. The questions that narrow the most come first."),...asked().flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text,q.pct>=10?el("span",{class:"muted"}," Could narrow these by "+q.pct+"%."):null),chips(P.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>P.health[q.id]=v)])),
-    el("div",{},el("p",{class:"q"},"Where"),city,el("datalist",{id:"cities"},...Object.keys(DATA.cities).sort().map(c=>el("option",{value:c}))),note,el("div",{style:"height:8px"}),chips(P.radius||null,[[25,"25 mi"],[50,"50 mi"],[100,"100 mi"],[500,"500 mi"]],v=>P.radius=v)),
-    el("button",{type:"button",class:"solid",onclick:()=>{P.keep=true;store();side()}},P.keep?"Profile saved ✓":"Save profile"),
-    el("div",{class:"muted",role:"status"},P.keep?"Saved on this device only. Later changes are saved too.":"Not saved yet. Your answers are forgotten when you close the page."),
-    el("button",{type:"button",onclick:()=>{P={health:{},saved:[]};unhid={};store();side();render()}},"Clear profile"));
+    el("h2",{},"Your profile"),el("div",{class:"muted"},"Every answer is optional. Press “Save & search” to apply your answers."),
+    el("div",{},el("p",{class:"q"},"About you"),age,el("p",{style:"margin:10px 0 8px;font-size:15px"},"Sex"),chips(draft.sex||null,[["MALE","Male"],["FEMALE","Female"],["NA","Prefer not to say"]],v=>draft.sex=v)),
+    el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"Your answers hide trials that clearly rule you out, and note others worth checking. The questions that narrow the most come first."),...asked(draft).flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text,q.pct>=10?el("span",{class:"muted"}," Could narrow these by "+q.pct+"%."):null),chips(draft.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>draft.health[q.id]=v)])),
+    el("button",{type:"button",class:"solid",onclick:apply},"Save & search"),
+    el("div",{class:"muted",role:"status"},P.keep?"Saved on this device only.":"Nothing saved yet."),
+    el("button",{type:"button",onclick:()=>{P={health:{},saved:[]};draft=copy(P);unhid={};store();side();render()}},"Clear profile"));
 }
 
 $("#toggle").onclick=()=>$("#side").classList.toggle("open");
