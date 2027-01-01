@@ -676,16 +676,16 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -1802,16 +1802,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -2176,17 +2176,17 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 4,
+      "criteria_met_count": 3,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 7,
-      "status": "flagged"
+      "max_possible_met": 6,
+      "status": "undetermined"
     },
     "tier_a_exclusion": {
       "excluded": false,
@@ -3010,16 +3010,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -3935,16 +3935,16 @@
         "no_fda_regulation": true,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -4747,16 +4747,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 1,
+      "criteria_met_count": 0,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -4857,16 +4857,16 @@
         "no_fda_regulation": null,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -5238,16 +5238,16 @@
         "no_fda_regulation": null,
         "single_site": true,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 7,
+      "max_possible_met": 6,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -7260,16 +7260,16 @@
         "no_fda_regulation": false,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -7939,17 +7939,17 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 4,
+      "criteria_met_count": 3,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 7,
-      "status": "flagged"
+      "max_possible_met": 6,
+      "status": "undetermined"
     },
     "tier_a_exclusion": {
       "excluded": false,
@@ -8548,16 +8548,16 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -9199,16 +9199,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 1,
+      "criteria_met_count": 0,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -9870,16 +9870,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 1,
+      "criteria_met_count": 0,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -11240,16 +11240,16 @@
         "no_fda_regulation": null,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -13803,16 +13803,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 1,
+      "criteria_met_count": 0,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -14545,16 +14545,16 @@
         "no_fda_regulation": false,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -17117,16 +17117,16 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": null,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 7,
+      "max_possible_met": 6,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -17308,16 +17308,16 @@
         "no_fda_regulation": null,
         "single_site": true,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 7,
+      "max_possible_met": 6,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -18090,16 +18090,16 @@
         "no_fda_regulation": false,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -21277,16 +21277,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -21564,16 +21564,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": null,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 1,
+      "criteria_met_count": 0,
       "criteria_unresolved_on_record": 4,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -21990,16 +21990,16 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -22194,17 +22194,17 @@
         "no_fda_regulation": false,
         "single_site": false,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 1,
+      "criteria_met_count": 0,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 4,
-      "status": "undetermined"
+      "max_possible_met": 3,
+      "status": "not_flagged"
     },
     "tier_a_exclusion": {
       "excluded": false,
@@ -22695,16 +22695,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 1,
+      "criteria_met_count": 0,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -22952,16 +22952,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -24096,16 +24096,16 @@
         "no_fda_regulation": true,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -25256,16 +25256,16 @@
         "no_fda_regulation": false,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -25367,16 +25367,16 @@
         "no_fda_regulation": false,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -25968,16 +25968,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -27686,17 +27686,17 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 4,
+      "criteria_met_count": 3,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 7,
-      "status": "flagged"
+      "max_possible_met": 6,
+      "status": "undetermined"
     },
     "tier_a_exclusion": {
       "excluded": false,
@@ -28559,16 +28559,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -29779,16 +29779,16 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -32606,16 +32606,16 @@
         "no_fda_regulation": true,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -34672,16 +34672,16 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": null,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 7,
+      "max_possible_met": 6,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -35976,16 +35976,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -37029,16 +37029,16 @@
         "no_fda_regulation": null,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -37132,16 +37132,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 1,
+      "criteria_met_count": 0,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -39013,16 +39013,16 @@
         "no_fda_regulation": null,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -39445,16 +39445,16 @@
         "no_fda_regulation": false,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -40005,16 +40005,16 @@
         "no_fda_regulation": false,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -40456,16 +40456,16 @@
         "no_fda_regulation": false,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -40647,16 +40647,16 @@
         "no_fda_regulation": null,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -41544,16 +41544,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -41927,16 +41927,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -42681,16 +42681,16 @@
         "no_fda_regulation": null,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 3,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -43269,16 +43269,16 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -43473,16 +43473,16 @@
         "no_fda_regulation": true,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -46824,16 +46824,16 @@
         "no_fda_regulation": true,
         "single_site": true,
         "no_dmc": false,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 3,
+      "criteria_met_count": 2,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 6,
+      "max_possible_met": 5,
       "status": "undetermined"
     },
     "tier_a_exclusion": {
@@ -47950,16 +47950,16 @@
         "no_fda_regulation": false,
         "single_site": false,
         "no_dmc": true,
-        "no_control_group": true,
+        "no_control_group": false,
         "unapproved_device": null,
         "participant_pays": null
       },
-      "criteria_met_count": 2,
+      "criteria_met_count": 1,
       "criteria_unresolved_on_record": 2,
       "criteria_uncomputable_at_this_milestone": [
         "unrelated_conditions (no body-system taxonomy defined in spec)"
       ],
-      "max_possible_met": 5,
+      "max_possible_met": 4,
       "status": "undetermined"
     },
     "tier_a_exclusion": {

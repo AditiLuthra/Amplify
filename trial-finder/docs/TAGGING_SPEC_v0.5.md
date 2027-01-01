@@ -395,8 +395,10 @@ A trial meets a criterion when:
 3. **No FDA regulation** — both `isFdaRegulatedDrug` and `isFdaRegulatedDevice` are false
 4. **Single site** — `len(locations) == 1`
 5. **No data monitoring committee** — `oversightHasDmc` is false
-6. **No control group** — arm types are present and none is in the control
-   set above. Unresolved (not met) when arm data is missing (v0.6).
+6. **No comparison group** — the study has exactly **one** arm, its type is not in the control set
+   above, and it is not a crossover study. Two or more arms compare each other even when every arm is
+   labelled experimental, so they never meet this (owner, 2027-01-01; a tester found false warnings).
+   Unresolved (not met) when arm data is missing (v0.6).
 7. **Unrelated conditions** — `conditions[]` spans three or more unrelated body systems
 8. **Unapproved device** — `oversightModule.isUnapprovedDevice` is true
 

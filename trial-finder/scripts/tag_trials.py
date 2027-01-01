@@ -434,6 +434,10 @@ def tag5_oversight(protocol: dict, tag6_result: dict) -> dict:
     has_control_group = (any(t in CONTROL_ARM_TYPES for t in known_arm_types)
                          if known_arm_types else None)
     is_unapproved_device = oversight.get("isUnapprovedDevice")
+    # Criterion 6 is true only when there is nothing to compare: one group, not a
+    # crossover. Two or more groups compare each other, whatever their labels.
+    model = protocol.get("designModule", {}).get("designInfo", {}).get("interventionModel")
+    single_group = len(arm_groups) == 1 and model != "CROSSOVER"
 
     fda_regulated = None
     if is_fda_drug is not None or is_fda_device is not None:
@@ -469,7 +473,7 @@ def tag5_oversight(protocol: dict, tag6_result: dict) -> dict:
         ),
         "single_site": n_sites == 1,
         "no_dmc": (has_dmc is False) if has_dmc is not None else None,
-        "no_control_group": (not has_control_group) if has_control_group is not None else None,
+        "no_control_group": (single_group and not has_control_group) if has_control_group is not None else None,
         "unapproved_device": bool(is_unapproved_device) if is_unapproved_device is not None else None,
         "participant_pays": participant_pays,
     }

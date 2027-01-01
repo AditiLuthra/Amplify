@@ -11,5 +11,6 @@ Related: UI_DECISIONS D14 expects educational pages to explain placebo clearly.
 
 ## Batch of changes (being collected; build all at once when the owner says go)
 
-- Publish the placebo fix (pushed, not yet on the live page).
+- Placebo fix: published with the comparison-group fix.
+- Phase 4 rule for medicines (FDA-regulated gets the pill and the boost; others get neither): proposed, not yet confirmed.
 - Sorting: still open. The owner rejected grouping studies by "what's new" as too complicated.
