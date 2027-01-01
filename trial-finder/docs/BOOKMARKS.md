@@ -22,3 +22,8 @@ Related: UI_DECISIONS D14 expects educational pages to explain placebo clearly.
   "How the study works". Holds why researchers are comparing and what it could mean for the reader; label what
   comes from the study record and what from outside research (with a link). Show none when nothing reliable.
   The difference between the treatments stays in the description itself. Outside facts need checking first.
+- "What you'd do" (owner, 2027-01-01) replaces "How the study works" (spec 3b: update first). Closed section:
+  1. what you'd get (including placebo or usual care, and whether you can choose); 2. what's asked of you
+  (tests, visits, questionnaires, diary); 3. how long. Points 1 and 2 may have extra bullets when a study is
+  more complicated. Leave out what the record doesn't say. General points (chance, placebo, not knowing your
+  group) go once on the educational tab. Needs AI extraction: give the cost before running; spot-check.
