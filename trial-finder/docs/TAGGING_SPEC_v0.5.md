@@ -136,11 +136,9 @@ Combined arrays take the later phase's label, prefixed "Early-to-mid" or
 studied is approved. Its explanation reads: "Usually studies a treatment already on sale, to learn
 more about it. It does not mean this treatment is approved in the US or for this use."
 
-**Display rule (mandatory).** TAG 1 and TAG 2 must render adjacent to each
-other. Later phases carry more accumulated evidence, and we say so — but later
-phases also more often include a placebo arm. Showing the evidence statement
-without the placebo statement lets a reader conclude "more evidence" means
-"better odds for me," which does not follow. Neither tag ships alone.
+**Display rule (UI_DECISIONS D14, replaces the earlier adjacency rule).** TAG 2 is **never** on the
+card face or in the summary. It is shown inside "How the study works" (section 3b); a "Not stated"
+value is left out there. The educational pages must explain placebo clearly.
 
 We do not label phases better or worse.
 
