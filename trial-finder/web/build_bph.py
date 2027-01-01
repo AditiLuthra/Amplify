@@ -69,6 +69,13 @@ REQUIRES = {
 # For people who need surgery but may not have a date: answering "No" only adds a note.
 NEEDS = ("03297281 04560907 05169892 05201131 06224218 06565741 06668142 06983444 07020364 07159165 "
          "07565961 07688447 07741656 07890103 07728071 07629479 06649357 05574244")
+# Follow-up question (D23): trials that test an operation, or happen before, during or after one.
+# Office-based treatments (Rezum, UroLift, iTind, artery embolization) don't count on their own.
+SURGERY_TRIALS = ("07357324 07460518 07956884 03297281 04084938 04560907 05169892 05292235 05531240 05574244 "
+    "05719220 06037356 06224218 06424912 06565741 06649357 06668142 06839768 06852859 06865430 06983444 "
+    "07020364 07071207 07159165 07293442 07377929 07417449 07565961 07580404 07603011 07627178 07629479 "
+    "07631286 07632742 07643415 07648875 07648888 07663097 07680543 07688447 07699718 07728071 07741214 "
+    "07741656 07789041 07890103 07944963")
 SURGERY_RX = r"surg|HoLEP|TURP|enucleat|resection|aquablation|rez[uū]m|minimally[- ]invasive|prostatectomy|vaporization|candidate"
 
 
@@ -163,6 +170,7 @@ def main():
             "sex": elig.get("sex"),
             "cancer": bool(re.search(r"cancer|carcinoma", " ".join(p.get("conditionsModule", {}).get("conditions", [])) + " " + ident["briefTitle"], re.I)),
             "check": {q["id"]: line for q in QUESTIONS if (line := exclusion_line(elig.get("eligibilityCriteria", ""), q["rx"]))},
+            "surg": nct[3:] in SURGERY_TRIALS.split(),
             "hide": hide_rules(nct, elig.get("eligibilityCriteria", "")),
             "needs": inclusion_line(elig.get("eligibilityCriteria", "")) if nct[3:] in NEEDS.split() else None,
             "sites": sites,
@@ -172,7 +180,8 @@ def main():
     trials.sort(key=lambda t: (-t["rank"], t["id"]))
     # most narrowing question first, computed from this condition's own trials
     ranked = sorted(QUESTIONS, key=lambda q: -impact(q["id"], trials))
-    data = {"trials": trials, "cities": cities, "criteria": CRITERIA, "pulled": "2026-12-30",
+    surg_pct = round(100 * sum(t["surg"] for t in trials) / len(trials))
+    data = {"surgPct": surg_pct, "trials": trials, "cities": cities, "criteria": CRITERIA, "pulled": "2026-12-30",
             "questions": [{**{k: q[k] for k in ("id", "short", "text", "only") if k in q},
                            "pct": round(100 * impact(q["id"], trials))} for q in ranked]}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")

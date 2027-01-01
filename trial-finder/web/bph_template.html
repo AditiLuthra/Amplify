@@ -79,7 +79,7 @@ P.health=P.health||{};P.saved=P.saved||[];delete P.city;delete P.radius;
 const copy=p=>JSON.parse(JSON.stringify(p));
 let draft=copy(P); // answers being edited; results change on Save & search
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(P.keep?P:{saved:P.saved}))}catch(e){}};
-const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if((P.sex==="MALE"||P.sex==="FEMALE")&&t.sex&&t.sex!=="ALL"&&t.sex!==P.sex)return t.sex==="MALE"?"Only for men":"Only for women";if(t.cancer&&P.health.cancer==="No")return"Also about prostate cancer";const h=ruled(t);return h?h[1]:null};
+const hideReason=t=>{if(P.age&&t.min&&P.age<t.min)return"Only for people "+t.minText+" or older";if(P.age&&t.max&&P.age>t.max)return"Only for people "+t.maxText+" or younger";if((P.sex==="MALE"||P.sex==="FEMALE")&&t.sex&&t.sex!=="ALL"&&t.sex!==P.sex)return t.sex==="MALE"?"Only for men":"Only for women";if(P.surg==="No"&&t.surg)return"About prostate surgery";if(t.cancer&&P.health.cancer==="No")return"Also about prostate cancer";const h=ruled(t);return h?h[1]:null};
 const asked=(p=P)=>DATA.questions.filter(q=>!q.only||p.sex===q.only);
 const ruled=t=>{for(const q of asked()){const h=(t.hide[q.id]||{})[P.health[q.id]];if(h)return h}return null};
 const matches=t=>asked().filter(q=>P.health[q.id]==="Yes"&&t.check[q.id]).map(q=>({q,line:t.check[q.id]}));
@@ -130,6 +130,16 @@ function render(){
     el("div",{class:"muted"},"Where a trial shows “Take caution”, that is based on our analysis against criteria we are still developing. We don't always get it right, and it is not a statement of fact about any study or sponsor. Summaries are written with AI; the registry text is always one click away. This is not medical advice. Registry records pulled "+DATA.pulled+"."));
 }
 
+const SURG_Q="Should we also show you trials about BPH surgery?";
+function followUp(){
+  const pick=v=>{P.surg=draft.surg=v;store();side();render()};
+  $("#list").replaceChildren(el("div",{class:"card",id:"followup"},
+    el("div",{class:"muted"},"One quick question"),el("h3",{},SURG_Q),
+    el("div",{},"These test an operation, or something done before, during or after one. Treatments done in a doctor's office, such as Rezum steam or UroLift, aren't counted."),
+    el("div",{class:"muted"},"Answering “No” leaves out "+DATA.surgPct+"% of these trials."),
+    el("div",{class:"row"},el("button",{class:"solid",type:"button",onclick:()=>pick("Yes")},"Yes, show them"),el("button",{type:"button",onclick:()=>pick("No")},"No, leave them out"),el("button",{type:"button",onclick:()=>pick("Unsure")},"I don't know"))));
+}
+
 function side(){
   const chips=(value,opts,set)=>el("div",{class:"row"},...opts.map(o=>el("button",{class:"chip",type:"button","aria-pressed":value===o[0],onclick:()=>{set(value===o[0]?null:o[0]);side()}},o[1])));
   const age=el("input",{class:"f",type:"number",min:"18",max:"110",placeholder:"Your age (optional)",value:draft.age||"","aria-label":"Your age"});
@@ -137,6 +147,7 @@ function side(){
   const apply=()=>{draft.saved=P.saved;draft.keep=true;P=copy(draft);unhid={};store();side();render();$("#side").classList.remove("open");scrollTo(0,0)};
   $("#side").replaceChildren(
     el("h2",{},"Your profile"),el("div",{class:"muted"},"Every answer is optional. Press “Save & search” to apply your answers."),
+    el("div",{},el("p",{class:"q"},SURG_Q),chips(draft.surg||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>draft.surg=v)),
     el("div",{},el("p",{class:"q"},"About you"),age,el("p",{style:"margin:10px 0 8px;font-size:15px"},"Sex"),chips(draft.sex||null,[["MALE","Male"],["FEMALE","Female"],["NA","Prefer not to say"]],v=>draft.sex=v)),
     el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"Your answers hide trials that clearly rule you out, and note others worth checking. The questions that narrow the most come first."),...asked(draft).flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text,q.pct>=10?el("span",{class:"muted"}," Could narrow these by "+q.pct+"%."):null),chips(draft.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>draft.health[q.id]=v)])),
     el("button",{type:"button",class:"solid",onclick:apply},"Save & search"),
@@ -149,7 +160,7 @@ document.querySelectorAll("[data-search]").forEach(f=>f.onsubmit=e=>{
   e.preventDefault();const q=f.querySelector("input").value.trim();if(!q)return;
   document.querySelectorAll("[data-search] input").forEach(i=>i.value=q);
   $("#home").hidden=true;$("#results").hidden=false;
-  if(BPH.test(q)){$("#side").hidden=false;$("#toggle").hidden=false;side();render()}
+  if(BPH.test(q)){$("#side").hidden=false;$("#toggle").hidden=false;side();P.surg?render():followUp()}
   else{$("#side").hidden=true;$("#toggle").hidden=true;$("#list").replaceChildren(el("div",{class:"card"},el("h3",{},"We can't search that yet"),el("div",{},"This test version only covers enlarged prostate (BPH). Try “enlarged prostate”.")))}
 });
 </script>

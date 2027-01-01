@@ -384,3 +384,8 @@ Owner's idea: once someone shortlists trials, a **paid feature** where AI or a p
 
 - The results page has no city or distance filter. Cards still name the study sites. This replaces the location filter in D13 and D16 for this version.
 - Profile answers apply, and are saved on the device, when the person presses **Save & search**.
+
+## D23 — Follow-up question after a BPH search (decided 2027-01-01)
+
+- After searching BPH and before results, ask "Should we also show you trials about BPH surgery?" (Yes, No, I don't know). "No" hides them, with a reason and an unhide button. The answer can be changed in the profile. "I don't know" shows everything.
+- "About surgery" means the trial tests an operation or happens before, during or after one. Office-based treatments do not count on their own. This list was chosen by hand for BPH.
