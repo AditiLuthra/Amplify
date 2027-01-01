@@ -14,3 +14,7 @@ Related: UI_DECISIONS D14 expects educational pages to explain placebo clearly.
 - Placebo fix: published with the comparison-group fix.
 - Phase 4 rule for medicines (FDA-regulated gets the pill and the boost; others get neither): proposed, not yet confirmed.
 - Sorting: still open. The owner rejected grouping studies by "what's new" as too complicated.
+- "Take caution" (owner, 2027-01-01): do not show the reasons on the card or link to the criteria from it.
+  Proposed card text: "Take caution. Slow down and ask the study team questions before deciding. This is our own
+  screening, not a finding about this study or its sponsor." Keep the criteria published at the bottom of the
+  page. Replaces the "cite its basis" rule (TAG 5, D18): update the spec first. Include in the lawyer review.
