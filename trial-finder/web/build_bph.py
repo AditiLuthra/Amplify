@@ -143,7 +143,8 @@ def main():
             sites.append([name, g.get("lat"), g.get("lon")])
             if g:
                 cities.setdefault(name, [g["lat"], g["lon"]])
-        emails = [c["email"] for c in loc.get("centralContacts", []) if c.get("email")]
+        emails = [c["email"] for c in loc.get("centralContacts", []) if c.get("email")] + [
+            c["email"] for x in loc.get("locations", []) for c in x.get("contacts", []) if c.get("email")]
         observational = (p["designModule"].get("studyType") == "OBSERVATIONAL"
                          or card.get("category") == "Observational study")
         resolved = ph.get("resolved_phase", "NA")

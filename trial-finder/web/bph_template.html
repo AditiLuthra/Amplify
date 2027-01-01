@@ -85,6 +85,21 @@ const asked=(p=P)=>DATA.questions.filter(q=>!q.only||p.sex===q.only);
 const ruled=t=>{for(const q of asked()){const h=(t.hide[q.id]||{})[P.health[q.id]];if(h)return h}return null};
 const matches=t=>asked().filter(q=>P.health[q.id]==="Yes"&&t.check[q.id]).map(q=>({q,line:t.check[q.id]}));
 
+// nothing is sent from this page: the person sends it from their own email
+const writing=new Set();
+function emailBox(t){
+  const subject="Question about trial "+t.id;
+  const msg=el("textarea",{class:"f",rows:"9","aria-label":"Your message"});
+  msg.value="Hello,\n\nI saw your study \""+t.official+"\" ("+t.id+") on ClinicalTrials.gov and would like to learn more.\n\nIs it still taking new participants, and what would taking part involve?\n\nThank you";
+  const copyBtn=(label,text)=>{const b=el("button",{type:"button"},label);b.onclick=()=>navigator.clipboard.writeText(text()).then(()=>b.textContent="Copied ✓",()=>b.textContent="Select the text and copy it");return b};
+  return el("div",{class:"box1 check",style:"display:flex;flex-direction:column;gap:10px"},
+    el("div",{},el("b",{},"To: "),t.email),el("div",{},el("b",{},"Subject: "),subject),msg,
+    el("div",{class:"row"},
+      el("button",{class:"solid",type:"button",onclick:()=>{window.open("mailto:"+t.email+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(msg.value),"_blank")}},"Open in my email app"),
+      copyBtn("Copy address",()=>t.email),copyBtn("Copy message",()=>msg.value)),
+    el("div",{class:"muted"},"Nothing is sent from this page. If your email app doesn't open, copy the address and message into your email. Share only the health details you're comfortable with."));
+}
+
 function card(t,why){
   const c=el("article",{class:"card"});
   c.append(el("div",{class:"row"},
@@ -102,8 +117,9 @@ function card(t,why){
   const saved=P.saved.includes(t.id);
   const save=el("button",{"aria-pressed":saved,onclick:()=>{P.saved=saved?P.saved.filter(i=>i!==t.id):P.saved.concat(t.id);store();render()}},saved?"Saved ✓":"Save");
   const url="https://clinicaltrials.gov/study/"+t.id;
-  const contact=t.email?el("a",{class:"btn",href:"mailto:"+t.email+"?subject="+encodeURIComponent("Question about trial "+t.id)},"Email the study team"):el("a",{class:"btn",href:url,target:"_blank",rel:"noopener"},"Contacts on the registry");
+  const contact=t.email?el("button",{class:"solid",type:"button","aria-expanded":writing.has(t.id),onclick:()=>{writing.has(t.id)?writing.delete(t.id):writing.add(t.id);render()}},"Email the study team"):el("a",{class:"btn",href:url,target:"_blank",rel:"noopener"},"Contacts on the registry");
   c.append(el("div",{class:"row"},save,contact));
+  if(writing.has(t.id))c.append(emailBox(t));
   if(t.caution)c.append(el("div",{class:"box1 caution"},el("b",{},"Take caution"),el("div",{},"This study meets "+t.caution.length+" of the factors we review: "+t.caution.join("; ")+". ",el("a",{href:"#criteria",onclick:()=>{$("#criteria").open=true}},"See our criteria")),el("div",{class:"muted",style:"color:#5C4A12"},"This comes from our own analysis against criteria that are still in development. We don't always get this right, and it is not a finding or statement of fact about this study or its sponsor. Please check the registry record and ask the study team.")));
   c.append(el("details",{},el("summary",{},(t.ai?"Summary written with AI to be easier to read. ":"")+"Original registry text and eligibility rules"),el("pre",{},t.official+"\n\n"+t.summary+"\n\n"+t.elig),el("a",{href:url,target:"_blank",rel:"noopener"},"Open "+t.id+" on ClinicalTrials.gov")));
   return c;
