@@ -118,13 +118,34 @@ def impact(qid, trials):
     return max(sum(a in t["hide"].get(qid, {}) for t in trials) for a in ("Yes", "No")) / len(trials)
 
 
+# The purple pill is for FDA stages only (spec TAG 1, "Card pill"). No stage, no pill.
+PILL = {
+    "EARLY_PHASE1": "FDA early Phase 1: very early research",
+    "PHASE1": "FDA Phase 1: early safety testing",
+    "PHASE2": "FDA Phase 2: testing whether it works",
+    "PHASE3": "FDA Phase 3: large-scale confirmation",
+    "PHASE4": "FDA Phase 4: follow-up study",
+}
+PHASE4_TIP = ("Usually studies a treatment already on sale, to learn more about it. "
+              "It does not mean this treatment is approved in the US or for this use.")
+
+
+def pill(phases, resolved):
+    if resolved not in PILL:
+        return None
+    if len(phases) == 2:
+        first, second = (x.replace("PHASE", "") for x in sorted(phases))
+        return f"FDA Phase {first} to {second}: {PILL[resolved].split(': ')[1]}"
+    return PILL[resolved]
+
+
 def how_it_works(p, observational):
     """"How the study works" (spec section 3b). Registry facts; study-team text is quoted, not rewritten."""
     design = p.get("designModule", {})
     info = design.get("designInfo", {})
     arms = p.get("armsInterventionsModule", {})
     groups = arms.get("armGroups", [])
-    lines = []
+    lines = ["Researchers watch and record; they do not assign a treatment."] if observational else []
     if not observational and len(groups) > 1:
         lines += {"RANDOMIZED": ["Which group you're in is decided by chance."],
                   "NON_RANDOMIZED": ["Groups are not decided by chance."]}.get(info.get("allocation"), [])
@@ -181,7 +202,7 @@ def entries(raw, card_file, today, cities, bph):
         observational = (p["designModule"].get("studyType") == "OBSERVATIONAL"
                          or card.get("category") == "Observational study")
         resolved = ph.get("resolved_phase", "NA")
-        label = "Observational" if observational else ph.get("label", "Phase not listed").split(" — ")[0]
+        label = None if observational else pill(p["designModule"].get("phases") or [], resolved)
         conditions = p.get("conditionsModule", {})
         text = elig.get("eligibilityCriteria", "")
         trials.append({
@@ -196,8 +217,7 @@ def entries(raw, card_file, today, cities, bph):
             "elig": elig.get("eligibilityCriteria", ""),
             "status": "Recruiting" if status == "RECRUITING" else "By invitation",
             "phase": label,
-            "phaseTip": "Researchers watch and record; they do not assign a treatment." if observational
-                        else ph.get("explanation", "The registry does not list a phase."),
+            "phaseTip": PHASE4_TIP if resolved == "PHASE4" else ph.get("explanation"),
             # D13: Phase 3 and 4 first; Phase 2 and no-phase share the middle; Phase 1 last
             "rank": 2 if observational else {"PHASE4": 3, "PHASE3": 3, "PHASE1": 1, "EARLY_PHASE1": 1}.get(resolved, 2),
             "early": resolved in ("PHASE1", "EARLY_PHASE1"),

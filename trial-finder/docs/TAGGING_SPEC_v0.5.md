@@ -120,6 +120,22 @@ dumping one live record before building, but the names above are confirmed.
 Combined arrays take the later phase's label, prefixed "Early-to-mid" or
 "Mid-to-late".
 
+**Card pill (owner, 2027-01-01).** The pill on a card is for FDA stages only, and says "FDA".
+`NA`, no phase and observational studies get **no pill** (this replaces showing "No FDA phase").
+
+| API value | Pill |
+|---|---|
+| `EARLY_PHASE1` | FDA early Phase 1: very early research |
+| `PHASE1` | FDA Phase 1: early safety testing |
+| `PHASE2` | FDA Phase 2: testing whether it works |
+| `PHASE3` | FDA Phase 3: large-scale confirmation |
+| `PHASE4` | FDA Phase 4: follow-up study |
+| two values | FDA Phase {a} to {b}: {words of the later phase} |
+
+`PHASE4` must not say "Already approved": the registry value does not show that the treatment
+studied is approved. Its explanation reads: "Usually studies a treatment already on sale, to learn
+more about it. It does not mean this treatment is approved in the US or for this use."
+
 **Display rule (mandatory).** TAG 1 and TAG 2 must render adjacent to each
 other. Later phases carry more accumulated evidence, and we say so — but later
 phases also more often include a placebo arm. Showing the evidence statement
@@ -461,6 +477,7 @@ A closed section on each card. Registry fields only; study-team text is quoted, 
 | `whoMasked` has PARTICIPANT only of those two | "You are not told which treatment you get." |
 | `whoMasked` lists others only | "You know which treatment you get. Some people on the study team don't." |
 | `interventionModel == CROSSOVER` | "People switch between groups during the study." |
+| observational study | "Researchers watch and record; they do not assign a treatment." |
 | `enrollmentInfo.count` present | "The study plans to include {n} people." |
 
 The section shows only those sentences (owner: the study team's wording was too complicated).
