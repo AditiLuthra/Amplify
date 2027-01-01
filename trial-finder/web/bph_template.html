@@ -100,6 +100,16 @@ function emailBox(t){
     el("div",{class:"muted"},"Nothing is sent from this page. If your email app doesn't open, copy the address and message into your email. Share only the health details you're comfortable with."));
 }
 
+function howBox(t){
+  const h=t.how,list=(title,rows,line)=>rows.length?[el("p",{class:"q",style:"margin:12px 0 4px"},title),el("ul",{style:"margin:0;padding-left:20px;font-size:14px;line-height:1.5"},...rows.map(line))]:[];
+  const named=([name,text])=>el("li",{},el("b",{},name.replace(/[.:\s]+$/,"")),text?": "+text:"");
+  return el("details",{class:"how"},el("summary",{},el("b",{},"How the study works")),
+    ...h.lines.map(x=>el("div",{style:"margin-top:8px;font-size:15px"},x)),
+    ...list("The groups",h.groups,named),
+    ...list("What's involved",h.involves,named),
+    ...list("What the study measures, and when",h.measured,([m,w])=>el("li",{},m,w?" ("+w+")":"")),
+    el("div",{class:"muted",style:"margin-top:8px"},"Names and descriptions of groups, treatments and measures are the study team's own words from the registry."));
+}
 function card(t,why){
   const c=el("article",{class:"card"});
   c.append(el("div",{class:"row"},
@@ -108,7 +118,8 @@ function card(t,why){
   c.append(el("h3",{},t.title));
   if(t.ai){c.append(el("div",{class:"muted"},t.official),el("div",{style:"font-size:17px;font-weight:500;line-height:1.45"},t.goal),el("div",{style:"line-height:1.5"},t.desc));}
   else c.append(el("div",{class:"muted"},"We don't have a plain-language summary for this trial yet. This is the registry's own text."),el("div",{style:"line-height:1.5"},t.summary));
-  c.append(el("div",{class:"row"},el("span",{class:"pill",tabindex:"0"},t.phase+" ⓘ",el("span",{class:"box",role:"tooltip"},t.phaseTip))));
+  c.append(el("div",{class:"row"},el("span",{class:"pill",tabindex:"0"},t.phase+" ⓘ",el("span",{class:"box",role:"tooltip"},t.phaseTip)),t.placebo&&el("span",{style:"font-size:14px;font-weight:700"},t.placebo==="Not stated"?"Placebo: not stated":t.placebo)));
+  c.append(howBox(t));
   if(t.early)c.append(el("div",{class:"box1 early"},"This is an early-stage study. It is not designed to prove the treatment works."));
   for(const m of matches(t))c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: you answered yes to "+m.q.short+". "),"The trial's exclusion list says: “"+m.line+"”"));
   if(t.needs&&P.health.planned==="No")c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: this study is for people who need prostate surgery. "),"Its requirements say: “"+t.needs+"”"));

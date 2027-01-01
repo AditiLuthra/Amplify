@@ -448,7 +448,275 @@ Lowest-confidence tag in the spec.
 
 ---
 
+## 3b. "How the study works" (added 2027-01-01, owner request)
+
+A closed section on each card. Registry fields only; study-team text is quoted, never rewritten.
+
+| When | Display string |
+|---|---|
+| 2+ arms, `allocation == RANDOMIZED` | "Which group you're in is decided by chance." |
+| 2+ arms, `NON_RANDOMIZED` | "Groups are not decided by chance." |
+| 2+ arms, `masking == NONE` | "You and the study team know which treatment you get." |
+| `whoMasked` has PARTICIPANT and INVESTIGATOR | "Neither you nor the study doctors know which treatment you get." |
+| `whoMasked` has PARTICIPANT only of those two | "You are not told which treatment you get." |
+| `whoMasked` lists others only | "You know which treatment you get. Some people on the study team don't." |
+| `interventionModel == CROSSOVER` | "People switch between groups during the study." |
+| `enrollmentInfo.count` present | "The study plans to include {n} people." |
+
+Then, verbatim: arm label and description ("The groups"); intervention name and description
+("What's involved", TAG 3 Layer B); primary outcome and time frame ("What the study measures, and when").
+Observational studies show only the enrollment line and the measures. A missing field is left out.
+
+---
+
 ## 4. Completed trials — "What this trial found"
+
+Completed trials with posted results are not dead ends. They tell a user what a
+treatment actually did.
+
+**Eligibility:** `overallStatus == COMPLETED` AND `hasResults == true`.
+
+**Source:** `resultsSection` — `outcomeMeasuresModule` (primary and secondary
+outcomes with values), `adverseEventsModule`, `participantFlowModule`.
+
+**Generation:** on click, not in list view. Summaries are slow and expensive to
+generate for every row, and most users won't want most of them.
+
+**Summary contents** — 3–4 sentences covering:
+1. What the trial tested and in whom
+2. Whether the primary endpoint was met, with the actual numbers
+3. Notable adverse events
+4. Enrollment size
+
+**Framing rule.** Label the section **"What this trial found."** Do **not**
+label results promising, encouraging, or successful. Determining whether a
+result is good requires judging effect size, endpoint selection, and comparator
+choice — an LLM summarizing outcome tables will sometimes call a failed trial
+promising. Summarize neutrally, including when the primary endpoint was missed,
+and let the reader judge (P4).
+
+**Open product question:** whether generation is gated as a premium feature.
+Deferred until usage data exists. Gating the most differentiated feature before
+knowing whether people use it is a known early mistake.
+
+---
+
+## 5. Exclusion rubric
+
+Four confidence tiers. Tier A (structured) and a **clear** Tier B match to a profile answer or chosen filter (D17) may remove a trial from the main list; each shows a reason and an unhide button. Qualified criteria (Tier C) and unasked criteria (Tier D) never hide.
+
+### Tier A — Definite (structured; may hide)
+
+| Check | Fields |
+|---|---|
+| Age outside range | `minimumAge`, `maximumAge` |
+| Sex mismatch | `eligibilityModule.sex` |
+| Healthy-volunteer mismatch | `healthyVolunteers` |
+
+Hidden trials appear under **Excluded Trials** with the specific reason.
+
+### Tier B — Probable (text; hides only when clear, with unhide — D17)
+
+Criterion clearly matches user-provided information, with no qualifier
+("uncontrolled", "severe", "within 5 years" make it Tier C). **Hidden** from the
+main list (D17) with a small red one-line reason and an unhide button; if
+several reasons apply, only the first is shown. The hidden count is always
+visible, the verbatim criterion is available from the reason, and unhides are
+logged anonymously.
+
+### Tier C — Ambiguous (show, flagged)
+
+Criterion contains a qualifier the user has not addressed — "uncontrolled",
+"severe", "active", "unstable", "within the past N months".
+
+**Example.** "Uncontrolled diabetes mellitus (HbA1c > 9%)" is not the same as
+diabetes. A user with well-managed type 2 may qualify. This distinction is the
+entire reason Tier C exists.
+
+### Tier D — Unknown (show, no penalty)
+
+Trial references something we never asked about.
+
+**Also Tier D (v0.6): the user's answer rules the criterion out.** E.g. the
+trial excludes "BMI greater than 33" and the user told us 20; or excludes
+"history of caesarean delivery" and the user told us they've had no surgery.
+No penalty and nothing on the card — it only appears in the full criteria
+list.
+
+### Compound criteria (v0.6)
+
+When a criterion joins several conditions with "or":
+
+- The user meets **any** part we asked about → **Tier B** (one met part is
+  enough to exclude).
+- Otherwise, if some parts were never asked → **Tier C**.
+- Otherwise (every part asked, none met) → **Tier D**.
+
+A prior-procedure list counts as "asked" only for the parts the question
+covered: "no prior surgery" covers myomectomy, C-section, hysterectomy; it
+does **not** cover non-surgical procedures (uterine artery embolization,
+endometrial ablation, focused ultrasound), so those parts stay unasked.
+
+### Display rule
+
+> **Changed in v0.6.** Tiers are **internal only**: they set sort order and
+> which note a card gets. The words "Tier", "A/B/C/D", "probable",
+> "ambiguous" never appear in the UI. See `UI_DECISIONS.md` D6.
+
+Never render "You do not qualify." Per tier:
+
+- **A** — trial moves to **Excluded trials** with a plain one-sentence
+  reason naming the trial's limit and the user's answer (e.g. "This trial is
+  for ages 35 and up. You told us you're 30.") and the override control.
+- **B** — (changed by D17) trial is **hidden** from the main list with a small
+  red reason in plain words (for example "Doesn't allow pregnant patients") and
+  an unhide button; only the first reason is shown. When unhidden, the card
+  carries this note, so the reason is never lost:
+
+  > **This trial may not be open to you.** Its exclusion criteria include:
+  > *"{verbatim criterion sentence}"*
+  > You told us: {user's answer}. If this doesn't describe your situation, this
+  > trial may still be an option.
+
+- **C** — no sort penalty. A lighter note on the card, quoting the trial
+  only (no "You told us" line, so it works for criteria we never asked
+  about):
+
+  > **Worth checking:** this trial excludes *"{verbatim criterion sentence}"*.
+
+- **D** — nothing on the card. Shown only in the trial's full criteria list
+  (verbatim) inside "More about this trial".
+
+A card with several B/C matches shows them all; B notes first.
+
+### Override
+
+Every excluded trial gets a "This doesn't apply to me" control returning it to
+the main list. Overrides are logged anonymously as labeled data for improving
+the matcher.
+
+---
+
+## 6. Parsing eligibility criteria
+
+`eligibilityModule.eligibilityCriteria` is **a single free-text string** — not a
+list, not structured fields. Typical shape:
+
+```
+Inclusion Criteria:
+
+* Age 18 years or older
+* Confirmed diagnosis of moderate to severe plaque psoriasis
+
+Exclusion Criteria:
+
+* Uncontrolled diabetes mellitus (HbA1c > 9%)
+* History of malignancy within 5 years
+```
+
+Convention is loose and unenforced. Some records use different headers, some run
+prose, some omit the split entirely.
+
+**Run once per trial at ingest**, not per user query. Output is
+user-independent and this is the expensive step.
+
+### Stage 1 — Split inclusion from exclusion
+
+Regex on header variants: "Exclusion Criteria", "Exclusion:", "Key Exclusion
+Criteria", "Exclusion criteria include". Records that fail to split go to a
+logged bucket for handling — never silently mangled.
+
+### Stage 2 — Split into atomic criteria
+
+Bullets, numbers, or line breaks. **Preserve verbatim text** for each — the
+display rule in §5 requires the original string.
+
+### Stage 3 — Structure each criterion
+
+```json
+{
+  "verbatim": "Uncontrolled diabetes mellitus (HbA1c > 9%)",
+  "concept": "diabetes",
+  "qualifier": "uncontrolled",
+  "threshold": "HbA1c > 9%",
+  "tier": "C"
+}
+```
+
+The `qualifier` field is what makes Tier C possible. Without it, every diabetic
+is excluded from this trial.
+
+### Concept vocabulary
+
+Accumulate extracted concepts across trials. The same conditions recur
+constantly; after a few thousand records this becomes a reusable map rather than
+a per-trial extraction. The vocabulary is a durable asset and it also generates
+the intake questions in §7.
+
+---
+
+## 7. Intake questions
+
+Derive, don't guess:
+
+1. Pull `eligibilityCriteria` for all trials matching a condition
+2. Extract and count recurring exclusion concepts (§6 vocabulary)
+3. Rank by frequency across the corpus
+4. Ask the top N resolving the most exclusions
+
+Present progressively in a side panel, never as an upfront form. Show what each
+answer buys: *"3 more questions could rule out 40 trials."*
+
+**Phase 1:** questions only, evaluated client-side, ~~nothing stored~~.
+
+> **Correction (v0.5).** "Nothing stored" was too strong. The actual boundary
+> is *nothing leaves the device*: a local-only patient profile (PRD R1b) may
+> persist intake answers in browser storage (`localStorage`/IndexedDB) so a
+> user doesn't re-answer on a later visit. This is still Phase 1 — no privacy
+> architecture decision is needed for data that's never transmitted anywhere.
+> What Phase 1 must not do is send that profile to a server.
+
+**Phase 2:** server-side record storage/upload. Requires privacy architecture
+decided first — state consumer health privacy law (e.g. Washington My Health
+My Data, which carries a private right of action), **not** HIPAA, is the
+binding constraint on a direct-to-consumer tool. The line between Phase 1 and
+Phase 2 is transmission, not persistence.
+
+---
+
+## 8. Versioning
+
+Every tag assignment records spec version and computation date.
+
+| Version | Date | Change |
+|---|---|---|
+| 0.1 | 2026-08-26 | Initial draft |
+| 0.6 | 2026-12-08 | **TAG 5:** criterion 2 narrowed to `INDIV` only (was `{OTHER, INDIV}`); criterion 6 and the "has a control group" fact are unknown when arm data is missing; sponsor type shown in plain words. **§5:** criteria the user's answer rules out are Tier D; rule for compound "or" criteria added. **§5 display rule: tiers are internal only** (`UI_DECISIONS.md` D6). Tier names never shown; per-tier display defined for A/B/C/D. Tier C note quotes the trial only, so it no longer needs a user answer (fixes the "You told us: (not asked)" string found in `reports/eligibility_review_batch_20.md`). File name kept as v0.5 to avoid breaking references. |
+| 0.5 | 2026-09-25 | **Reverted the v0.1 "nothing stored" claim in §7 — too strong.** A local-only patient profile (PRD R1b) may persist intake answers in browser storage; the actual Phase 1/2 boundary is transmission (nothing leaves the device), not persistence. Struck through, not deleted, matching this doc's convention for retracted claims. |
+| 0.4 | 2026-09-24 | **Reverted the v0.3 TAG 4 correction — it was itself wrong.** Milestone 1's live fetch of 501 "uterine fibroids" records (`trial-finder/reports/milestone_1_status.md`) found `overallStatus == UNKNOWN` on 97/501 records (19.4%), confirmed on `NCT03134157`. `UNKNOWN` is real, stored, and common — added back to the enum. TAG 4 now checks `overallStatus == UNKNOWN` directly (highest confidence, it's the registry's own determination) with the v0.3 derived-staleness heuristic kept as a supplementary signal for records the registry hasn't relabeled yet, gated on `overallStatus != UNKNOWN`. `UNKNOWN` routes to Excluded Trials with `lastKnownStatus` shown as supporting detail. |
+| 0.3 | 2026-08-26 | **API verified against v2 field reference.** ~~Corrected TAG 4: `overallStatus == UNKNOWN` does not exist in API v2 — staleness now derived from `statusVerifiedDate` + status + completion date.~~ (Reverted in 0.4 — this was wrong.) Added `ENROLLING_BY_INVITATION` handling. Added TAG 4b Expanded Access. Added `isUnapprovedDevice` as 8th oversight criterion. Added `COMBINATION_PRODUCT` to burden ladder. Added `referencesModule`, `centralContacts`, `stdAges`, `geoPoint` to data source table. Added API mechanics section (cursor pagination, fields-parameter casing, `query.patient`, `filter.geo`). |
+| 0.2 | 2026-08-26 | P2 revised to permit rubric-based judgments; P6 added. TAG 3 split into category/explanation/rank layers with 6-level burden ladder and device disambiguation. TAG 5 rubric named and labeled. §4 completed-trials results summary added. §6 eligibility parsing pipeline added. |
+
+---
+
+## 9. Known gaps
+
+- `PROCEDURE` not yet split by invasiveness (§3, TAG 3)
+- Sponsor-level track record not yet used in TAG 5 — FDA warning letters, prior
+  results-posting history, and PubMed publication history are stronger evidence
+  than any single trial record. Natural Phase 2 upgrade; architecture should
+  leave room.
+- `briefTitle` is often jargon-heavy and may need patient-facing rewriting
+- ~~Field names in §2 unverified~~ — verified 2026-08-26 against API v2 field reference
+- ~~`overallStatus == UNKNOWN` does not exist in API v2 (TAG 4)~~ — this v0.3 claim was
+  wrong; reverted in v0.4 after Milestone 1's live fetch found it on 19.4% of
+  a 501-record sample. See §3 TAG 4 and the versioning table.
+- ~~"nothing stored" in Phase 1 intake (§7)~~ — too strong; reverted in v0.5.
+  Local-only browser storage is fine in Phase 1 (PRD R1b); only server
+  transmission is gated behind the Phase 2 privacy decision.
+- `query.patient` (patient-friendly search) untested against `query.cond` — may materially improve results for our users
+- `referencesModule[].pmid` linkage to published papers not yet used; relevant to the disease landscape view
+ — "What this trial found"
 
 Completed trials with posted results are not dead ends. They tell a user what a
 treatment actually did.

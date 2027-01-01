@@ -118,6 +118,39 @@ def impact(qid, trials):
     return max(sum(a in t["hide"].get(qid, {}) for t in trials) for a in ("Yes", "No")) / len(trials)
 
 
+def how_it_works(p, observational):
+    """"How the study works" (spec section 3b). Registry facts; study-team text is quoted, not rewritten."""
+    design = p.get("designModule", {})
+    info = design.get("designInfo", {})
+    arms = p.get("armsInterventionsModule", {})
+    groups = arms.get("armGroups", [])
+    lines = []
+    if not observational and len(groups) > 1:
+        lines += {"RANDOMIZED": ["Which group you're in is decided by chance."],
+                  "NON_RANDOMIZED": ["Groups are not decided by chance."]}.get(info.get("allocation"), [])
+        mask = info.get("maskingInfo", {})
+        who = set(mask.get("whoMasked", []))
+        if mask.get("masking") == "NONE":
+            lines.append("You and the study team know which treatment you get.")
+        elif "PARTICIPANT" in who:
+            lines.append("Neither you nor the study doctors know which treatment you get."
+                         if "INVESTIGATOR" in who else "You are not told which treatment you get.")
+        elif who:
+            lines.append("You know which treatment you get. Some people on the study team don't.")
+        if info.get("interventionModel") == "CROSSOVER":
+            lines.append("People switch between groups during the study.")
+    n = design.get("enrollmentInfo", {}).get("count")
+    if n:
+        lines.append(f"The study plans to include {n:,} people.")
+    return {
+        "lines": lines,
+        "groups": [] if observational else [[g.get("label", ""), g.get("description", "")] for g in groups],
+        "involves": [] if observational else [[i.get("name", ""), i.get("description", "")] for i in arms.get("interventions", [])],
+        "measured": [[o.get("measure", ""), o.get("timeFrame", "")]
+                     for o in p.get("outcomesModule", {}).get("primaryOutcomes", [])],
+    }
+
+
 def entries(raw, card_file, today, cities, bph):
     """Open trials with a card record. The prostate questions and hide lists apply to BPH only."""
     studies = json.loads((ROOT / raw).read_text())["studies"]
@@ -177,6 +210,8 @@ def entries(raw, card_file, today, cities, bph):
             "hide": hide_rules(nct, text) if bph else {},
             "needs": inclusion_line(text) if bph and nct[3:] in NEEDS.split() else None,
             "sites": sites,
+            "placebo": None if observational else tags["tag2_placebo"].get("label", "Not stated"),
+            "how": how_it_works(p, observational),
             "conditions": conditions.get("conditions", []),
             "search": None if bph else " ".join(conditions.get("conditions", []) + conditions.get("keywords", [])
                                                  + [ident["briefTitle"], card["short_title"]]).lower(),
