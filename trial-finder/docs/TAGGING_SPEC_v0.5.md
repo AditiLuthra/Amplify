@@ -463,9 +463,9 @@ A closed section on each card. Registry fields only; study-team text is quoted, 
 | `interventionModel == CROSSOVER` | "People switch between groups during the study." |
 | `enrollmentInfo.count` present | "The study plans to include {n} people." |
 
-Then, verbatim: arm label and description ("The groups"); intervention name and description
-("What's involved", TAG 3 Layer B); primary outcome and time frame ("What the study measures, and when").
-Observational studies show only the enrollment line and the measures. A missing field is left out.
+The section shows only those sentences (owner: the study team's wording was too complicated).
+Arm labels and descriptions, intervention descriptions (TAG 3 Layer B) and primary outcomes with time
+frames stay available, verbatim, with the original registry text. A missing field is left out.
 
 ---
 

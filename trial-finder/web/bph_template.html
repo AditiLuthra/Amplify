@@ -101,14 +101,14 @@ function emailBox(t){
 }
 
 function howBox(t){
-  const h=t.how,list=(title,rows,line)=>rows.length?[el("p",{class:"q",style:"margin:12px 0 4px"},title),el("ul",{style:"margin:0;padding-left:20px;font-size:14px;line-height:1.5"},...rows.map(line))]:[];
-  const named=([name,text])=>el("li",{},el("b",{},name.replace(/[.:\s]+$/,"")),text?": "+text:"");
+  if(!t.how.lines.length)return"";
   return el("details",{class:"how"},el("summary",{},el("b",{},"How the study works")),
-    ...h.lines.map(x=>el("div",{style:"margin-top:8px;font-size:15px"},x)),
-    ...list("The groups",h.groups,named),
-    ...list("What's involved",h.involves,named),
-    ...list("What the study measures, and when",h.measured,([m,w])=>el("li",{},m,w?" ("+w+")":"")),
-    el("div",{class:"muted",style:"margin-top:8px"},"Names and descriptions of groups, treatments and measures are the study team's own words from the registry."));
+    el("ul",{style:"margin:8px 0 0;padding-left:20px;font-size:15px;line-height:1.6"},...t.how.lines.map(x=>el("li",{},x))));
+}
+// the study team's own wording, kept with the other registry text
+function teamText(t){
+  const h=t.how,block=(title,rows)=>rows.length?"\n\n"+title+"\n"+rows.map(([a,b])=>"- "+a+(b?": "+b:"")).join("\n"):"";
+  return block("THE GROUPS",h.groups)+block("WHAT'S INVOLVED",h.involves)+block("WHAT THE STUDY MEASURES, AND WHEN",h.measured);
 }
 function card(t,why){
   const c=el("article",{class:"card"});
@@ -132,7 +132,7 @@ function card(t,why){
   c.append(el("div",{class:"row"},save,contact));
   if(writing.has(t.id))c.append(emailBox(t));
   if(t.caution)c.append(el("div",{class:"box1 caution"},el("b",{},"Take caution"),el("div",{},"This study meets "+t.caution.length+" of the factors we review: "+t.caution.join("; ")+". ",el("a",{href:"#criteria",onclick:()=>{$("#criteria").open=true}},"See our criteria")),el("div",{class:"muted",style:"color:#5C4A12"},"This comes from our own analysis against criteria that are still in development. We don't always get this right, and it is not a finding or statement of fact about this study or its sponsor. Please check the registry record and ask the study team.")));
-  c.append(el("details",{},el("summary",{},(t.ai?"Summary written with AI to be easier to read. ":"")+"Original registry text and eligibility rules"),el("pre",{},t.official+"\n\n"+t.summary+"\n\n"+t.elig),el("a",{href:url,target:"_blank",rel:"noopener"},"Open "+t.id+" on ClinicalTrials.gov")));
+  c.append(el("details",{},el("summary",{},(t.ai?"Summary written with AI to be easier to read. ":"")+"Original registry text and eligibility rules"),el("pre",{},t.official+"\n\n"+t.summary+teamText(t)+"\n\n"+t.elig),el("a",{href:url,target:"_blank",rel:"noopener"},"Open "+t.id+" on ClinicalTrials.gov")));
   return c;
 }
 
