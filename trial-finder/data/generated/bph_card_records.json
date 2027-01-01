@@ -823,7 +823,7 @@
    "subcategory": null,
    "short_title": "Removing a urinary catheter after 3 days or 14 days in men unable to urinate suddenly",
    "goal": "Determine whether removing the catheter after 3 days works as well as after 14 days in men with acute urinary retention.",
-   "description": "All men have a catheter (a thin tube that drains the bladder) placed and take an alpha-blocker, a medicine for the prostate. They are then assigned by chance to have the catheter removed after 3 or 14 days, to see if they can urinate without it. Researchers also compare complications, quality of life and costs.",
+   "description": "All men have a catheter (a thin tube that drains the bladder) placed and take an alpha-blocker, a medicine for the prostate. The catheter is then removed after either 3 or 14 days, to see if they can urinate without it. Researchers also compare complications, quality of life and costs.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
@@ -972,7 +972,14 @@
    "cost_usd": 0.01018,
    "batch": false,
    "review_status": "escalated_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "They are then assigned by chance to have the catheter removed after 3 or 14 days, to see if they can urinate without it."
+    }
+   ]
   }
  },
  "NCT07592299": {
@@ -995,7 +1002,7 @@
    "subcategory": null,
    "short_title": "Testing a new pulsed field ablation device for urinary symptoms caused by an enlarged prostate",
    "goal": "Investigate whether the ALPFA GRAIL pulsed field ablation system is safe and improves urinary symptoms in men with an enlarged prostate.",
-   "description": "Men are assigned by chance to either the device treatment or a sham procedure that looks like treatment but does not deliver it. The device is placed into the prostate through a flexible cystoscope while under anesthesia, and participants have follow-up visits over 12 months, with longer follow-up planned. Men in the sham group may later choose to receive the treatment after 3 months.",
+   "description": "The study compares the device treatment with a sham procedure that looks like treatment but does not deliver it. The device is placed into the prostate through a flexible cystoscope while under anesthesia, and participants have follow-up visits over 12 months, with longer follow-up planned. Men in the sham group may later choose to receive the treatment after 3 months.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -1105,7 +1112,14 @@
    "cost_usd": 0.00141,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men are assigned by chance to either the device treatment or a sham procedure that looks like treatment but does not deliver it."
+    }
+   ]
   }
  },
  "NCT05531240": {
@@ -1128,7 +1142,7 @@
    "subcategory": null,
    "short_title": "Prostate artery embolization vs. surgery for urinary symptoms of an enlarged prostate",
    "goal": "Compare prostate artery embolization with surgery (TURP) for urinary symptoms and costs in men with an enlarged prostate.",
-   "description": "Men are randomly assigned by chance to either prostate artery embolization (PAE), which uses very small particles delivered through thin tubes into the blood vessels that supply the prostate, or transurethral resection of the prostate (TURP), an operation under general or regional anesthesia in which a tool inserted through the urethra cuts away prostate tissue. Over 24 months, researchers will track urinary symptoms with a questionnaire, health care costs, complications, erectile function and quality of life.",
+   "description": "The study compares prostate artery embolization (PAE), which uses very small particles delivered through thin tubes into the blood vessels that supply the prostate, with transurethral resection of the prostate (TURP), an operation under general or regional anesthesia in which a tool inserted through the urethra cuts away prostate tissue. Over 24 months, researchers will track urinary symptoms with a questionnaire, health care costs, complications, erectile function and quality of life.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
@@ -1252,7 +1266,14 @@
    "cost_usd": 0.00192,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men are randomly assigned by chance to either prostate artery embolization (PAE), which uses very small particles delivered through thin tubes into the blood vessels that supply the prostate, or transurethral resection of the prostate (TURP), an operation under general or regional anesthesia in which a tool inserted through the urethra cuts away prostate tissue."
+    }
+   ]
   }
  },
  "NCT06839768": {
@@ -1275,7 +1296,7 @@
    "subcategory": null,
    "short_title": "Smaller-instrument versus standard laser surgery to treat enlarged prostate",
    "goal": "Determine whether smaller-instrument laser surgery reduces stress urinary incontinence compared with standard surgery in men with enlarged prostate.",
-   "description": "Men with an enlarged prostate causing urinary symptoms are assigned by chance to one of two versions of an operation that removes prostate tissue through a telescope passed through the urethra. One version uses a thinner instrument (22 Ch) and the standard version uses a wider one (26 Ch), and both use a thulium fiber laser. Researchers will track urine leakage with physical strain at one month, along with narrowing of the urethra, blood loss, operating time and complications.",
+   "description": "For men with an enlarged prostate causing urinary symptoms, the study compares two versions of an operation that removes prostate tissue through a telescope passed through the urethra. One version uses a thinner instrument (22 Ch) and the standard version uses a wider one (26 Ch), and both use a thulium fiber laser. Researchers will track urine leakage with physical strain at one month, along with narrowing of the urethra, blood loss, operating time and complications.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -1373,7 +1394,14 @@
    "cost_usd": 0.001717,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with an enlarged prostate causing urinary symptoms are assigned by chance to one of two versions of an operation that removes prostate tissue through a telescope passed through the urethra."
+    }
+   ]
   }
  },
  "NCT06051942": {
@@ -2242,7 +2270,7 @@
    "subcategory": null,
    "short_title": "Three prostate surgery techniques for men with a very large, enlarged prostate",
    "goal": "Compare how safe and effective three different keyhole prostate operations are for men with a large prostate and severe urinary symptoms.",
-   "description": "Men with benign prostatic hyperplasia (a non-cancerous enlarged prostate) whose medicines did not work well enough are assigned by chance to one of three operations. Each removes the enlarged inner part of the prostate through the urinary tract, using either a thulium fiber laser, a holmium laser or bipolar electrical energy. Researchers will track urinary symptoms, quality of life, urine flow and bladder emptying for 6 months after surgery.",
+   "description": "For men with benign prostatic hyperplasia (a non-cancerous enlarged prostate) whose medicines did not work well enough, the study compares three operations. Each removes the enlarged inner part of the prostate through the urinary tract, using either a thulium fiber laser, a holmium laser or bipolar electrical energy. Researchers will track urinary symptoms, quality of life, urine flow and bladder emptying for 6 months after surgery.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -2352,7 +2380,14 @@
    "cost_usd": 0.026659,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with benign prostatic hyperplasia (a non-cancerous enlarged prostate) whose medicines did not work well enough are assigned by chance to one of three operations."
+    }
+   ]
   }
  },
  "NCT06161506": {
@@ -2820,7 +2855,7 @@
    "subcategory": "Exercise",
    "short_title": "Pelvic floor exercises for urinary symptoms after surgery for an enlarged prostate",
    "goal": "Investigate whether pelvic floor muscle exercises improve urinary symptoms after surgery for benign prostatic hyperplasia (non-cancerous prostate enlargement).",
-   "description": "People already having prostate surgery are randomly assigned (by chance) to usual care or to usual care plus pelvic floor muscle exercises. The exercises are taught before surgery, then resumed one week afterward for four weeks, with guidance and an exercise log. Symptoms are checked before surgery and at 1, 4 and 8 weeks afterward.",
+   "description": "For people already having prostate surgery, the study compares usual care with usual care plus pelvic floor muscle exercises. The exercises are taught before surgery, then resumed one week afterward for four weeks, with guidance and an exercise log. Symptoms are checked before surgery and at 1, 4 and 8 weeks afterward.",
    "category_label": "Lifestyle - Exercise",
    "subcategory_off_list": false
   },
@@ -2963,7 +2998,14 @@
    "cost_usd": 0.020248,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "People already having prostate surgery are randomly assigned (by chance) to usual care or to usual care plus pelvic floor muscle exercises."
+    }
+   ]
   }
  },
  "NCT07789041": {
@@ -2986,7 +3028,7 @@
    "subcategory": null,
    "short_title": "PuraStat gel to control bleeding after Aquablation for an enlarged prostate",
    "goal": "Evaluate whether PuraStat gel after Aquablation reduces blood in the urine for people with an enlarged prostate.",
-   "description": "People already scheduled for Aquablation, a prostate procedure, are randomized (assigned by chance) to receive PuraStat gel afterwards or not. Researchers will grade the amount of blood in the urine 1 to 3 hours after surgery and look at same-day discharge. PuraStat is approved for other uses, and its use here is investigational.",
+   "description": "For people already scheduled for Aquablation, a prostate procedure, the study compares applying PuraStat gel afterwards with not applying it. Researchers will grade the amount of blood in the urine 1 to 3 hours after surgery and look at same-day discharge. PuraStat is approved for other uses, and its use here is investigational.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -3130,7 +3172,14 @@
    "cost_usd": 0.015301,
    "batch": false,
    "review_status": "escalated_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "People already scheduled for Aquablation, a prostate procedure, are randomized (assigned by chance) to receive PuraStat gel afterwards or not."
+    }
+   ]
   }
  },
  "NCT07555756": {
@@ -3640,7 +3689,7 @@
    "subcategory": null,
    "short_title": "Ejaculation-sparing laser surgery for enlarged prostate, compared with standard laser surgery",
    "goal": "Determine whether a modified laser surgery for enlarged prostate preserves ejaculation in sexually active men.",
-   "description": "Men who are already scheduled for laser surgery for an enlarged prostate are assigned by chance to either standard laser surgery or a modified version that leaves part of the front tip of the prostate untouched. Researchers want to learn how often retrograde ejaculation occurs (semen passing back into the bladder instead of out of the body) and how satisfied men are with ejaculation over one year, while also tracking urinary and sexual satisfaction. Researchers hope the modified technique will help men keep normal ejaculation.",
+   "description": "For men already scheduled for laser surgery for an enlarged prostate, the study compares standard laser surgery with a modified version that leaves part of the front tip of the prostate untouched. Researchers want to learn how often retrograde ejaculation occurs (semen passing back into the bladder instead of out of the body) and how satisfied men are with ejaculation over one year, while also tracking urinary and sexual satisfaction. Researchers hope the modified technique will help men keep normal ejaculation.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -3743,7 +3792,14 @@
    "cost_usd": 0.001918,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men who are already scheduled for laser surgery for an enlarged prostate are assigned by chance to either standard laser surgery or a modified version that leaves part of the front tip of the prostate untouched."
+    }
+   ]
   }
  },
  "NCT04560907": {
@@ -3766,7 +3822,7 @@
    "subcategory": null,
    "short_title": "Aquablation compared with holmium laser surgery for enlarged prostate in medium to large prostates",
    "goal": "Determine whether aquablation is no less effective and safe than holmium laser surgery for medium to large prostates.",
-   "description": "Benign prostatic hyperplasia (an enlarged prostate) is treated surgically when needed. Men are randomly assigned by chance to aquablation, which removes prostate tissue using a guided high-pressure saline jet, or to holmium laser enucleation of the prostate (HoLEP), which removes tissue with a laser under general anesthesia (medicine that puts the patient to sleep). Urinary symptoms are tracked with the International Prostate Symptom Score questionnaire over 6 months.",
+   "description": "Benign prostatic hyperplasia (an enlarged prostate) is treated surgically when needed. The study compares aquablation, which removes prostate tissue using a guided high-pressure saline jet, with holmium laser enucleation of the prostate (HoLEP), which removes tissue with a laser under general anesthesia (medicine that puts the patient to sleep). Urinary symptoms are tracked with the International Prostate Symptom Score questionnaire over 6 months.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -3870,7 +3926,14 @@
    "cost_usd": 0.00191,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men are randomly assigned by chance to aquablation, which removes prostate tissue using a guided high-pressure saline jet, or to holmium laser enucleation of the prostate (HoLEP), which removes tissue with a laser under general anesthesia (medicine that puts the patient to sleep)."
+    }
+   ]
   }
  },
  "NCT07585552": {
@@ -4910,7 +4973,7 @@
    "subcategory": null,
    "short_title": "Laser prostate surgery with or without a bladder neck cut for men with a small enlarged prostate",
    "goal": "Compare laser prostate surgery alone with laser surgery plus a bladder neck incision in men who have a small enlarged prostate.",
-   "description": "All men in this study have surgery for an enlarged prostate (benign prostatic hyperplasia) using a thulium laser to remove prostate tissue. They are randomly assigned to have this alone or with one added small cut at the bladder neck, the opening where the bladder meets the urethra. Urine flow and symptoms are checked up to 6 months after the operation.",
+   "description": "All men in this study have surgery for an enlarged prostate (benign prostatic hyperplasia) using a thulium laser to remove prostate tissue. The study compares this alone with the same operation plus one small cut at the bladder neck, the opening where the bladder meets the urethra. Urine flow and symptoms are checked up to 6 months after the operation.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -5078,7 +5141,14 @@
    "cost_usd": 0.013573,
    "batch": false,
    "review_status": "escalated_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "They are randomly assigned to have this alone or with one added small cut at the bladder neck, the opening where the bladder meets the urethra."
+    }
+   ]
   }
  },
  "NCT06601179": {
@@ -5274,7 +5344,7 @@
    "subcategory": null,
    "short_title": "Tamsulosin alone or with tadalafil for urinary symptoms from an enlarged prostate",
    "goal": "Compare tamsulosin alone with tamsulosin plus tadalafil at two doses for urinary symptoms in men with an enlarged prostate.",
-   "description": "Men aged over 45 with an enlarged prostate (benign prostatic hyperplasia) and moderate to severe urinary symptoms are assigned by chance to one of three groups. Each group takes tamsulosin once daily, either alone or with tadalafil at 2.5 mg or 5 mg once daily. Symptoms, quality of life and side effects are followed for 12 weeks, and researchers want to see whether the lower tadalafil dose gives enough symptom relief with fewer side effects.",
+   "description": "Men aged over 45 with an enlarged prostate (benign prostatic hyperplasia) and moderate to severe urinary symptoms may take part. The study compares three groups. Each group takes tamsulosin once daily, either alone or with tadalafil at 2.5 mg or 5 mg once daily. Symptoms, quality of life and side effects are followed for 12 weeks, and researchers want to see whether the lower tadalafil dose gives enough symptom relief with fewer side effects.",
    "cleaned_fields": [
     "description"
    ],
@@ -5367,7 +5437,14 @@
    "cost_usd": 0.008941,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men aged over 45 with an enlarged prostate (benign prostatic hyperplasia) and moderate to severe urinary symptoms are assigned by chance to one of three groups."
+    }
+   ]
   }
  },
  "NCT07580404": {
@@ -5390,7 +5467,7 @@
    "subcategory": null,
    "short_title": "Emsella chair to reduce temporary urine leakage after prostate laser surgery (HoLEP)",
    "goal": "Investigate whether Emsella chair pelvic floor treatments, given before or after prostate laser surgery, can reduce temporary urine leakage.",
-   "description": "People already having HoLEP (a laser surgery to treat an enlarged prostate) are assigned by chance to Kegel exercises alone, Emsella chair sessions before surgery, or Emsella chair sessions after surgery. The chair is a non-invasive treatment for the pelvic floor muscles, with six 30-minute sessions over 3 weeks, and symptoms are followed with questionnaires for 12 weeks after surgery.",
+   "description": "For people already having HoLEP (a laser surgery to treat an enlarged prostate), the study compares Kegel exercises alone, Emsella chair sessions before surgery and Emsella chair sessions after surgery. The chair is a non-invasive treatment for the pelvic floor muscles, with six 30-minute sessions over 3 weeks, and symptoms are followed with questionnaires for 12 weeks after surgery.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -5529,7 +5606,14 @@
    "cost_usd": 0.010152,
    "batch": false,
    "review_status": "escalated_passed",
-   "generated_at": "2026-12-30T17:26:47+00:00"
+   "generated_at": "2026-12-30T17:26:47+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "People already having HoLEP (a laser surgery to treat an enlarged prostate) are assigned by chance to Kegel exercises alone, Emsella chair sessions before surgery, or Emsella chair sessions after surgery."
+    }
+   ]
   }
  },
  "NCT07870759": {
@@ -7894,7 +7978,7 @@
    "subcategory": null,
    "short_title": "Adalimumab, an anti-inflammatory drug, to relieve urinary symptoms from enlarged prostate",
    "goal": "Investigate whether adalimumab, an anti-inflammatory drug, can relieve urinary symptoms and reduce inflammation in men with an enlarged prostate.",
-   "description": "Participants are randomly assigned by chance to receive either adalimumab, given as an injection under the skin every 2 weeks for 6 doses, or a saline placebo injection on the same schedule. Adalimumab is approved for other conditions but not yet for enlarged prostate. The study lasts about 24 weeks and includes questionnaires about urinary symptoms and measurements of urine flow. Researchers hope the drug may provide symptom relief or reduce prostate inflammation, but this is not yet known.",
+   "description": "The study compares adalimumab, given as an injection under the skin every 2 weeks for 6 doses, with a saline placebo injection on the same schedule. Adalimumab is approved for other conditions but not yet for enlarged prostate. The study lasts about 24 weeks and includes questionnaires about urinary symptoms and measurements of urine flow. Researchers hope the drug may provide symptom relief or reduce prostate inflammation, but this is not yet known.",
    "cleaned_fields": [
     "description"
    ],
@@ -8092,7 +8176,14 @@
    "cost_usd": 0.001076,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned by chance to receive either adalimumab, given as an injection under the skin every 2 weeks for 6 doses, or a saline placebo injection on the same schedule."
+    }
+   ]
   }
  },
  "NCT06511141": {
@@ -8294,7 +8385,7 @@
    "subcategory": null,
    "short_title": "Surgeon learning curves for two holmium laser prostate surgery techniques",
    "goal": "Compare how many cases surgeons need to become proficient at two laser prostate surgery techniques.",
-   "description": "People who need surgery for a non-cancerous enlargement of the prostate that blocks urine flow are assigned by chance (randomized) to one of two versions of laser surgery. In one version the tissue is removed in three pieces, and in the other it is removed in a single piece, both through the urethra using a scope. The trial looks at how many operations surgeons need before their results level off, since they have no prior experience with either technique.",
+   "description": "For people who need surgery for a non-cancerous enlargement of the prostate that blocks urine flow, the study compares two versions of laser surgery. In one version the tissue is removed in three pieces, and in the other it is removed in a single piece, both through the urethra using a scope. The trial looks at how many operations surgeons need before their results level off, since they have no prior experience with either technique.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -8398,7 +8489,14 @@
    "cost_usd": 0.001509,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "People who need surgery for a non-cancerous enlargement of the prostate that blocks urine flow are assigned by chance (randomized) to one of two versions of laser surgery."
+    }
+   ]
   }
  },
  "NCT07417449": {
@@ -8706,7 +8804,7 @@
    "subcategory": null,
    "short_title": "Two office-based device treatments for urinary symptoms caused by an enlarged prostate",
    "goal": "Determine whether microwave-and-balloon treatment relieves enlarged prostate urinary symptoms as well as prostate implants.",
-   "description": "Men aged 50 to 80 whose symptoms were not controlled by oral medicines are randomized (assigned by chance) to one of two same-day office procedures: a microwave and balloon device, or small permanent implants that hold the urethra open. Participants stop their prostate medicines for 2 to 4 weeks beforehand, then have follow-up visits over 12 months with symptom scores, flow tests and bladder scans.",
+   "description": "For men aged 50 to 80 whose symptoms were not controlled by oral medicines, the study compares two same-day office procedures: a microwave and balloon device, and small permanent implants that hold the urethra open. Participants stop their prostate medicines for 2 to 4 weeks beforehand, then have follow-up visits over 12 months with symptom scores, flow tests and bladder scans.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -8960,7 +9058,14 @@
    "cost_usd": 0.021215,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men aged 50 to 80 whose symptoms were not controlled by oral medicines are randomized (assigned by chance) to one of two same-day office procedures: a microwave and balloon device, or small permanent implants that hold the urethra open."
+    }
+   ]
   }
  },
  "NCT00159406": {
@@ -9888,7 +9993,7 @@
    "subcategory": null,
    "short_title": "Low-power HOLEP surgery versus TURP surgery for enlarged prostate blocking urine flow",
    "goal": "Compare whether low-power HOLEP or TURP surgery improves urinary symptoms in men with an enlarged prostate.",
-   "description": "Men aged 50 and over with urinary problems caused by an enlarged prostate will be assigned by chance (randomized) to one of two operations: low-power HOLEP, a type of prostate operation, or TURP (transurethral resection of the prostate). Researchers will track urinary symptoms using the International Prostate Symptom Score (IPSS), a 7-question score, over 6 months.",
+   "description": "For men aged 50 and over with urinary problems caused by an enlarged prostate, the study compares two operations: low-power HOLEP, a type of prostate operation, and TURP (transurethral resection of the prostate). Researchers will track urinary symptoms using the International Prostate Symptom Score (IPSS), a 7-question score, over 6 months.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -9993,7 +10098,14 @@
    "cost_usd": 0.001269,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men aged 50 and over with urinary problems caused by an enlarged prostate will be assigned by chance (randomized) to one of two operations: low-power HOLEP, a type of prostate operation, or TURP (transurethral resection of the prostate)."
+    }
+   ]
   }
  },
  "NCT06849258": {
@@ -10314,7 +10426,7 @@
    "subcategory": null,
    "short_title": "Water vapor thermal treatment for an enlarged prostate causing urinary symptoms",
    "goal": "Investigate whether water vapor treatment improves urinary symptoms in men with an enlarged prostate compared with a sham procedure.",
-   "description": "Men are assigned by chance to either the water vapor treatment or a sham treatment, which is a cystoscopy (a thin tube with a lens passed through the urethra into the bladder) without the treatment itself. The water vapor system delivers controlled doses of heat-carrying vapor into excess prostate tissue, where the tissue is destroyed and gradually absorbed or passed out in urine. Urinary symptoms are scored with a questionnaire, and men in the sham group may choose to receive the treatment 3 months later.",
+   "description": "The study compares the water vapor treatment with a sham treatment, which is a cystoscopy (a thin tube with a lens passed through the urethra into the bladder) without the treatment itself. The water vapor system delivers controlled doses of heat-carrying vapor into excess prostate tissue, where the tissue is destroyed and gradually absorbed or passed out in urine. Urinary symptoms are scored with a questionnaire, and men in the sham group may choose to receive the treatment 3 months later.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -10428,7 +10540,14 @@
    "cost_usd": 0.001502,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men are assigned by chance to either the water vapor treatment or a sham treatment, which is a cystoscopy (a thin tube with a lens passed through the urethra into the bladder) without the treatment itself."
+    }
+   ]
   }
  },
  "NCT06983444": {
@@ -10451,7 +10570,7 @@
    "subcategory": null,
    "short_title": "Two bipolar surgeries for enlarged prostate (benign prostatic hyperplasia): resection versus enucleation",
    "goal": "Compare whether bipolar resection or bipolar enucleation relieves urinary symptoms in men with an enlarged prostate.",
-   "description": "Men with an enlarged prostate who need surgery are randomly assigned (by chance) to one of two operations performed through the urethra with a camera-guided instrument and an electrical loop. Bipolar resection (TURP) cuts away prostate tissue in pieces, while bipolar enucleation (TUEP) removes the enlarged tissue along its natural boundary. Both are done under spinal or general anesthesia as usual care, and participants are followed for at least 6 months to see whether they become free of a urinary catheter and urinary symptoms.",
+   "description": "For men with an enlarged prostate who need surgery, the study compares two operations performed through the urethra with a camera-guided instrument and an electrical loop. Bipolar resection (TURP) cuts away prostate tissue in pieces, while bipolar enucleation (TUEP) removes the enlarged tissue along its natural boundary. Both are done under spinal or general anesthesia as usual care, and participants are followed for at least 6 months to see whether they become free of a urinary catheter and urinary symptoms.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -10582,7 +10701,14 @@
    "cost_usd": 0.001852,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with an enlarged prostate who need surgery are randomly assigned (by chance) to one of two operations performed through the urethra with a camera-guided instrument and an electrical loop."
+    }
+   ]
   }
  },
  "NCT07669337": {
@@ -11379,7 +11505,7 @@
    "subcategory": null,
    "short_title": "Comparing two device treatments for urinary symptoms from an enlarged prostate",
    "goal": "Compare a drug-coated catheter system with water vapor therapy for urinary symptoms caused by an enlarged prostate.",
-   "description": "Men with an enlarged prostate (benign prostatic hyperplasia) are randomized (assigned by chance) to one of two treatments. One uses two catheters (thin tubes) to widen the urethra and leave a drug coating. The other uses heated water vapor. Researchers will compare how many people are free of a catheter 3 days after treatment, and any side effects.",
+   "description": "For men with an enlarged prostate (benign prostatic hyperplasia), the study compares two treatments. One uses two catheters (thin tubes) to widen the urethra and leave a drug coating. The other uses heated water vapor. Researchers will compare how many people are free of a catheter 3 days after treatment, and any side effects.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -11583,7 +11709,14 @@
    "cost_usd": 0.020136,
    "batch": false,
    "review_status": "escalated_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with an enlarged prostate (benign prostatic hyperplasia) are randomized (assigned by chance) to one of two treatments."
+    }
+   ]
   }
  },
  "NCT07728071": {
@@ -11904,7 +12037,7 @@
    "subcategory": null,
    "short_title": "Temporary iTind implant compared with UroLift for urinary symptoms from an enlarged prostate",
    "goal": "Compare the safety and effectiveness of a temporary iTind implant with UroLift in men with an enlarged prostate.",
-   "description": "Men with an enlarged prostate (benign prostatic hyperplasia, a non-cancerous growth that can cause urinary symptoms) will be randomly assigned by chance to one of two minimally invasive treatments. One group receives the iTind, a temporary implant left in place for 5 to 7 days to reshape the tube that carries urine, while the other receives UroLift, which places permanent implants in the prostate. Symptoms and side effects are tracked through questionnaires and follow-up visits for up to 36 months.",
+   "description": "For men with an enlarged prostate (benign prostatic hyperplasia, a non-cancerous growth that can cause urinary symptoms), the study compares two minimally invasive treatments. One group receives the iTind, a temporary implant left in place for 5 to 7 days to reshape the tube that carries urine, while the other receives UroLift, which places permanent implants in the prostate. Symptoms and side effects are tracked through questionnaires and follow-up visits for up to 36 months.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -12009,7 +12142,14 @@
    "cost_usd": 0.002069,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with an enlarged prostate (benign prostatic hyperplasia, a non-cancerous growth that can cause urinary symptoms) will be randomly assigned by chance to one of two minimally invasive treatments."
+    }
+   ]
   }
  },
  "NCT07733934": {
@@ -12138,7 +12278,7 @@
    "subcategory": null,
    "short_title": "Coenzyme Q10 pill (Ralivia) compared with a dummy pill (placebo) for benign prostate enlargement",
    "goal": "Investigate whether daily Coenzyme Q10 pills (Ralivia) improve urinary symptoms in men with benign prostate enlargement.",
-   "description": "Participants are randomly assigned (by chance) to take either one Ralivia pill or one placebo (dummy) pill each day for three months. Urinary symptoms are rated on questionnaires, and urine flow, prostate size and blood tests are checked at 6 and 12 weeks, with any side effects recorded. The study is run by a urology department in Thessaloniki, Greece.",
+   "description": "Participants take either one Ralivia pill or one placebo (dummy) pill each day for three months. Urinary symptoms are rated on questionnaires, and urine flow, prostate size and blood tests are checked at 6 and 12 weeks, with any side effects recorded. The study is run by a urology department in Thessaloniki, Greece.",
    "category_label": "Supplement",
    "subcategory_off_list": false
   },
@@ -12237,7 +12377,14 @@
    "cost_usd": 0.001864,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned (by chance) to take either one Ralivia pill or one placebo (dummy) pill each day for three months."
+    }
+   ]
   }
  },
  "NCT05400980": {
@@ -13446,7 +13593,7 @@
    "subcategory": null,
    "short_title": "Water vapor therapy compared with prostate artery blocking for urinary symptoms from an enlarged prostate",
    "goal": "Compare whether water vapor thermal therapy or prostatic artery embolization better relieves urinary symptoms caused by an enlarged prostate in men.",
-   "description": "Men are assigned by chance to one of two procedures. Water vapor therapy uses steam, delivered through the urethra, to treat prostate tissue. Prostatic artery embolization blocks small blood vessels supplying the prostate using tiny particles. Symptoms are tracked for 6 months with a symptom questionnaire.",
+   "description": "The study compares two procedures. Water vapor therapy uses steam, delivered through the urethra, to treat prostate tissue. Prostatic artery embolization blocks small blood vessels supplying the prostate using tiny particles. Symptoms are tracked for 6 months with a symptom questionnaire.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
@@ -13583,7 +13730,14 @@
    "cost_usd": 0.013885,
    "batch": false,
    "review_status": "escalated_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men are assigned by chance to one of two procedures."
+    }
+   ]
   }
  },
  "NCT07425015": {
@@ -13740,7 +13894,7 @@
    "subcategory": null,
    "short_title": "Comparing two laser types for endoscopic prostate removal surgery in men with large prostates",
    "goal": "Determine whether Moses 2.0 holmium laser or thulium fiber laser is faster for removing tissue from enlarged prostates.",
-   "description": "Men with an enlarged prostate who are already planned for endoscopic prostate enucleation surgery (an operation that removes inner prostate tissue through a thin scope passed through the urethra) will be randomly assigned by chance to one of two laser types. The main measure is how long the surgery takes, and researchers will also record bleeding, hospital stay, complications and urinary symptoms, with follow-up for up to 3 years.",
+   "description": "For men with an enlarged prostate who are already planned for endoscopic prostate enucleation surgery (an operation that removes inner prostate tissue through a thin scope passed through the urethra), the study compares two laser types. The main measure is how long the surgery takes, and researchers will also record bleeding, hospital stay, complications and urinary symptoms, with follow-up for up to 3 years.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -13885,7 +14039,14 @@
    "cost_usd": 0.002134,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with an enlarged prostate who are already planned for endoscopic prostate enucleation surgery (an operation that removes inner prostate tissue through a thin scope passed through the urethra) will be randomly assigned by chance to one of two laser types."
+    }
+   ]
   }
  },
  "NCT07214675": {
@@ -14671,7 +14832,7 @@
    "subcategory": null,
    "short_title": "Two procedures for men with an enlarged prostate who cannot pass urine",
    "goal": "Compare how often men with prostate-related urinary retention are catheter-free after two different procedures.",
-   "description": "Men are assigned by chance (randomized) to a prostatic urethral lift, which places small permanent implants to hold prostate tissue away from the urine passage, or to transurethral resection of the prostate (TURP), which removes excess prostate tissue. The lift is done under local or monitored anesthesia, and TURP under spinal or general anesthesia. Follow-up visits continue for up to 5 years.",
+   "description": "The study compares a prostatic urethral lift, which places small permanent implants to hold prostate tissue away from the urine passage, with transurethral resection of the prostate (TURP), which removes excess prostate tissue. The lift is done under local or monitored anesthesia, and TURP under spinal or general anesthesia. Follow-up visits continue for up to 5 years.",
    "cleaned_fields": [
     "description"
    ],
@@ -14879,7 +15040,14 @@
    "cost_usd": 0.018008,
    "batch": false,
    "review_status": "escalated_passed",
-   "generated_at": "2026-12-30T17:28:27+00:00"
+   "generated_at": "2026-12-30T17:28:27+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men are assigned by chance (randomized) to a prostatic urethral lift, which places small permanent implants to hold prostate tissue away from the urine passage, or to transurethral resection of the prostate (TURP), which removes excess prostate tissue."
+    }
+   ]
   }
  },
  "NCT07194187": {
@@ -16078,7 +16246,7 @@
    "subcategory": "Herbal medicine",
    "short_title": "Herbal Lingze tablets with tamsulosin for night-time urination after prostate surgery",
    "goal": "Investigate whether adding Lingze tablets, a Chinese herbal medicine, to tamsulosin improves night-time urination and sleep.",
-   "description": "Men aged 50 or older who have had laser prostate surgery (transurethral holmium laser enucleation of the prostate, which removes part of the prostate to improve urine flow) and still wake at night at least twice to urinate may take part. Participants are assigned by chance to take tamsulosin alone or tamsulosin with Lingze tablets, a traditional Chinese herbal medicine taken as 4 tablets three times daily, for 8 weeks. Night-time urination, sleep quality and urinary symptoms are measured at the start, at 4 weeks and at 8 weeks.",
+   "description": "Men aged 50 or older who have had laser prostate surgery (transurethral holmium laser enucleation of the prostate, which removes part of the prostate to improve urine flow) and still wake at night at least twice to urinate may take part. The study compares tamsulosin alone with tamsulosin plus Lingze tablets, a traditional Chinese herbal medicine taken as 4 tablets three times daily, for 8 weeks. Night-time urination, sleep quality and urinary symptoms are measured at the start, at 4 weeks and at 8 weeks.",
    "category_label": "Supplement - Herbal medicine",
    "subcategory_off_list": false
   },
@@ -16187,7 +16355,14 @@
    "cost_usd": 0.002061,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance to take tamsulosin alone or tamsulosin with Lingze tablets, a traditional Chinese herbal medicine taken as 4 tablets three times daily, for 8 weeks."
+    }
+   ]
   }
  },
  "NCT07065682": {
@@ -16210,7 +16385,7 @@
    "subcategory": "Herbal medicine",
    "short_title": "Aloe vera extract added to dutasteride for an enlarged prostate",
    "goal": "Investigate whether taking aloe vera extract together with dutasteride affects urine flow in people with an enlarged prostate, compared with dutasteride alone.",
-   "description": "People with benign prostatic hyperplasia (a non-cancerous enlarged prostate) take dutasteride every day for 12 weeks, either alone or together with aloe vera extract, assigned by chance. Researchers measure urine flow, prostate size and a blood marker called VEGF (a protein linked to blood vessel growth).",
+   "description": "People with benign prostatic hyperplasia (a non-cancerous enlarged prostate) take dutasteride every day for 12 weeks, either alone or together with aloe vera extract. Researchers measure urine flow, prostate size and a blood marker called VEGF (a protein linked to blood vessel growth).",
    "category_label": "Supplement - Herbal medicine",
    "subcategory_off_list": false
   },
@@ -16385,7 +16560,14 @@
    "cost_usd": 0.018355,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "People with benign prostatic hyperplasia (a non-cancerous enlarged prostate) take dutasteride every day for 12 weeks, either alone or together with aloe vera extract, assigned by chance."
+    }
+   ]
   }
  },
  "NCT05186740": {
@@ -17745,7 +17927,7 @@
    "subcategory": null,
    "short_title": "Combining raloxifene with finasteride to treat enlarged prostate (benign prostatic hyperplasia)",
    "goal": "Investigate whether adding raloxifene to finasteride improves urinary symptoms more than finasteride alone in men with enlarged prostate.",
-   "description": "Men with benign prostatic hyperplasia (BPH, an enlargement of the prostate gland) who have been recommended finasteride are assigned by chance to take either finasteride with raloxifene or finasteride with an inactive placebo capsule, taken by mouth daily for 12 months. The study compares urinary symptom response at 12 months between the two groups and also looks at a blood marker linked to how the prostate responds to finasteride. Researchers hypothesize that the combination may work better for men whose prostate responds poorly to finasteride alone.",
+   "description": "For men with benign prostatic hyperplasia (BPH, an enlargement of the prostate gland) who have been recommended finasteride, the study compares finasteride with raloxifene against finasteride with an inactive placebo capsule, taken by mouth daily for 12 months. The study compares urinary symptom response at 12 months between the two groups and also looks at a blood marker linked to how the prostate responds to finasteride. Researchers hypothesize that the combination may work better for men whose prostate responds poorly to finasteride alone.",
    "category_label": "Medicine",
    "subcategory_off_list": false
   },
@@ -17843,7 +18025,14 @@
    "cost_usd": 0.00203,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with benign prostatic hyperplasia (BPH, an enlargement of the prostate gland) who have been recommended finasteride are assigned by chance to take either finasteride with raloxifene or finasteride with an inactive placebo capsule, taken by mouth daily for 12 months."
+    }
+   ]
   }
  },
  "NCT07892599": {
@@ -18496,7 +18685,7 @@
    "subcategory": "Exercise",
    "short_title": "Text message reminders for pelvic floor exercises after prostate surgery",
    "goal": "Investigate whether daily text reminders for pelvic floor exercises help men regain bladder control after prostate surgery.",
-   "description": "Men who are already having prostate surgery, either a radical prostatectomy or a laser enucleation of the prostate, are randomly assigned (chosen by chance) to receive a daily 8am text message reminding them to do pelvic floor exercises (Kegel exercises, which strengthen the muscles that control urine), or to follow their usual discharge instructions only. Participants answer questionnaires about their urinary symptoms by text for up to 12 months, and the trial measures how long it takes to regain bladder control, based on how often they use pads.",
+   "description": "For men already having prostate surgery, either a radical prostatectomy or a laser enucleation of the prostate, the study compares a daily 8am text message reminding them to do pelvic floor exercises (Kegel exercises, which strengthen the muscles that control urine) with their usual discharge instructions only. Participants answer questionnaires about their urinary symptoms by text for up to 12 months, and the trial measures how long it takes to regain bladder control, based on how often they use pads.",
    "category_label": "Lifestyle - Exercise",
    "subcategory_off_list": false
   },
@@ -18596,7 +18785,14 @@
    "cost_usd": 0.001668,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men who are already having prostate surgery, either a radical prostatectomy or a laser enucleation of the prostate, are randomly assigned (chosen by chance) to receive a daily 8am text message reminding them to do pelvic floor exercises (Kegel exercises, which strengthen the muscles that control urine), or to follow their usual discharge instructions only."
+    }
+   ]
   }
  },
  "NCT06817733": {
@@ -20239,7 +20435,7 @@
    "subcategory": null,
    "short_title": "Single-port robotic prostate removal compared with laser surgery for enlarged prostate (benign prostatic hyperplasia)",
    "goal": "Compare single-port robotic prostate removal with laser prostate surgery in people with an enlarged prostate.",
-   "description": "Participants are randomly assigned by chance (randomized) to one of two operations for an enlarged prostate: single-port robotic surgery, which removes the whole prostate, or laser enucleation, which removes prostate tissue in pieces while leaving the outer covering intact. Researchers will measure operating time, blood loss, hospital stay, urinary symptoms and flow, sexual function and urinary quality of life before the operation and at 7 months afterwards. Researchers want to learn which approach leads to better overall results for people with this condition.",
+   "description": "The study compares two operations for an enlarged prostate: single-port robotic surgery, which removes the whole prostate, and laser enucleation, which removes prostate tissue in pieces while leaving the outer covering intact. Researchers will measure operating time, blood loss, hospital stay, urinary symptoms and flow, sexual function and urinary quality of life before the operation and at 7 months afterwards. Researchers want to learn which approach leads to better overall results for people with this condition.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -20358,7 +20554,14 @@
    "cost_usd": 0.001822,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned by chance (randomized) to one of two operations for an enlarged prostate: single-port robotic surgery, which removes the whole prostate, or laser enucleation, which removes prostate tissue in pieces while leaving the outer covering intact."
+    }
+   ]
   }
  },
  "NCT06649357": {
@@ -20381,7 +20584,7 @@
    "subcategory": null,
    "short_title": "Holmium laser versus bipolar surgery for an enlarged prostate, compared by hospital stay",
    "goal": "Investigate whether laser-assisted surgery shortens hospital stay compared with bipolar surgery in patients with an enlarged prostate.",
-   "description": "Patients who need surgery for an enlarged prostate (benign prostatic hyperplasia, an enlargement that is not cancer) are assigned by chance to one of two endoscopic operations, a laser method using the Moses 2.0 system or bipolar resection. Both operations are done through a scope passed along the urethra, and the study does not change standard practice, so participants would be having surgery anyway. Besides hospital stay, researchers will record surgery time, catheter time, complications and urinary symptoms for up to five years.",
+   "description": "For patients who need surgery for an enlarged prostate (benign prostatic hyperplasia, an enlargement that is not cancer), the study compares two endoscopic operations: a laser method using the Moses 2.0 system and bipolar resection. Both operations are done through a scope passed along the urethra, and the study does not change standard practice, so participants would be having surgery anyway. Besides hospital stay, researchers will record surgery time, catheter time, complications and urinary symptoms for up to five years.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -20525,7 +20728,14 @@
    "cost_usd": 0.002264,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Patients who need surgery for an enlarged prostate (benign prostatic hyperplasia, an enlargement that is not cancer) are assigned by chance to one of two endoscopic operations, a laser method using the Moses 2.0 system or bipolar resection."
+    }
+   ]
   }
  },
  "NCT07377929": {
@@ -21098,7 +21308,7 @@
    "subcategory": null,
    "short_title": "Microwave heating (TUMT) compared with artery embolisation (PAE) for urinary symptoms of enlarged prostate",
    "goal": "Determine whether microwave heating is no worse than artery embolisation for urinary symptoms in men with enlarged prostate.",
-   "description": "Men with an enlarged prostate gland can have urinary symptoms that affect quality of life. Participants are assigned by chance (randomised) to one of two minimally invasive procedures done as outpatient treatment under local anaesthesia: microwave heating of the prostate through the urethra (TUMT), or blocking the blood vessels that feed the prostate through a thin tube (PAE). Symptoms and quality of life are tracked with questionnaires for up to five years, with the main measure taken at six months.",
+   "description": "Men with an enlarged prostate gland can have urinary symptoms that affect quality of life. The study compares two minimally invasive procedures done as outpatient treatment under local anaesthesia: microwave heating of the prostate through the urethra (TUMT), and blocking the blood vessels that feed the prostate through a thin tube (PAE). Symptoms and quality of life are tracked with questionnaires for up to five years, with the main measure taken at six months.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
@@ -21208,7 +21418,14 @@
    "cost_usd": 0.00228,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance (randomised) to one of two minimally invasive procedures done as outpatient treatment under local anaesthesia: microwave heating of the prostate through the urethra (TUMT), or blocking the blood vessels that feed the prostate through a thin tube (PAE)."
+    }
+   ]
   }
  },
  "NCT06820606": {
@@ -21231,7 +21448,7 @@
    "subcategory": null,
    "short_title": "Comparing Rezum water vapour therapy and UroLift for enlarged prostate in men",
    "goal": "Compare whether Rezum water vapour treatment works as well as UroLift for men with an enlarged prostate.",
-   "description": "Men with an enlarged prostate (benign prostatic hyperplasia, a non-cancerous enlargement) will be randomly assigned by chance to receive either water vapour thermal therapy (Rezum) or prostatic urethral lift (UroLift). Urinary symptoms will be scored with the International Prostate Symptom Score questionnaire at the start and at 3, 6 and 12 months after treatment, and the study also compares the cost of the two treatments.",
+   "description": "For men with an enlarged prostate (benign prostatic hyperplasia, a non-cancerous enlargement), the study compares water vapour thermal therapy (Rezum) with prostatic urethral lift (UroLift). Urinary symptoms will be scored with the International Prostate Symptom Score questionnaire at the start and at 3, 6 and 12 months after treatment, and the study also compares the cost of the two treatments.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -21396,7 +21613,14 @@
    "cost_usd": 0.001579,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with an enlarged prostate (benign prostatic hyperplasia, a non-cancerous enlargement) will be randomly assigned by chance to receive either water vapour thermal therapy (Rezum) or prostatic urethral lift (UroLift)."
+    }
+   ]
   }
  },
  "NCT07580391": {
@@ -21650,7 +21874,7 @@
    "subcategory": null,
    "short_title": "Comparing two laser surgeries for an enlarged prostate (benign prostatic hyperplasia)",
    "goal": "Compare whether thulium and holmium laser surgery for an enlarged prostate similarly improve urinary symptoms.",
-   "description": "Men who need surgery for an enlarged prostate will be assigned by chance to one of two laser operations that remove the inner part of the prostate through an endoscope (a thin instrument with a camera). Both operations are established treatments, and the trial compares how urinary symptoms change over 12 months after surgery. Participants complete questionnaires before surgery and at follow-up visits at discharge and at 3, 6 and 12 months.",
+   "description": "For men who need surgery for an enlarged prostate, the study compares two laser operations that remove the inner part of the prostate through an endoscope (a thin instrument with a camera). Both operations are established treatments, and the trial compares how urinary symptoms change over 12 months after surgery. Participants complete questionnaires before surgery and at follow-up visits at discharge and at 3, 6 and 12 months.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -21748,7 +21972,14 @@
    "cost_usd": 0.002059,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:30:09+00:00"
+   "generated_at": "2026-12-30T17:30:09+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men who need surgery for an enlarged prostate will be assigned by chance to one of two laser operations that remove the inner part of the prostate through an endoscope (a thin instrument with a camera)."
+    }
+   ]
   }
  },
  "NCT07846579": {
@@ -23077,7 +23308,7 @@
    "subcategory": null,
    "short_title": "Comparing two versions of a prostate medicine capsule in healthy men",
    "goal": "Compare how the body absorbs two versions of a combined dutasteride and tamsulosin capsule in healthy adult men, and check safety.",
-   "description": "Healthy men take a single dose of each capsule by mouth after a meal, in a randomized (assigned by chance) order, with a period between the two doses. Blood samples are taken up to 72 hours after each dose to measure how much of the medicine enters the blood. The medicine is used for an enlarged prostate (benign prostatic hyperplasia), but the volunteers do not have the condition.",
+   "description": "Healthy men take a single dose of each capsule by mouth after a meal, with a period between the two doses. Blood samples are taken up to 72 hours after each dose to measure how much of the medicine enters the blood. The medicine is used for an enlarged prostate (benign prostatic hyperplasia), but the volunteers do not have the condition.",
    "category_label": "Medicine",
    "subcategory_off_list": false
   },
@@ -23235,7 +23466,14 @@
    "cost_usd": 0.008518,
    "batch": false,
    "review_status": "escalated_passed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Healthy men take a single dose of each capsule by mouth after a meal, in a randomized (assigned by chance) order, with a period between the two doses."
+    }
+   ]
   }
  },
  "NCT07016620": {
@@ -26756,7 +26994,7 @@
    "subcategory": null,
    "short_title": "Laser treatment versus water vapor treatment for enlarged prostate causing urinary symptoms",
    "goal": "Compare whether laser treatment or water vapor treatment better improves urinary symptoms in men with an enlarged prostate.",
-   "description": "Men with an enlarged, non-cancerous prostate (benign prostatic enlargement) that causes urinary symptoms will be randomly assigned (assigned by chance) to one of two procedures: laser ablation, which destroys prostate tissue using a laser guided by ultrasound, or water vapor therapy (Rezum), which destroys excess tissue using injected water vapor. Both are described in the record as minimally invasive, and participants' urinary symptoms will be measured with a questionnaire over 6 months. Researchers want to learn which approach better relieves these symptoms.",
+   "description": "For men with an enlarged, non-cancerous prostate (benign prostatic enlargement) that causes urinary symptoms, the study compares laser ablation, which destroys prostate tissue using a laser guided by ultrasound, with water vapor therapy (Rezum), which destroys excess tissue using injected water vapor. Both are described in the record as minimally invasive, and participants' urinary symptoms will be measured with a questionnaire over 6 months. Researchers want to learn which approach better relieves these symptoms.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
@@ -26854,7 +27092,14 @@
    "cost_usd": 0.001449,
    "batch": false,
    "review_status": "audit_pending",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men with an enlarged, non-cancerous prostate (benign prostatic enlargement) that causes urinary symptoms will be randomly assigned (assigned by chance) to one of two procedures: laser ablation, which destroys prostate tissue using a laser guided by ultrasound, or water vapor therapy (Rezum), which destroys excess tissue using injected water vapor."
+    }
+   ]
   }
  },
  "NCT03297281": {
@@ -26877,7 +27122,7 @@
    "subcategory": null,
    "short_title": "Continuing or stopping blood thinners during laser surgery for enlarged prostate",
    "goal": "Determine whether continuing blood-thinning medicine during laser prostate surgery carries no greater risk of complications than stopping it.",
-   "description": "Adults with an enlarged prostate who take a blood thinner (a vitamin K antagonist or a direct oral anticoagulant) and are scheduled for laser surgery to remove prostate tissue (photovaporization) may take part. Participants are assigned by chance to either keep taking their blood thinner through the operation, or stop it and receive heparin, an injected blood thinner, after surgery. Complications are tracked for up to one month after surgery.",
+   "description": "Adults with an enlarged prostate who take a blood thinner (a vitamin K antagonist or a direct oral anticoagulant) and are scheduled for laser surgery to remove prostate tissue (photovaporization) may take part. The study compares keeping your blood thinner through the operation with stopping it and receiving heparin, an injected blood thinner, after surgery. Complications are tracked for up to one month after surgery.",
    "category_label": "Medicine",
    "subcategory_off_list": false
   },
@@ -27049,7 +27294,14 @@
    "cost_usd": 0.001957,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance to either keep taking their blood thinner through the operation, or stop it and receive heparin, an injected blood thinner, after surgery."
+    }
+   ]
   }
  },
  "NCT07980427": {
@@ -27072,7 +27324,7 @@
    "subcategory": null,
    "short_title": "Two minimally invasive procedures for enlarged prostate: laser ablation versus prostatic artery embolization",
    "goal": "Compare whether transperineal laser ablation or prostatic artery embolization better improves urinary symptoms in men with enlarged prostate.",
-   "description": "Participants are assigned by chance to one of two procedures: transperineal laser ablation, which uses a laser to treat prostate tissue through the skin between the scrotum and anus, or prostatic artery embolization, which blocks blood flow to the enlarged part of the prostate through a thin tube placed in the blood vessels. Urinary symptoms are measured with a questionnaire over 6 months. The trial enrolls about 200 men aged 50 or older with enlarged prostates.",
+   "description": "The study compares transperineal laser ablation, which uses a laser to treat prostate tissue through the skin between the scrotum and anus, with prostatic artery embolization, which blocks blood flow to the enlarged part of the prostate through a thin tube placed in the blood vessels. Urinary symptoms are measured with a questionnaire over 6 months. The trial enrolls about 200 men aged 50 or older with enlarged prostates.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
@@ -27171,7 +27423,14 @@
    "cost_usd": 0.000706,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance to one of two procedures: transperineal laser ablation, which uses a laser to treat prostate tissue through the skin between the scrotum and anus, or prostatic artery embolization, which blocks blood flow to the enlarged part of the prostate through a thin tube placed in the blood vessels."
+    }
+   ]
   }
  },
  "NCT04084938": {
@@ -27194,7 +27453,7 @@
    "subcategory": null,
    "short_title": "Prostate artery embolization versus prostate surgery for urinary symptoms from an enlarged prostate",
    "goal": "Compare prostate artery embolization with prostate surgery for urinary symptoms in men with an enlarged prostate.",
-   "description": "An enlarged prostate (benign prostatic hyperplasia) is a non-cancerous growth of the prostate gland that can cause urinary symptoms. Participants are assigned by chance to either prostate artery embolization, where small particles are injected through a catheter into the arteries of the prostate under local anesthesia, or surgery to remove the prostate gland under general anesthesia. Participants are followed with clinic visits at 3 months, 1 year and 5 years, and must be willing to undergo both procedures.",
+   "description": "An enlarged prostate (benign prostatic hyperplasia) is a non-cancerous growth of the prostate gland that can cause urinary symptoms. The study compares prostate artery embolization, where small particles are injected through a catheter into the arteries of the prostate under local anesthesia, with surgery to remove the prostate gland under general anesthesia. Participants are followed with clinic visits at 3 months, 1 year and 5 years, and must be willing to undergo both procedures.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -27298,7 +27557,14 @@
    "cost_usd": 0.001793,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance to either prostate artery embolization, where small particles are injected through a catheter into the arteries of the prostate under local anesthesia, or surgery to remove the prostate gland under general anesthesia."
+    }
+   ]
   }
  },
  "NCT06948604": {
@@ -27613,7 +27879,7 @@
    "subcategory": null,
    "short_title": "Tranexamic acid to reduce bleeding during surgery to treat an enlarged prostate",
    "goal": "Determine whether tranexamic acid given into a vein reduces blood loss during surgery for an enlarged prostate.",
-   "description": "Men aged 50 or older who are scheduled for elective surgery to treat an enlarged prostate (transurethral resection of the prostate, or TURP) under spinal anesthesia (numbing medicine injected near the spine) may take part. Participants are randomly assigned (by chance) to receive either tranexamic acid, a medicine that slows the breakdown of blood clots, or a saline placebo through a vein about 30 minutes before surgery. Researchers will measure the blood lost during surgery and the hemoglobin level (the oxygen-carrying part of blood) 24 hours afterwards.",
+   "description": "Men aged 50 or older who are scheduled for elective surgery to treat an enlarged prostate (transurethral resection of the prostate, or TURP) under spinal anesthesia (numbing medicine injected near the spine) may take part. The study compares tranexamic acid, a medicine that slows the breakdown of blood clots, with a saline placebo, given through a vein about 30 minutes before surgery. Researchers will measure the blood lost during surgery and the hemoglobin level (the oxygen-carrying part of blood) 24 hours afterwards.",
    "category_label": "Medicine",
    "subcategory_off_list": false
   },
@@ -27712,7 +27978,14 @@
    "cost_usd": 0.001826,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned (by chance) to receive either tranexamic acid, a medicine that slows the breakdown of blood clots, or a saline placebo through a vein about 30 minutes before surgery."
+    }
+   ]
   }
  },
  "NCT07956676": {
@@ -28096,7 +28369,7 @@
    "subcategory": null,
    "short_title": "Spinal versus general anesthesia and bleeding after open prostate surgery for enlarged prostate",
    "goal": "Investigate whether spinal anesthesia, compared with general anesthesia, reduces bleeding after open prostate surgery for enlarged prostate.",
-   "description": "Participants are already scheduled for open prostate surgery for an enlarged, noncancerous prostate, and will be randomly assigned (by chance) to receive either spinal anesthesia, a numbing injection in the lower back, or general anesthesia, which uses medicines to put the patient to sleep. Bleeding-related problems will be tracked for 72 hours after surgery, including blood tests, blood transfusion, blood in the urine and blood clots blocking urine flow. No tranexamic acid or other additional medicine to reduce bleeding will be used in either group.",
+   "description": "For people already scheduled for open prostate surgery for an enlarged, noncancerous prostate, the study compares spinal anesthesia, a numbing injection in the lower back, with general anesthesia, which uses medicines to put the patient to sleep. Bleeding-related problems will be tracked for 72 hours after surgery, including blood tests, blood transfusion, blood in the urine and blood clots blocking urine flow. No tranexamic acid or other additional medicine to reduce bleeding will be used in either group.",
    "category_label": "Medicine",
    "subcategory_off_list": false
   },
@@ -28199,7 +28472,14 @@
    "cost_usd": 0.001931,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are already scheduled for open prostate surgery for an enlarged, noncancerous prostate, and will be randomly assigned (by chance) to receive either spinal anesthesia, a numbing injection in the lower back, or general anesthesia, which uses medicines to put the patient to sleep."
+    }
+   ]
   }
  },
  "NCT07911501": {
@@ -28348,7 +28628,7 @@
    "subcategory": null,
    "short_title": "Nerve block before surgery to reduce catheter-related bladder discomfort after prostate laser surgery",
    "goal": "Determine whether a numbing nerve block before surgery reduces catheter-related bladder discomfort after prostate laser surgery.",
-   "description": "Men are randomly assigned by chance to receive an ultrasound-guided injection of numbing medicine (bupivacaine) near the lower spine, about 30 minutes before surgery, or to general anesthesia alone. Everyone in the trial is already scheduled for this prostate laser surgery, and the study looks at how often and how strongly bladder discomfort linked to the urinary catheter occurs in the first hour afterwards, with pain and rescue pain medicine recorded up to 24 hours.",
+   "description": "The study compares an ultrasound-guided injection of numbing medicine (bupivacaine) near the lower spine, about 30 minutes before surgery, with general anesthesia alone. Everyone in the trial is already scheduled for this prostate laser surgery, and the study looks at how often and how strongly bladder discomfort linked to the urinary catheter occurs in the first hour afterwards, with pain and rescue pain medicine recorded up to 24 hours.",
    "category_label": "Medicine",
    "subcategory_off_list": false
   },
@@ -28453,7 +28733,14 @@
    "cost_usd": 0.002137,
    "batch": false,
    "review_status": "category_disputed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Men are randomly assigned by chance to receive an ultrasound-guided injection of numbing medicine (bupivacaine) near the lower spine, about 30 minutes before surgery, or to general anesthesia alone."
+    }
+   ]
   }
  },
  "NCT07629479": {
@@ -28476,7 +28763,7 @@
    "subcategory": null,
    "short_title": "Ejaculation-preserving prostate surgery compared with standard surgery for enlarged prostate",
    "goal": "Investigate whether an ejaculation-preserving version of prostate surgery preserves ejaculation better than standard surgery.",
-   "description": "Men with an enlarged prostate (benign prostatic hyperplasia) that causes urinary symptoms, and who have not improved with medicine, will have surgery to remove prostate tissue through the urethra. Participants are randomly assigned by chance to one of two versions of this surgery: an ejaculation-preserving version that keeps certain tissue near the urinary passage, or the standard version. Over 6 months, participants complete questionnaires about ejaculation, erections and urinary symptoms, and have urine flow and residual urine measured.",
+   "description": "Men with an enlarged prostate (benign prostatic hyperplasia) that causes urinary symptoms, and who have not improved with medicine, will have surgery to remove prostate tissue through the urethra. The study compares two versions of this surgery: an ejaculation-preserving version that keeps certain tissue near the urinary passage, and the standard version. Over 6 months, participants complete questionnaires about ejaculation, erections and urinary symptoms, and have urine flow and residual urine measured.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
@@ -28574,7 +28861,14 @@
    "cost_usd": 0.001768,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:31:55+00:00"
+   "generated_at": "2026-12-30T17:31:55+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned by chance to one of two versions of this surgery: an ejaculation-preserving version that keeps certain tissue near the urinary passage, or the standard version."
+    }
+   ]
   }
  },
  "NCT06209307": {
@@ -30074,7 +30368,7 @@
    "subcategory": null,
    "short_title": "Comparing two holmium lasers used in prostate surgery for enlarged prostate",
    "goal": "Determine whether the Magneto 150 laser shortens bleeding-control time compared with Moses 2.0 during prostate surgery.",
-   "description": "People who are already scheduled for holmium laser enucleation of the prostate (HoLEP), a surgery for enlarged prostate, will be assigned by chance to have the surgery with either the Magneto 150 laser or the Moses 2.0 laser. The main measure is how long it takes to stop bleeding during surgery, and participants will also complete questionnaires after surgery.",
+   "description": "For people already scheduled for holmium laser enucleation of the prostate (HoLEP), a surgery for enlarged prostate, the study compares doing the surgery with the Magneto 150 laser and with the Moses 2.0 laser. The main measure is how long it takes to stop bleeding during surgery, and participants will also complete questionnaires after surgery.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
@@ -30173,7 +30467,14 @@
    "cost_usd": 0.00156,
    "batch": false,
    "review_status": "auto_passed",
-   "generated_at": "2026-12-30T17:32:19+00:00"
+   "generated_at": "2026-12-30T17:32:19+00:00",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "People who are already scheduled for holmium laser enucleation of the prostate (HoLEP), a surgery for enlarged prostate, will be assigned by chance to have the surgery with either the Magneto 150 laser or the Moses 2.0 laser."
+    }
+   ]
   }
  },
  "NCT06424912": {

@@ -6,12 +6,19 @@
    "subcategory": null,
    "short_title": "Non-invasive magnetic stimulation of the cerebellum to treat apathy in people with schizophrenia",
    "goal": "Investigate whether repeated magnetic stimulation of the cerebellum can reduce apathy in adults with schizophrenia.",
-   "description": "Participants are assigned by chance to receive either active magnetic stimulation or a sham (imitation) treatment that does not deliver active stimulation. Stimulation is given through a magnetic coil held against the head, up to eight sessions a day for five days, and apathy (loss of motivation and interest, one of the negative symptoms of schizophrenia) is measured over 12 weeks. Researchers hope to learn whether this approach can reduce apathy in adults aged 18 to 65 with schizophrenia.",
+   "description": "The study compares active magnetic stimulation with a sham (imitation) treatment that does not deliver active stimulation. Stimulation is given through a magnetic coil held against the head, up to eight sessions a day for five days, and apathy (loss of motivation and interest, one of the negative symptoms of schizophrenia) is measured over 12 weeks. Researchers hope to learn whether this approach can reduce apathy in adults aged 18 to 65 with schizophrenia.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance to receive either active magnetic stimulation or a sham (imitation) treatment that does not deliver active stimulation."
+    }
+   ]
   }
  },
  "NCT07795554": {
@@ -21,12 +28,19 @@
    "subcategory": "Transcranial magnetic stimulation (TMS)",
    "short_title": "Magnetic brain stimulation for weight gain caused by antipsychotic medicine in schizophrenia",
    "goal": "Evaluate whether magnetic stimulation of the brain can reduce weight gain caused by antipsychotic medicines in people with schizophrenia.",
-   "description": "Adults aged 18 to 60 are assigned by chance to real or sham (inactive) deep transcranial magnetic stimulation, which uses magnetic pulses on the head. Sessions are given 3 times a day for 10 days, each after a food-craving task, with weight and BMI checked up to day 42.",
+   "description": "The study compares real and sham (inactive) deep transcranial magnetic stimulation, which uses magnetic pulses on the head, in adults aged 18 to 60. Sessions are given 3 times a day for 10 days, each after a food-craving task, with weight and BMI checked up to day 42.",
    "category_label": "Procedure - Transcranial magnetic stimulation (TMS)",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_category_changed"
+   "review_status": "escalated_category_changed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Adults aged 18 to 60 are assigned by chance to real or sham (inactive) deep transcranial magnetic stimulation, which uses magnetic pulses on the head."
+    }
+   ]
   }
  },
  "NCT07821697": {
@@ -162,12 +176,19 @@
    "subcategory": null,
    "short_title": "Eye surgery using one of two devices for mild to moderate open-angle glaucoma",
    "goal": "Compare whether two devices for standalone canaloplasty lower eye pressure in people with mild to moderate glaucoma.",
-   "description": "Participants are randomly assigned (by chance) to have canaloplasty surgery with either the iTrack Advance device or the OMNI Surgical System. The surgery widens the eye's drainage channel (Schlemm's canal) using a thin tube and a gel, and it is the operation itself, not a surgery people would already be having. Eye pressure is measured at each visit over 12 months.",
+   "description": "The study compares canaloplasty surgery done with the iTrack Advance device and with the OMNI Surgical System. The surgery widens the eye's drainage channel (Schlemm's canal) using a thin tube and a gel, and it is the operation itself, not a surgery people would already be having. Eye pressure is measured at each visit over 12 months.",
    "category_label": "Surgery",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned (by chance) to have canaloplasty surgery with either the iTrack Advance device or the OMNI Surgical System."
+    }
+   ]
   }
  },
  "NCT07369713": {
@@ -333,12 +354,19 @@
    "subcategory": null,
    "short_title": "Brain stimulation plus memory exercises for thinking problems after a stroke",
    "goal": "Determine whether brain stimulation combined with thinking exercises improves thinking skills in people recovering soon after a stroke.",
-   "description": "Participants have 5 daily 20-minute sessions of transcranial direct current stimulation (tDCS), in which a small electrical current is delivered through electrodes on the scalp, while doing a letter memory task. Half receive real stimulation and half receive sham (inactive) stimulation, assigned by chance, where the current switches off after a short time. Thinking tests are done before and after the sessions and again in the months that follow.",
+   "description": "Participants have 5 daily 20-minute sessions of transcranial direct current stimulation (tDCS), in which a small electrical current is delivered through electrodes on the scalp, while doing a letter memory task. Half receive real stimulation and half receive sham (inactive) stimulation, where the current switches off after a short time. Thinking tests are done before and after the sessions and again in the months that follow.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Half receive real stimulation and half receive sham (inactive) stimulation, assigned by chance, where the current switches off after a short time."
+    }
+   ]
   }
  },
  "NCT07028216": {
@@ -348,12 +376,19 @@
    "subcategory": "Meditation",
    "short_title": "Mindful self-compassion classes for anxiety or depression, in person versus by video",
    "goal": "Compare in-person and video-conference Mindful Self-Compassion classes for reducing anxiety and depression in adults with these conditions.",
-   "description": "Participants are randomly assigned by chance to one of two groups: a weekly 8-week Mindful Self-Compassion class held in person, or the same class held by video conference. Each class lasts about 2 hours and is taught in a group setting, and the course teaches mindfulness meditation skills to help people build self-compassion. Anxiety and depression symptoms are measured with questionnaires at 8 weeks.",
+   "description": "The study compares a weekly 8-week Mindful Self-Compassion class held in person with the same class held by video conference. Each class lasts about 2 hours and is taught in a group setting, and the course teaches mindfulness meditation skills to help people build self-compassion. Anxiety and depression symptoms are measured with questionnaires at 8 weeks.",
    "category_label": "Lifestyle - Meditation",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned by chance to one of two groups: a weekly 8-week Mindful Self-Compassion class held in person, or the same class held by video conference."
+    }
+   ]
   }
  },
  "NCT07736079": {
@@ -438,12 +473,19 @@
    "subcategory": "Herbal medicine",
    "short_title": "Bailing Capsules and Guben Kechuan Granules added to standard care for stable bronchiectasis",
    "goal": "Determine whether adding Bailing Capsules and Guben Kechuan Granules to standard treatment reduces flare-ups in adults with stable bronchiectasis.",
-   "description": "Participants are assigned by chance to take the capsules (four at a time) and the granules (one bag at a time), each three times a day for 24 weeks, alongside standard Western medical treatment, or to have standard treatment alone. Flare-ups (acute exacerbations) are worsening of symptoms such as cough. Participants visit the clinic for checkups and tests at 4, 12, 24 and 48 weeks and keep a diary of their symptoms. The study also looks at the safety of the combination.",
+   "description": "The study compares taking the capsules (four at a time) and the granules (one bag at a time), each three times a day for 24 weeks, alongside standard Western medical treatment, with standard treatment alone. Flare-ups (acute exacerbations) are worsening of symptoms such as cough. Participants visit the clinic for checkups and tests at 4, 12, 24 and 48 weeks and keep a diary of their symptoms. The study also looks at the safety of the combination.",
    "category_label": "Supplement - Herbal medicine",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance to take the capsules (four at a time) and the granules (one bag at a time), each three times a day for 24 weeks, alongside standard Western medical treatment, or to have standard treatment alone."
+    }
+   ]
   }
  },
  "NCT06832735": {
@@ -468,7 +510,7 @@
    "subcategory": "Physical therapy",
    "short_title": "Online physical therapy at home for hip or knee arthritis in rural areas",
    "goal": "Compare whether one-on-one or group virtual physical therapy at home better helps rural adults manage hip or knee osteoarthritis.",
-   "description": "Everyone first continues usual arthritis care for 12 weeks, then is randomly assigned (by chance) to 12 weeks of video-call physical therapy, either one-on-one or in a group of 4-5 people. Both programs include education, exercises with resistance bands, goal setting and step-count goals. Questionnaires are completed for up to 12 months afterwards.",
+   "description": "Everyone first continues usual arthritis care for 12 weeks, then has 12 weeks of video-call physical therapy, either one-on-one or in a group of 4-5 people. Both programs include education, exercises with resistance bands, goal setting and step-count goals. Questionnaires are completed for up to 12 months afterwards.",
    "cleaned_fields": [
     "description"
    ],
@@ -476,7 +518,14 @@
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Everyone first continues usual arthritis care for 12 weeks, then is randomly assigned (by chance) to 12 weeks of video-call physical therapy, either one-on-one or in a group of 4-5 people."
+    }
+   ]
   }
  },
  "NCT07113548": {
@@ -561,7 +610,7 @@
    "subcategory": null,
    "short_title": "Atomoxetine to reduce freezing of gait in people with Parkinson's disease",
    "goal": "Determine whether the medicine atomoxetine can reduce freezing of gait, when walking suddenly stops, in people with Parkinson's disease.",
-   "description": "Participants take a single dose of atomoxetine and a single dose of a placebo (a capsule with no medicine) on two visits one week apart, in a random order. Researchers measure walking and brain activity with an MRI scan, and participants fill in questionnaires about anxiety, stress and quality of life. The study also looks at what role noradrenaline, a chemical messenger in the brain, plays in freezing of gait.",
+   "description": "Participants take a single dose of atomoxetine and a single dose of a placebo (a capsule with no medicine) on two visits one week apart. Researchers measure walking and brain activity with an MRI scan, and participants fill in questionnaires about anxiety, stress and quality of life. The study also looks at what role noradrenaline, a chemical messenger in the brain, plays in freezing of gait.",
    "cleaned_fields": [
     "description"
    ],
@@ -569,7 +618,14 @@
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants take a single dose of atomoxetine and a single dose of a placebo (a capsule with no medicine) on two visits one week apart, in a random order."
+    }
+   ]
   }
  },
  "NCT07795125": {
@@ -594,12 +650,19 @@
    "subcategory": null,
    "short_title": "ENV-294 tablets for moderate-to-severe asthma in adults, taken alongside usual inhaled treatment",
    "goal": "Investigate whether the ENV-294 tablet is safe and may help control moderate-to-severe asthma in adults.",
-   "description": "Participants are randomized (assigned by chance) to take either ENV-294 or a placebo (a look-alike tablet containing no active drug) by mouth once a day for 12 weeks, while continuing their usual inhaled steroid and long-acting bronchodilator medicines. Screening can take up to 28 days before the study starts. The main focus is on side effects, and the study also measures drug levels in the blood and changes in asthma control and lung function.",
+   "description": "Participants take either ENV-294 or a placebo (a look-alike tablet containing no active drug) by mouth once a day for 12 weeks, while continuing their usual inhaled steroid and long-acting bronchodilator medicines. Screening can take up to 28 days before the study starts. The main focus is on side effects, and the study also measures drug levels in the blood and changes in asthma control and lung function.",
    "category_label": "Medicine",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomized (assigned by chance) to take either ENV-294 or a placebo (a look-alike tablet containing no active drug) by mouth once a day for 12 weeks, while continuing their usual inhaled steroid and long-acting bronchodilator medicines."
+    }
+   ]
   }
  },
  "NCT07451093": {
@@ -624,12 +687,19 @@
    "subcategory": null,
    "short_title": "Brain stimulation through the scalp for adults with generalized anxiety disorder",
    "goal": "Determine whether stimulating one of two deep brain areas can reduce anxiety in adults with generalized anxiety disorder.",
-   "description": "Electrodes on the scalp deliver electrical currents (temporal interference stimulation) aimed at the right amygdala, the right bed nucleus of the stria terminalis (BNST), or a sham version with no effective current. Participants are assigned by chance and have three 20-minute sessions a day for 7 days, with follow-up visits up to week 8.",
+   "description": "Electrodes on the scalp deliver electrical currents (temporal interference stimulation) aimed at the right amygdala, the right bed nucleus of the stria terminalis (BNST), or a sham version with no effective current. Participants have three 20-minute sessions a day for 7 days, with follow-up visits up to week 8.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance and have three 20-minute sessions a day for 7 days, with follow-up visits up to week 8."
+    }
+   ]
   }
  },
  "NCT07121712": {
@@ -639,12 +709,19 @@
    "subcategory": null,
    "short_title": "Magnetic brain stimulation for adults with generalized anxiety disorder",
    "goal": "Evaluate whether magnetic stimulation of a specific brain area can reduce anxiety in adults with generalized anxiety disorder.",
-   "description": "Participants are randomly assigned to real or sham (inactive) magnetic stimulation, given three times a day for seven days. An MRI scan guides where the stimulation is placed. Anxiety questionnaires and brain scans are done before and after, with a symptom check two weeks later.",
+   "description": "Real or sham (inactive) magnetic stimulation is given three times a day for seven days. An MRI scan guides where the stimulation is placed. Anxiety questionnaires and brain scans are done before and after, with a symptom check two weeks later.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned to real or sham (inactive) magnetic stimulation, given three times a day for seven days."
+    }
+   ]
   }
  },
  "NCT06563310": {
@@ -717,12 +794,19 @@
    "subcategory": null,
    "short_title": "New pregabalin eye drops for glaucoma or high eye pressure",
    "goal": "Evaluate whether pregabalin eye drops lower eye pressure as well as timolol eye drops in adults with glaucoma or high eye pressure.",
-   "description": "Participants are randomly assigned (by chance) to use one of three strengths of pregabalin eye drops or timolol eye drops in the study eye for 28 days. Pregabalin is used once a day in the morning, with a matching drop without medicine in the evening, and timolol is used twice a day. Eye pressure, eye health and side effects are checked throughout, and researchers hope to learn which strength of pregabalin is most suitable for future studies.",
+   "description": "Participants use one of three strengths of pregabalin eye drops, or timolol eye drops, in the study eye for 28 days. Pregabalin is used once a day in the morning, with a matching drop without medicine in the evening, and timolol is used twice a day. Eye pressure, eye health and side effects are checked throughout, and researchers hope to learn which strength of pregabalin is most suitable for future studies.",
    "category_label": "Medicine",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned (by chance) to use one of three strengths of pregabalin eye drops or timolol eye drops in the study eye for 28 days."
+    }
+   ]
   }
  },
  "NCT07505394": {
@@ -732,12 +816,19 @@
    "subcategory": null,
    "short_title": "App-guided medicine adjustment to prevent impulse control problems in Parkinson's disease",
    "goal": "Investigate whether an app that guides neurologists' medicine adjustments can prevent impulse control problems in people with Parkinson's disease.",
-   "description": "Adults with Parkinson's disease who take dopamine agonist medicines are assigned by chance to one of two groups. In one, the neurologist adjusts treatment using the app's recommendation and makes the final decision. In the other, the neurologist adjusts treatment using usual clinical judgment and guidelines. Impulse control problems include behaviors such as gambling, compulsive shopping or eating. Participation lasts 3 years, with clinic visits about every 9 months and questionnaires and scales that check for these behaviors.",
+   "description": "The study compares two groups of adults with Parkinson's disease who take dopamine agonist medicines. In one, the neurologist adjusts treatment using the app's recommendation and makes the final decision. In the other, the neurologist adjusts treatment using usual clinical judgment and guidelines. Impulse control problems include behaviors such as gambling, compulsive shopping or eating. Participation lasts 3 years, with clinic visits about every 9 months and questionnaires and scales that check for these behaviors.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_category_changed"
+   "review_status": "escalated_category_changed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Adults with Parkinson's disease who take dopamine agonist medicines are assigned by chance to one of two groups."
+    }
+   ]
   }
  },
  "NCT06481540": {
@@ -747,12 +838,19 @@
    "subcategory": null,
    "short_title": "App feedback during breathing muscle training to strengthen cough in Parkinson's disease",
    "goal": "Determine whether app-based visual feedback during breathing muscle training improves cough strength in people with Parkinson's disease.",
-   "description": "Everyone trains at home with a breathing muscle trainer, doing five sets of five forceful breaths out, five days a week for 8 weeks, then at least two days a week for 16 more weeks. People are randomized (assigned by chance) to train with or without the SpiroGym app, and cough strength is measured at the start, at 8 weeks and at 24 weeks. Researchers hope the app's visual feedback leads to a bigger improvement in cough strength.",
+   "description": "Everyone trains at home with a breathing muscle trainer, doing five sets of five forceful breaths out, five days a week for 8 weeks, then at least two days a week for 16 more weeks. The study compares training with and without the SpiroGym app, and cough strength is measured at the start, at 8 weeks and at 24 weeks. Researchers hope the app's visual feedback leads to a bigger improvement in cough strength.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_category_changed"
+   "review_status": "escalated_category_changed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "People are randomized (assigned by chance) to train with or without the SpiroGym app, and cough strength is measured at the start, at 8 weeks and at 24 weeks."
+    }
+   ]
   }
  },
  "NCT07715266": {
@@ -855,7 +953,7 @@
    "subcategory": null,
    "short_title": "3D-printed ear tips for hearing aids in adults with hearing loss",
    "goal": "Evaluate whether 3D-printed ear tips for hearing aids are as comfortable and sound as good as standard ear tips in adults with hearing loss.",
-   "description": "Adults with hearing loss in both ears wear hearing aids fitted with three kinds of custom ear tips (two 3D-printed in-house and one made by a third-party manufacturer), each for about 1 week, in an order assigned by chance. Comfort is measured with a questionnaire and sound in the ear canal is checked with a small microphone. The study also compares how long each type takes to make and what it costs.",
+   "description": "Adults with hearing loss in both ears wear hearing aids fitted with three kinds of custom ear tips (two 3D-printed in-house and one made by a third-party manufacturer), each for about 1 week. Comfort is measured with a questionnaire and sound in the ear canal is checked with a small microphone. The study also compares how long each type takes to make and what it costs.",
    "cleaned_fields": [
     "description"
    ],
@@ -863,7 +961,14 @@
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_category_changed"
+   "review_status": "escalated_category_changed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Adults with hearing loss in both ears wear hearing aids fitted with three kinds of custom ear tips (two 3D-printed in-house and one made by a third-party manufacturer), each for about 1 week, in an order assigned by chance."
+    }
+   ]
   }
  },
  "NCT05775367": {
@@ -888,12 +993,19 @@
    "subcategory": null,
    "short_title": "Dry needling to reduce leg muscle stiffness in people with multiple sclerosis",
    "goal": "Investigate whether dry needling reduces leg muscle stiffness in people with multiple sclerosis.",
-   "description": "Spasticity means muscle tightness and stiffness. Participants are randomly assigned (by chance) to either dry needling, which uses thin needles like those used in acupuncture placed into targeted muscles such as the calf muscles, or a sham (imitation) version of the procedure, with three sessions given once a week over three weeks. Muscle stiffness is measured with the Modified Ashworth scale, which rates stiffness from 0 to 4, and researchers hope dry needling may also help balance and walking.",
+   "description": "Spasticity means muscle tightness and stiffness. The study compares dry needling, which uses thin needles like those used in acupuncture placed into targeted muscles such as the calf muscles, with a sham (imitation) version of the procedure, with three sessions given once a week over three weeks. Muscle stiffness is measured with the Modified Ashworth scale, which rates stiffness from 0 to 4, and researchers hope dry needling may also help balance and walking.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned (by chance) to either dry needling, which uses thin needles like those used in acupuncture placed into targeted muscles such as the calf muscles, or a sham (imitation) version of the procedure, with three sessions given once a week over three weeks."
+    }
+   ]
   }
  },
  "NCT07333196": {
@@ -966,12 +1078,19 @@
    "subcategory": null,
    "short_title": "Digital program to help people manage atrial fibrillation, including after catheter ablation",
    "goal": "Evaluate whether a digital program helps people with atrial fibrillation stay free of abnormal heart rhythms after catheter ablation.",
-   "description": "Participants are assigned by chance (randomized) to either a multi-part digital program or their care team's usual care. The program is designed to help people learn about atrial fibrillation management, follow recommended treatments and lifestyle changes, and get guidance during atrial fibrillation episodes. Researchers will follow participants for up to a year, looking at irregular heart rhythm episodes after catheter ablation (a procedure on the heart to treat abnormal rhythm), quality of life and the time spent in atrial fibrillation.",
+   "description": "The study compares a multi-part digital program with the care team's usual care. The program is designed to help people learn about atrial fibrillation management, follow recommended treatments and lifestyle changes, and get guidance during atrial fibrillation episodes. Researchers will follow participants for up to a year, looking at irregular heart rhythm episodes after catheter ablation (a procedure on the heart to treat abnormal rhythm), quality of life and the time spent in atrial fibrillation.",
    "category_label": "Device",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance (randomized) to either a multi-part digital program or their care team's usual care."
+    }
+   ]
   }
  },
  "NCT06631287": {
@@ -1014,12 +1133,19 @@
    "subcategory": null,
    "short_title": "Osteopathic manipulative therapy (hands-on treatment) for long COVID symptoms",
    "goal": "Investigate whether a hands-on osteopathic sequence improves long COVID symptoms, and whether two sessions help more than one.",
-   "description": "Participants are assigned by chance to one of two osteopathic (hands-on, body-based) treatment sequences: one designed for long COVID, and a comparison sequence that targets other areas of the body. At a second in-person visit, everyone receives the long COVID sequence, and participants complete online symptom surveys over about eight weeks, while blood pressure and heart rate are also measured at visits. A small earlier study suggested this sequence may improve smell, and this trial looks at a wider range of symptoms.",
+   "description": "The study compares two osteopathic (hands-on, body-based) treatment sequences: one designed for long COVID, and one that targets other areas of the body. At a second in-person visit, everyone receives the long COVID sequence, and participants complete online symptom surveys over about eight weeks, while blood pressure and heart rate are also measured at visits. A small earlier study suggested this sequence may improve smell, and this trial looks at a wider range of symptoms.",
    "category_label": "Procedure",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance to one of two osteopathic (hands-on, body-based) treatment sequences: one designed for long COVID, and a comparison sequence that targets other areas of the body."
+    }
+   ]
   }
  },
  "NCT07652034": {
@@ -1197,12 +1323,19 @@
    "subcategory": "Antiviral",
    "short_title": "Two-drug HIV treatment (doravirine and raltegravir) for people with suppressed virus",
    "goal": "Investigate whether switching to doravirine plus raltegravir keeps HIV viral load suppressed in adults already on treatment.",
-   "description": "Adults with HIV whose virus is already controlled on their current medicines are assigned by chance (randomized) either to switch straight away to doravirine and raltegravir, two HIV medicines taken together, or to keep their current treatment for 48 weeks and then switch. Viral load, the amount of HIV in the blood, is measured at week 48, and participants are followed for 96 weeks in total. Researchers are looking for treatment options that may reduce long-term side effects and interactions with other medicines.",
+   "description": "For adults with HIV whose virus is already controlled on their current medicines, the study compares switching straight away to doravirine and raltegravir, two HIV medicines taken together, with keeping the current treatment for 48 weeks and then switching. Viral load, the amount of HIV in the blood, is measured at week 48, and participants are followed for 96 weeks in total. Researchers are looking for treatment options that may reduce long-term side effects and interactions with other medicines.",
    "category_label": "Medicine - Antiviral",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Adults with HIV whose virus is already controlled on their current medicines are assigned by chance (randomized) either to switch straight away to doravirine and raltegravir, two HIV medicines taken together, or to keep their current treatment for 48 weeks and then switch."
+    }
+   ]
   }
  },
  "NCT06987318": {
@@ -1362,7 +1495,7 @@
    "subcategory": null,
    "short_title": "Steady, near-normal eye pressure during cataract surgery in people with diabetic retinopathy",
    "goal": "Investigate whether keeping eye pressure steady and close to normal during cataract surgery reduces surgical trauma in people with diabetic retinopathy.",
-   "description": "People with diabetes who are already planning cataract surgery on both eyes have each eye operated on using a handpiece that senses and regulates pressure inside the eye. One eye is operated on at a near-normal pressure and the other at a higher pressure, and which eye gets which is assigned by chance. Eye measurements are taken before surgery and for up to a month afterwards.",
+   "description": "People with diabetes who are already planning cataract surgery on both eyes have each eye operated on using a handpiece that senses and regulates pressure inside the eye. One eye is operated on at a near-normal pressure and the other at a higher pressure. Eye measurements are taken before surgery and for up to a month afterwards.",
    "cleaned_fields": [
     "description"
    ],
@@ -1370,7 +1503,14 @@
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "One eye is operated on at a near-normal pressure and the other at a higher pressure, and which eye gets which is assigned by chance."
+    }
+   ]
   }
  },
  "NCT06944522": {
@@ -1380,12 +1520,19 @@
    "subcategory": "Cell therapy",
    "short_title": "Cell therapy placed into the brain during surgery for Parkinson's disease",
    "goal": "Determine whether bemdaneprocel, a cell therapy placed into the brain, improves movement symptoms in adults with Parkinson's disease.",
-   "description": "Bemdaneprocel is made of immature nerve cells grown from human embryonic stem cells, and it is placed into the brain during an operation. Participants are assigned by chance to receive the cells or a sham surgery (a pretend operation), and neither they nor the study team will know which for the main part of the study. Both groups take medicines to suppress the immune system, and participants are followed for at least 18 months, or up to five years if they receive the cells.",
+   "description": "Bemdaneprocel is made of immature nerve cells grown from human embryonic stem cells, and it is placed into the brain during an operation. The study compares receiving the cells with a sham surgery (a pretend operation). Both groups take medicines to suppress the immune system, and participants are followed for at least 18 months, or up to five years if they receive the cells.",
    "category_label": "Surgery - Cell therapy",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance to receive the cells or a sham surgery (a pretend operation), and neither they nor the study team will know which for the main part of the study."
+    }
+   ]
   }
  },
  "NCT05452772": {
@@ -1395,12 +1542,19 @@
    "subcategory": "Psychedelic",
    "short_title": "Psilocybin, a psychedelic compound, to help adults quit smoking",
    "goal": "Determine whether psilocybin, compared with niacin, helps adults who smoke daily quit smoking, measured at 12 months.",
-   "description": "Participants are randomly assigned by chance to receive either psilocybin, a psychedelic compound that acts on serotonin receptors in the brain, or niacin, a vitamin used here as a comparison, in two sessions one week apart. Everyone in the trial also receives cognitive behavior therapy (CBT), a talk-based therapy, and whether participants stay smoke-free is checked over 12 months. The researchers expect that psilocybin will lead to more people staying smoke-free than niacin.",
+   "description": "Participants receive either psilocybin, a psychedelic compound that acts on serotonin receptors in the brain, or niacin, a vitamin used here as a comparison, in two sessions one week apart. Everyone in the trial also receives cognitive behavior therapy (CBT), a talk-based therapy, and whether participants stay smoke-free is checked over 12 months. The researchers expect that psilocybin will lead to more people staying smoke-free than niacin.",
    "category_label": "Medicine - Psychedelic",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are randomly assigned by chance to receive either psilocybin, a psychedelic compound that acts on serotonin receptors in the brain, or niacin, a vitamin used here as a comparison, in two sessions one week apart."
+    }
+   ]
   }
  },
  "NCT06093477": {
@@ -1443,12 +1597,19 @@
    "subcategory": "Exercise",
    "short_title": "Tai Chi, Qi Gong and brain training for people with early-onset Alzheimer's disease",
    "goal": "Evaluate whether a program combining Tai Chi, Qi Gong and app-based brain training is practical and may help people with early-onset Alzheimer's disease.",
-   "description": "Over 14 weeks, people are assigned by chance (randomized) to either Tai Chi and Qi Gong with a brain training app, or to brain games on the same app with stretching exercises. Participants do the training at home, and memory, thinking, daily functioning and mood are checked after the program and again about 6 months later. Researchers hope the combined program will lead to better results than the comparison group.",
+   "description": "Over 14 weeks, the study compares Tai Chi and Qi Gong with a brain training app against brain games on the same app with stretching exercises. Participants do the training at home, and memory, thinking, daily functioning and mood are checked after the program and again about 6 months later. Researchers hope the combined program will lead to better results than the comparison group.",
    "category_label": "Lifestyle - Exercise",
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "auto_passed"
+   "review_status": "auto_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Over 14 weeks, people are assigned by chance (randomized) to either Tai Chi and Qi Gong with a brain training app, or to brain games on the same app with stretching exercises."
+    }
+   ]
   }
  },
  "NCT07188623": {
@@ -1503,7 +1664,7 @@
    "subcategory": "Nutrition",
    "short_title": "Anti-inflammatory diet using familiar American foods for people with ulcerative colitis",
    "goal": "Determine whether an anti-inflammatory diet using familiar American foods can help people with ulcerative colitis reach remission and identify who responds.",
-   "description": "For up to 8 weeks, participants follow the diet. Some receive three catered meals a day delivered to their homes weekly, and others have weekly video sessions with a dietitian plus a grocery stipend. Participants are assigned by chance, and their symptoms and a stool test are checked.",
+   "description": "For up to 8 weeks, participants follow the diet. Some receive three catered meals a day delivered to their homes weekly, and others have weekly video sessions with a dietitian plus a grocery stipend. Participants' symptoms and a stool test are checked.",
    "cleaned_fields": [
     "description"
    ],
@@ -1511,7 +1672,14 @@
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Participants are assigned by chance, and their symptoms and a stool test are checked."
+    }
+   ]
   }
  },
  "NCT06423118": {
@@ -1536,7 +1704,7 @@
    "subcategory": "Nutrition",
    "short_title": "Fresh fruit and vegetable prescriptions within a diabetes prevention program for adults with prediabetes",
    "goal": "Evaluate whether adding a fruit and vegetable prescription program to a diabetes prevention program is practical for adults with prediabetes.",
-   "description": "Everyone in the study joins a 12-month lifestyle program on healthy eating and physical activity. Half are also randomly assigned (by chance) to receive bags of fresh fruits and vegetables, four cooking demonstrations, and referrals to community resources if they report social needs. Researchers will track participation and measure blood sugar, weight and physical activity.",
+   "description": "Everyone in the study joins a 12-month lifestyle program on healthy eating and physical activity. Half also receive bags of fresh fruits and vegetables, four cooking demonstrations, and referrals to community resources if they report social needs. Researchers will track participation and measure blood sugar, weight and physical activity.",
    "cleaned_fields": [
     "description"
    ],
@@ -1544,7 +1712,14 @@
    "subcategory_off_list": false
   },
   "internal": {
-   "review_status": "escalated_passed"
+   "review_status": "escalated_passed",
+   "owner_edits": [
+    {
+     "date": "2027-01-01",
+     "why": "chance wording moved to How the study works",
+     "was": "Half are also randomly assigned (by chance) to receive bags of fresh fruits and vegetables, four cooking demonstrations, and referrals to community resources if they report social needs."
+    }
+   ]
   }
  },
  "NCT05018793": {

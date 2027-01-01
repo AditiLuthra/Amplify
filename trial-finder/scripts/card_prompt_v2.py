@@ -172,9 +172,10 @@ only when the record states an intended outcome, attributed and conditional ("Re
 ..."), never as a fact or promise, and vary the phrasing. Do not describe what results would mean \
 for patients' care. For an Observational study: no hope and no promise of benefit; say what will \
 be measured or followed, in whom, and what researchers want to learn. When the record is thin, \
-keep the description short. Do not add participant numbers, phase labels, or blinding detail.
+keep the description short. Do not add participant numbers, phase labels, or blinding detail, and do not say that people are \
+assigned by chance or at random: the page shows that under "How the study works". Say what is compared.
 - Wording: plain words first. If a technical word is needed to understand the trial, use it and \
-explain it in brackets, for example "randomized (assigned by chance)". Use the term a patient \
+explain it in brackets, for example "embolization (blocking a blood vessel)". Use the term a patient \
 would use, not a coined one. Complete, grammatical sentences. Say "people who are overweight" and \
 "people who have obesity", never "people with overweight". Say "deaths" or "survival", never \
 "die". Say "brain training". Describe what happens in neutral, matter-of-fact words: add no risk \
