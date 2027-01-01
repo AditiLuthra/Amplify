@@ -106,9 +106,9 @@ function card(t,why){
     el("span",{class:"cat"},t.category||""),
     why&&el("span",{class:"red"},"Unhidden · "+why)));
   c.append(el("h3",{},t.title));
-  c.append(el("div",{class:"row"},el("span",{class:"pill",tabindex:"0"},t.phase+" ⓘ",el("span",{class:"box",role:"tooltip"},t.phaseTip))));
   if(t.ai){c.append(el("div",{class:"muted"},t.official),el("div",{style:"font-size:17px;font-weight:500;line-height:1.45"},t.goal),el("div",{style:"line-height:1.5"},t.desc));}
   else c.append(el("div",{class:"muted"},"We don't have a plain-language summary for this trial yet. This is the registry's own text."),el("div",{style:"line-height:1.5"},t.summary));
+  c.append(el("div",{class:"row"},el("span",{class:"pill",tabindex:"0"},t.phase+" ⓘ",el("span",{class:"box",role:"tooltip"},t.phaseTip))));
   if(t.early)c.append(el("div",{class:"box1 early"},"This is an early-stage study. It is not designed to prove the treatment works."));
   for(const m of matches(t))c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: you answered yes to "+m.q.short+". "),"The trial's exclusion list says: “"+m.line+"”"));
   if(t.needs&&P.health.planned==="No")c.append(el("div",{class:"box1 check"},el("b",{},"Worth checking: this study is for people who need prostate surgery. "),"Its requirements say: “"+t.needs+"”"));
