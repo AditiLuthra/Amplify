@@ -1,0 +1,1598 @@
+{
+ "NCT06341517": {
+  "card": {
+   "primary_objective": "The researchers are mainly testing whether a non-invasive magnetic stimulation treatment applied to the cerebellum reduces apathy (low motivation and interest) in people with schizophrenia, compared with a sham treatment. This is a randomized, sham-controlled efficacy study.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Non-invasive magnetic stimulation of the cerebellum to treat apathy in people with schizophrenia",
+   "goal": "Investigate whether repeated magnetic stimulation of the cerebellum can reduce apathy in adults with schizophrenia.",
+   "description": "Participants are assigned by chance to receive either active magnetic stimulation or a sham (imitation) treatment that does not deliver active stimulation. Stimulation is given through a magnetic coil held against the head, up to eight sessions a day for five days, and apathy (loss of motivation and interest, one of the negative symptoms of schizophrenia) is measured over 12 weeks. Researchers hope to learn whether this approach can reduce apathy in adults aged 18 to 65 with schizophrenia.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07795554": {
+  "card": {
+   "primary_objective": "Test whether accelerated deep transcranial magnetic stimulation, given after food-craving exposure, reduces antipsychotic-induced weight gain in people with schizophrenia, compared with sham stimulation; it also looks at safety. It is a randomized, sham-controlled treatment trial.",
+   "category": "Procedure",
+   "subcategory": "Transcranial magnetic stimulation (TMS)",
+   "short_title": "Magnetic brain stimulation for weight gain caused by antipsychotic medicine in schizophrenia",
+   "goal": "Evaluate whether magnetic stimulation of the brain can reduce weight gain caused by antipsychotic medicines in people with schizophrenia.",
+   "description": "Adults aged 18 to 60 are assigned by chance to real or sham (inactive) deep transcranial magnetic stimulation, which uses magnetic pulses on the head. Sessions are given 3 times a day for 10 days, each after a food-craving task, with weight and BMI checked up to day 42.",
+   "category_label": "Procedure - Transcranial magnetic stimulation (TMS)",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT07821697": {
+  "card": {
+   "primary_objective": "Early-phase study testing whether a scalp-based EEG device placed under the scalp skin (subgaleal EEG) can detect seizures as well as the standard brain-implanted electrodes (SEEG) that patients are already having. The device is what is being tested, in a record-only design.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "Testing an under-the-scalp EEG recorder for seizures in adults with drug-resistant epilepsy",
+   "goal": "Evaluate whether an EEG recorder placed under the scalp can detect seizures as well as standard brain electrodes in adults with drug-resistant epilepsy.",
+   "description": "Adults with epilepsy that has not responded to medicines, who are already having standard electrode monitoring in hospital, also have a subgaleal EEG (a brain-wave recorder placed under the scalp skin) that only records. Researchers compare its recordings with the standard monitoring for up to 14 days. This is an early-phase study.",
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06647069": {
+  "card": {
+   "primary_objective": "This is an early-stage (phase 1) dose-finding and safety study. Researchers mainly want to find out whether SAR448501, a bispecific antibody, is safe and which dose(s) may be best in adults with lupus or rheumatoid arthritis, while also looking at early signs of response.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Early-stage safety and dose study of SAR448501 for lupus and rheumatoid arthritis",
+   "goal": "Determine the most suitable dose of SAR448501 and whether it is safe for adults with lupus or rheumatoid arthritis.",
+   "description": "This is an early-stage study of whether SAR448501, a bispecific antibody (a medicine designed to attach to two different targets), is safe. Everyone receives the medicine, and groups of participants receive different dose levels so researchers can compare them. Treatment lasts 71 days, and each person is followed for at least about 13 months, with researchers checking side effects, blood and heart tests, and early signs of response.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06350110": {
+  "card": {
+   "primary_objective": "Early-stage (phase 1/2) safety and dose-finding study: researchers want to find the highest dose of CD19/BCMA CAR-T cells that people with hard-to-treat systemic lupus erythematosus can tolerate, and to record side effects. It is a single-group treatment study with no comparison group.",
+   "category": "Medicine",
+   "subcategory": "Cell therapy",
+   "short_title": "CAR-T cell therapy for lupus that has not responded to other treatment",
+   "goal": "Determine the highest dose of CAR-T cell therapy that people with hard-to-treat systemic lupus erythematosus can safely tolerate.",
+   "description": "Participants first receive two chemotherapy medicines through a vein to prepare the body, then an infusion of CAR-T cells, which are the person's own immune cells modified in a laboratory to target certain B cells (immune cells involved in lupus). Some people who respond well and have enough cells available may receive 2 or 3 additional doses. Researchers will record side effects over the first 28 days at three dose levels.",
+   "category_label": "Medicine - Cell therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06849128": {
+  "card": {
+   "primary_objective": "To find out whether NeuroReAlign Therapy improves thinking skills more than conventional cognitive training in stroke survivors. This is a randomized comparison study of a treatment's effect.",
+   "category": "Therapy",
+   "subcategory": null,
+   "short_title": "NeuroReAlign therapy to improve thinking skills in people who had a stroke",
+   "goal": "Investigate whether NeuroReAlign Therapy improves thinking skills compared with conventional cognitive training in stroke survivors.",
+   "description": "Participants are randomly assigned (by chance) to either NeuroReAlign Therapy or conventional cognitive training. NeuroReAlign combines treadmill and balance training, sensory stimulation, cognitive exercises and motivation, while conventional training uses paper, computer and therapist-guided thinking exercises; both last 45 minutes, three times a week, for 4 weeks. Thinking skills are tested before and after the 4 weeks, and the study is open to adults aged 18 to 70 who had a stroke more than 6 months ago and can walk independently.",
+   "category_label": "Therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07389473": {
+  "card": {
+   "primary_objective": "The researchers want to find out whether a virtual reality headset (the Gaize device) can accurately detect eye movement patterns linked to long-term use of prescribed psychiatric medicines. This is a test-development study that compares people who take these medicines with people who do not.",
+   "category": "Diagnostic research",
+   "subcategory": null,
+   "short_title": "Virtual reality headset eye test for adults taking long-term psychiatric medication",
+   "goal": "Evaluate whether a virtual reality headset can detect eye movement patterns linked to long-term use of psychiatric medications.",
+   "description": "Adults aged 18 to 65 who have taken a prescribed psychiatric (psychotropic) medicine for more than 3 months, and a comparison group of similar adults who do not take these medicines, have their eye movements measured with a headset. The measurements use eye tests in a virtual environment and take place over one day.",
+   "category_label": "Diagnostic research",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07144904": {
+  "card": {
+   "primary_objective": "Test whether a fluorescent dye (indocyanine green) put through a temporary ureter stent helps surgeons find the ureter and shortens operating time during robot-assisted endometriosis surgery. Patients are having the surgery anyway; each person serves as their own comparison, with the dye on one side and standard viewing on the other.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Fluorescent dye to help find the ureter during robotic surgery for advanced endometriosis",
+   "goal": "Evaluate whether a fluorescent dye helps surgeons identify the ureter and shorten operating time in robotic surgery for advanced endometriosis.",
+   "description": "People already having robot-assisted surgery for advanced endometriosis take part. A temporary thin tube (stent) is placed in the ureter, the tube that carries urine from the kidney to the bladder, on one side chosen by chance, and a glowing dye is passed through it so the ureter shows up under special imaging. The other side is found with standard viewing, so each person is compared with themselves. Researchers will measure operating time on each side and follow participants for up to 6 weeks for ureter, bladder or surgical complications.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT06605963": {
+  "card": {
+   "primary_objective": "To find out whether PPV-06 reduces knee pain and improves physical function compared with a placebo, and whether it is safe; this is a Phase 2 randomized, placebo-controlled test of a treatment, with efficacy and safety as the main aims.",
+   "category": "Medicine",
+   "subcategory": "Immunotherapy",
+   "short_title": "PPV-06 immunotherapy injections for pain in inflammatory knee osteoarthritis",
+   "goal": "Investigate whether PPV-06 immunotherapy can reduce knee pain and improve function in people with inflammatory knee osteoarthritis.",
+   "description": "PPV-06 is designed to prompt the body to make antibodies against interleukin-6 (IL-6), a molecule involved in inflammation. Participants are randomly assigned by chance to receive either PPV-06 or a placebo (an inactive substitute) as six injections under the skin over about two years. Throughout the study, participants complete pain and physical function questionnaires and have MRI scans, blood tests and safety checks.",
+   "category_label": "Medicine - Immunotherapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07780890": {
+  "card": {
+   "primary_objective": "The researchers are mainly trying to develop and validate a Brillouin imaging scan as a test that measures water content in the cornea and other eye tissues, in healthy people and people with eye conditions. This is a test-development study, although the registry lists it as observational.",
+   "category": "Diagnostic research",
+   "subcategory": "Imaging",
+   "short_title": "Brillouin eye scan to measure corneal water content in healthy people and eye patients",
+   "goal": "Develop a Brillouin eye scan to measure water content in eye tissues of healthy people and patients.",
+   "description": "This study tests a Brillouin eye scanner, a research device that measures water content in the cornea (the clear front layer of the eye) and other eye tissues. Healthy volunteers with normal eyes and people with certain eye conditions, such as glaucoma, dry eye disease, keratoconus or previous LASIK surgery, will each have one imaging session lasting about 1 to 2 hours. Researchers hope the scan could eventually help detect and manage corneal and other eye conditions more precisely.",
+   "category_label": "Diagnostic research - Imaging",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT05786196": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether standalone canaloplasty eye surgery done with the iTrack Advance device lowers eye pressure as well as the same surgery done with the OMNI Surgical System, in people with mild to moderate primary open-angle glaucoma. This is a randomized (assigned by chance) comparison testing how well the two versions work.",
+   "category": "Surgery",
+   "subcategory": null,
+   "short_title": "Eye surgery using one of two devices for mild to moderate open-angle glaucoma",
+   "goal": "Compare whether two devices for standalone canaloplasty lower eye pressure in people with mild to moderate glaucoma.",
+   "description": "Participants are randomly assigned (by chance) to have canaloplasty surgery with either the iTrack Advance device or the OMNI Surgical System. The surgery widens the eye's drainage channel (Schlemm's canal) using a thin tube and a gel, and it is the operation itself, not a surgery people would already be having. Eye pressure is measured at each visit over 12 months.",
+   "category_label": "Surgery",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07369713": {
+  "card": {
+   "primary_objective": "This is a small pilot study mainly checking whether a larger trial of accelerated magnetic brain stimulation for adolescent depression is practical, and looking at safety, acceptability and early signs of benefit. It compares two ways of choosing the brain target with sham (inactive) stimulation.",
+   "category": "Procedure",
+   "subcategory": "Transcranial magnetic stimulation (TMS)",
+   "short_title": "Accelerated magnetic brain stimulation for teenagers with depression",
+   "goal": "Evaluate whether a larger study of accelerated magnetic brain stimulation for depression in teenagers is practical, and how safe and acceptable it is.",
+   "description": "Teenagers aged 12 to 18 with major depression receive 50 sessions of magnetic stimulation over 10 days, or sham (inactive) stimulation that feels similar. Participants are randomized (assigned by chance) to one of three groups: stimulation at a target chosen from their own MRI brain scan, stimulation at a standard target, or sham stimulation. Depression symptoms are checked after treatment and at 1 and 3 months, and participants continue their usual psychiatric medicines throughout.\n\nThis is a pilot study, meaning a small first step to help plan later larger trials.",
+   "category_label": "Procedure - Transcranial magnetic stimulation (TMS)",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07515638": {
+  "card": {
+   "primary_objective": "This is an observational study that follows adults with rheumatoid arthritis, lupus or systemic sclerosis, plus healthy volunteers, over 5 years. The main aim is to build a database and sample bank and test whether blood-based biological markers can tell people with autoimmune disease apart from people without.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Following adults with rheumatoid arthritis, lupus or systemic sclerosis, and healthy volunteers, over time",
+   "goal": "Understand how autoimmune diseases differ biologically from good health by following patients and healthy volunteers over time and studying their samples.",
+   "description": "Adults with rheumatoid arthritis, lupus (systemic lupus erythematosus) or systemic sclerosis, and healthy adult volunteers, are followed for up to 5 years at one hospital in Montpellier, France. No treatment is given. Participants give blood samples, fill in questionnaires about health, lifestyle and environment, and have eye or small blood vessel examinations; stool, urine, saliva and tissue biopsies are optional. Researchers want to learn which biological markers separate people with these diseases from people without them.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06951919": {
+  "card": {
+   "primary_objective": "This is an efficacy study that mainly asks whether the home-based HOBSCOTCH-MS program improves quality of life and thinking skills in people with multiple sclerosis who have memory and thinking problems. A smaller part looks at caregivers, who may optionally join, and whether the program reduces their caregiving burden and improves their wellbeing. Participants are randomly assigned to start the program now or after a 3-month wait.",
+   "category": "Therapy",
+   "subcategory": "Talk therapy",
+   "short_title": "Home-based problem-solving therapy for thinking and memory problems in people with multiple sclerosis",
+   "goal": "Investigate whether home-based coaching improves quality of life and thinking in people with multiple sclerosis and memory problems.",
+   "description": "Participants have one-on-one sessions, mostly by video and telephone, with a certified cognitive coach over about 6 months. The program is based on problem-solving therapy (a talk-based approach to working through everyday difficulties) and includes mindfulness or relaxation training, short homework tasks, and a daily diary on a smartphone app. One group starts right away and the other starts after a 3-month wait, and caregivers may optionally join some sessions and complete questionnaires about their own wellbeing.",
+   "category_label": "Therapy - Talk therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06364644": {
+  "card": {
+   "primary_objective": "Testing whether a 6-month program of problem-solving training, community health worker support and supervised exercise improves fitness more than education plus a community exercise facility membership, in adults with low socioeconomic status, type 2 diabetes, obesity and early heart changes.",
+   "category": "Lifestyle",
+   "subcategory": "Exercise",
+   "short_title": "Support program and exercise to protect the heart in adults with type 2 diabetes and obesity",
+   "goal": "Determine whether a support program with problem-solving training, health worker help and exercise improves fitness more than education and a YMCA membership alone.",
+   "description": "Participants are randomly assigned to one of two 6-month programs. One group gets group problem-solving sessions, community health worker support and exercise with a coach at a YMCA. The other gets a YMCA membership and monthly newsletters. Fitness is measured by how far people walk in 6 minutes.\n\nThe study is for adults aged 30 to 70 with low socioeconomic status, type 2 diabetes, obesity and early heart changes, but no heart failure diagnosis.\n\n ADI note: none.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Lifestyle - Exercise",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT06428188": {
+  "card": {
+   "primary_objective": "This is an early-stage (phase 1/2) study mainly testing the safety of CAR-T cells aimed at two targets (BCMA and CD19) in people with autoimmune diseases that have returned or not responded to treatment, including finding the highest dose that is tolerated. How well it works is also assessed, but safety is the main aim.",
+   "category": "Medicine",
+   "subcategory": "Cell therapy",
+   "short_title": "CAR-T cell therapy for autoimmune diseases that have returned or not responded to treatment",
+   "goal": "Evaluate whether CAR-T cell therapy aimed at two targets is safe for people with autoimmune diseases such as lupus or Sjogren's syndrome.",
+   "description": "CAR-T cells are a person's own immune cells that have been modified in a laboratory to target specific cells in the body. Participants first receive two chemotherapy medicines through a vein over a few days, then an infusion of the CAR-T cells; some may receive 2 or 3 more doses. This is an early-stage study where everyone receives the CAR-T treatment, and researchers will also look at how the disease changes afterwards.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Medicine - Cell therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07858123": {
+  "card": {
+   "primary_objective": "Researchers are mainly testing whether a new inhaler combining three medicines works better than Seretide at improving lung function in teenagers with uncontrolled asthma, and also looking at its safety. This is a Phase 3 randomized comparison, not a pilot or feasibility study.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "New asthma inhaler compared with Seretide in teenagers with uncontrolled asthma",
+   "goal": "Determine whether a new three-drug asthma inhaler improves lung function compared with Seretide in teenagers with asthma.",
+   "description": "Teenagers aged 12 to 17 whose asthma is not well controlled, despite medium-dose inhaled steroids with a long-acting bronchodilator, will be assigned by chance to use either the new inhaler or Seretide, an approved asthma inhaler, for about 52 weeks. The new inhaler combines an inhaled steroid with two medicines that open the airways. Participants will have breathing tests and complete questionnaires about asthma control and quality of life during the study.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT05624931": {
+  "card": {
+   "primary_objective": "This is a pilot study checking whether a short cognitive behavioral therapy (CBT) program for pregnant women with depression or posttraumatic stress is practical and acceptable, with the aim of supporting use of HIV prevention medicine (PrEP). It compares the program with usual antenatal care, and early signs of benefit are a smaller part.",
+   "category": "Therapy",
+   "subcategory": "Talk therapy",
+   "short_title": "Brief talk therapy to help pregnant women keep taking HIV prevention medicine",
+   "goal": "Evaluate whether a short talk therapy program for pregnant women with depression or traumatic stress is practical and acceptable to support taking HIV prevention medicine.",
+   "description": "The program is about four talk therapy sessions using cognitive behavioral therapy (CBT) skills, added to antenatal care at a clinic in Cape Town. It is compared, by chance assignment, with usual antenatal care plus information about PrEP and a referral to psychological services. Researchers will also look at how well women keep taking PrEP.\n\nThis study is for HIV-negative pregnant women aged 15 and over.\n\n ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍ ‍",
+   "category_label": "Therapy - Talk therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07603063": {
+  "card": {
+   "primary_objective": "Researchers want to measure how common postpartum depression is in women up to 12 months after giving birth, and whether it is linked to body image dissatisfaction, self-objectification and comparing appearance on social media. This is an observational survey study with no treatment given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Postpartum depression and body image concerns in new mothers who use social media",
+   "goal": "Understand whether postpartum depression is linked to body image concerns, self-objectification and social media appearance comparison in women after childbirth.",
+   "description": "Participants are women aged 18 or older, between 4 weeks and 12 months after giving birth, who seek care at an obstetrics department. They answer online questionnaires about their mood, how they view their body, and how they use social media. The study does not give any treatment. Researchers want to learn how these experiences relate to one another in this group.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06937385": {
+  "card": {
+   "primary_objective": "To find out whether a numbing medicine (bupivacaine) injected into the neck muscles relieves non-traumatic headache pain as well as the usual intravenous (IV) medicines given in the emergency department. This is a Phase 3 randomized comparison, designed to test whether the injection is not less effective than the IV medicines.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Neck injection of numbing medicine versus intravenous medicines for non-traumatic headache",
+   "goal": "Investigate whether a neck injection of numbing medicine (bupivacaine) can relieve non-traumatic headache as well as intravenous medicines.",
+   "description": "Adults who come to the emergency department with a non-traumatic headache are randomly assigned by chance to receive either bilateral injections of numbing medicine into the neck muscles near the sixth and seventh neck vertebrae, or intravenous medicines chosen by their physician. Because the study is open-label, participants and staff know which treatment is being given. Pain is rated on a 0 to 10 scale at 30 minutes and 24 hours after treatment, along with emergency department length of stay and the need for additional medicines.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07418658": {
+  "card": {
+   "primary_objective": "The researchers want to find out whether the gut lining (duodenal barrier) and gut bacteria (microbiome) differ in people with untreated Parkinson's disease compared with healthy volunteers of similar age. This is an observational study: participants are measured and sampled, and no treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Gut changes in people with untreated Parkinson's disease",
+   "goal": "Investigate whether the gut lining and gut bacteria differ in people with untreated Parkinson's disease compared with healthy controls.",
+   "description": "Researchers are comparing people with untreated Parkinson's disease, meaning those who have not started Parkinson's medication, with healthy volunteers of similar age. Participants give a stool sample at home, swallow small markers so an X-ray can show how long food takes to pass through the gut, complete questionnaires, and attend one clinic visit with an X-ray, clinical assessment and blood sample, with an optional camera test of the upper gut and small tissue samples also offered.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT04897334": {
+  "card": {
+   "primary_objective": "Test whether brain stimulation with a weak electrical current (tDCS), combined with memory-based cognitive therapy, improves thinking skills in people soon after a stroke, compared with sham (inactive) stimulation plus the same therapy.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Brain stimulation plus memory exercises for thinking problems after a stroke",
+   "goal": "Determine whether brain stimulation combined with thinking exercises improves thinking skills in people recovering soon after a stroke.",
+   "description": "Participants have 5 daily 20-minute sessions of transcranial direct current stimulation (tDCS), in which a small electrical current is delivered through electrodes on the scalp, while doing a letter memory task. Half receive real stimulation and half receive sham (inactive) stimulation, assigned by chance, where the current switches off after a short time. Thinking tests are done before and after the sessions and again in the months that follow.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07028216": {
+  "card": {
+   "primary_objective": "Researchers are mainly trying to find out whether the way an 8-week Mindful Self-Compassion course is delivered, in person or by video conference, affects anxiety and depression symptoms. This is a randomized comparison of two delivery formats (assigned by chance) in adults with anxiety or depression.",
+   "category": "Lifestyle",
+   "subcategory": "Meditation",
+   "short_title": "Mindful self-compassion classes for anxiety or depression, in person versus by video",
+   "goal": "Compare in-person and video-conference Mindful Self-Compassion classes for reducing anxiety and depression in adults with these conditions.",
+   "description": "Participants are randomly assigned by chance to one of two groups: a weekly 8-week Mindful Self-Compassion class held in person, or the same class held by video conference. Each class lasts about 2 hours and is taught in a group setting, and the course teaches mindfulness meditation skills to help people build self-compassion. Anxiety and depression symptoms are measured with questionnaires at 8 weeks.",
+   "category_label": "Lifestyle - Meditation",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07736079": {
+  "card": {
+   "primary_objective": "Observational study measuring serum preptin levels in women with PCOS compared with women without PCOS, and examining how preptin relates to insulin resistance. The main aim is to learn whether preptin levels differ and how they relate to insulin resistance; no treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Blood levels of preptin (a peptide made with insulin) in women with polycystic ovary syndrome (PCOS)",
+   "goal": "Investigate whether blood preptin levels differ in women with polycystic ovary syndrome (PCOS) and how they relate to insulin resistance.",
+   "description": "Women aged 18 to 45 with PCOS will be compared with women who have similar complaints but do not meet the criteria for PCOS. Researchers will measure preptin, a small protein released alongside insulin, in a blood sample (serum), and will also look at insulin resistance (when the body responds less well to insulin). The study aims to learn whether preptin levels differ between the two groups and whether they are linked to insulin resistance.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07596680": {
+  "card": {
+   "primary_objective": "An early-phase, single-group study testing the safety, how the body handles it, and early effectiveness of a donor-made (universal) CAR-T cell treatment in adults with several autoimmune diseases. The main aim is to find out whether this treatment is safe and whether it works.",
+   "category": "Medicine",
+   "subcategory": "Cell therapy",
+   "short_title": "Donor-made CAR-T cell therapy for adults with autoimmune diseases such as lupus",
+   "goal": "Evaluate whether a universal CAR-T cell treatment is safe and can help adults with several autoantibody-related autoimmune diseases.",
+   "description": "This is an early-stage study of a CAR-T cell treatment, in which immune cells are engineered to target two proteins (CD19 and BCMA) found on certain immune cells. Participants first receive chemotherapy medicines (fludarabine and cyclophosphamide) to lower their own immune cells, then one infusion of the CAR-T cells into a vein. The study includes adults aged 18 to 70 with lupus, systemic sclerosis, ANCA-associated vasculitis, inflammatory muscle disease or Sjögren's syndrome, and follows them for 2 years.",
+   "category_label": "Medicine - Cell therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07932145": {
+  "card": {
+   "primary_objective": "The researchers mainly want to find out whether starting eplerenone early works better at lowering blood pressure than the standard starting treatment, telmisartan, in adults with low-renin essential hypertension. This is a randomized (assigned by chance) treatment study that tests how well the treatment works, with blood pressure change over 12 weeks as the main measure.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Early eplerenone versus standard treatment for low-renin high blood pressure",
+   "goal": "Investigate whether early eplerenone lowers blood pressure more than standard treatment in adults with low-renin high blood pressure.",
+   "description": "Participants will be randomly assigned by chance to start either eplerenone, a medicine that acts on a hormone receptor involved in salt and fluid balance, or telmisartan, the standard starting medicine in this study. Other blood pressure medicines such as amlodipine, hydrochlorothiazide and doxazosin may be added as needed to reach a target below 140/90 mmHg, and treatment lasts 24 weeks with clinic visits and remote follow-up. Researchers hope the early eplerenone approach may lower blood pressure more and reduce the number of medicines needed.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT05552547": {
+  "card": {
+   "primary_objective": "To find out whether blood pressure readings taken at home can diagnose high blood pressure in African American teens as accurately as 24-hour ambulatory monitoring, which the record calls the best standard. This is a study to develop and evaluate a diagnostic method, comparing the two approaches.",
+   "category": "Diagnostic research",
+   "subcategory": null,
+   "short_title": "Home blood pressure checks to detect high blood pressure in African American teens",
+   "goal": "Evaluate whether blood pressure measured at home can identify high blood pressure in African American teens as well as 24-hour monitoring.",
+   "description": "Teens aged 13 to 18 measure their own blood pressure at home twice a day for three days, and also wear a blood pressure monitor for 24 hours. Researchers compare the results of the two methods. A small group of teens and parents will also be invited to short telephone interviews about their experience with both methods.",
+   "category_label": "Diagnostic research",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT06780046": {
+  "card": {
+   "primary_objective": "The researchers want to find out how often people with severe or very severe COPD in Brazil are admitted to hospital, have flare-ups (sudden worsening of symptoms), or die over one year. This is an observational cohort study: participants are followed and measured, and no treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Following people with severe chronic obstructive pulmonary disease (COPD) in Brazil over one year",
+   "goal": "Understand how often people with severe COPD in Brazil are hospitalized, have flare-ups or experience deaths.",
+   "description": "Adults with severe or very severe COPD who are followed at participating hospitals across Brazil will be followed for 12 months. The study does not give any treatment; it records hospital stays, flare-ups, vaccinations and deaths, with in-person visits at the start, 6 and 12 months and remote consultations at 3 and 9 months. Researchers want to learn more about this group in Brazil, where the record notes there is no national data on it.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07114120": {
+  "card": {
+   "primary_objective": "To find out whether taking Bailing Capsules together with Guben Kechuan Granules, added to standard Western medical treatment, reduces acute exacerbations in adults with stable bronchiectasis. It is a randomized treatment trial that also looks at safety.",
+   "category": "Supplement",
+   "subcategory": "Herbal medicine",
+   "short_title": "Bailing Capsules and Guben Kechuan Granules added to standard care for stable bronchiectasis",
+   "goal": "Determine whether adding Bailing Capsules and Guben Kechuan Granules to standard treatment reduces flare-ups in adults with stable bronchiectasis.",
+   "description": "Participants are assigned by chance to take the capsules (four at a time) and the granules (one bag at a time), each three times a day for 24 weeks, alongside standard Western medical treatment, or to have standard treatment alone. Flare-ups (acute exacerbations) are worsening of symptoms such as cough. Participants visit the clinic for checkups and tests at 4, 12, 24 and 48 weeks and keep a diary of their symptoms. The study also looks at the safety of the combination.",
+   "category_label": "Supplement - Herbal medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06832735": {
+  "card": {
+   "primary_objective": "The researchers want to measure the health-related quality of life of women with polycystic ovary syndrome (PCOS) in Egypt and find out which factors affect it. This is an observational study: participants complete a questionnaire and information is taken from their medical records, with no treatment given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Quality of life in women with polycystic ovary syndrome (PCOS) attending clinics in Sohag, Egypt",
+   "goal": "Understand how polycystic ovary syndrome affects women's quality of life and which factors influence it, in women aged 18 to 45.",
+   "description": "Participants will complete the Polycystic Ovary Syndrome Questionnaire (PCOSQ), which asks 26 questions about emotions, body hair, weight, infertility and menstrual problems. Information from their medical charts will also be collected. The study is run at Sohag University Hospital and includes women visiting its gynecology and clinical nutrition clinics.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "audit_pending"
+  }
+ },
+ "NCT07055113": {
+  "card": {
+   "primary_objective": "Researchers want to compare two ways of delivering virtual physical therapy at home (one-on-one versus small group) to each other and to usual care, to see which better improves self-management (patient activation) in rural people with hip or knee osteoarthritis. It is a randomized study testing whether the programs work.",
+   "category": "Therapy",
+   "subcategory": "Physical therapy",
+   "short_title": "Online physical therapy at home for hip or knee arthritis in rural areas",
+   "goal": "Compare whether one-on-one or group virtual physical therapy at home better helps rural adults manage hip or knee osteoarthritis.",
+   "description": "Everyone first continues usual arthritis care for 12 weeks, then is randomly assigned (by chance) to 12 weeks of video-call physical therapy, either one-on-one or in a group of 4-5 people. Both programs include education, exercises with resistance bands, goal setting and step-count goals. Questionnaires are completed for up to 12 months afterwards.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Therapy - Physical therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT07113548": {
+  "card": {
+   "primary_objective": "The researchers are mainly testing whether a personalized online cognitive behavioral therapy program (PERSONAE) reduces depression scores more than standard online cognitive behavioral therapy in adults with mild to moderate depression. This is a randomized treatment study, and the app's safety is also assessed.",
+   "category": "Therapy",
+   "subcategory": "Talk therapy",
+   "short_title": "Personalized online cognitive behavioral therapy (CBT) for adults with mild to moderate depression",
+   "goal": "Determine whether a personalized online therapy program reduces mild to moderate depression more than standard online therapy.",
+   "description": "Participants complete a 12-week online program based on cognitive behavioral therapy (CBT), a talk-based approach that helps people change unhelpful thoughts and behaviors, delivered through an app. The program is tailored to each person's symptoms and can include weekly written feedback from a psychologist, while the comparison group uses a standard online CBT program that follows the same order for everyone. Depression scores are measured with a questionnaire at the start, after treatment, and at 3, 6 and 12 months.",
+   "category_label": "Therapy - Talk therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06699407": {
+  "card": {
+   "primary_objective": "To test whether Qishenyiqi dripping pills work and are safe compared with a placebo for changes in heart size and shape (remodeling) in people with long-term heart failure after a heart attack. The main measure is change in the heart's left ventricle volume over 12 months.",
+   "category": "Supplement",
+   "subcategory": "Herbal medicine",
+   "short_title": "Qishenyiqi dripping pills for long-term heart failure after a heart attack",
+   "goal": "Investigate whether Qishenyiqi dripping pills can improve changes in the heart's size and shape in people with heart failure after a heart attack.",
+   "description": "Participants are randomly assigned (by chance) to take either Qishenyiqi dripping pills, a Chinese medicine, or a placebo (a look-alike with no active ingredient). They take one bag three times a day for 12 months. Researchers will measure the heart's size and function and record heart-related problems and safety over that time.",
+   "category_label": "Supplement - Herbal medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT07083531": {
+  "card": {
+   "primary_objective": "Observational study comparing older postmenopausal women of African descent with and without sickle cell trait to find out whether sickle cell trait is linked to lower bone density, reduced muscle function and greater frailty. No treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Bone health, muscle function and frailty in older women with sickle cell trait",
+   "goal": "Understand whether sickle cell trait is linked to bone thinning, reduced muscle function and frailty in older women of African descent.",
+   "description": "Women aged 50 or older who no longer have periods are compared, with and without sickle cell trait (an inherited blood trait). Participants give a blood sample, have a bone and muscle scan (DEXA), complete questionnaires, and do walking and physical performance tests. No treatment is given.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06213402": {
+  "card": {
+   "primary_objective": "Observational registry study that collects health record data from people with rare inherited anaemia disorders across Europe to estimate how common these conditions are, how long diagnosis takes and survival. No treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "European patient registry for rare inherited anaemia disorders such as sickle cell disease and thalassemia",
+   "goal": "Understand how common rare anaemia disorders are in Europe, and how patients are diagnosed, managed and treated, by collecting health record data.",
+   "description": "Researchers will collect clinical and laboratory information from the electronic health records of people with rare anaemias (low red blood cell conditions), such as sickle cell disease, thalassemia, pyruvate kinase deficiency and red blood cell membrane disorders. Participants are already having regular follow-up at health centers in the European Union, and the study gives no treatment. Data covers up to 15 years, including past and future records, and researchers also want to describe diagnosis delays and survival.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07087678": {
+  "card": {
+   "primary_objective": "The researchers are mainly comparing whether BurstDR microdosing reduces moderate to severe headache days more than standard tonic stimulation, both delivered by an implanted occipital nerve stimulator. The official title calls this a feasibility trial, and the record also lists safety as a secondary question.",
+   "category": "Surgery",
+   "subcategory": null,
+   "short_title": "Implanted nerve stimulator for chronic migraine, comparing two stimulation settings",
+   "goal": "Compare two stimulation settings of an implanted nerve stimulator for reducing headache days in chronic migraine.",
+   "description": "Participants keep a headache diary, have the device implanted in an operation, and are randomly assigned (by chance) to either tonic stimulation, the type currently used in this unit, which causes a noticeable tingling sensation (paraesthesia), or BurstDR microdosing, which the record says is not noticeable. After three months the number of moderate to severe headache days is compared, and people who do not respond may switch to the other type, with follow-up continuing for one year and an optional check at two years.",
+   "category_label": "Surgery",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07316296": {
+  "card": {
+   "primary_objective": "Test whether the medicine atomoxetine reduces freezing of gait in people with Parkinson's disease compared with a placebo, and learn what role noradrenaline plays in freezing. This is a randomized crossover treatment study.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Atomoxetine to reduce freezing of gait in people with Parkinson's disease",
+   "goal": "Determine whether the medicine atomoxetine can reduce freezing of gait, when walking suddenly stops, in people with Parkinson's disease.",
+   "description": "Participants take a single dose of atomoxetine and a single dose of a placebo (a capsule with no medicine) on two visits one week apart, in a random order. Researchers measure walking and brain activity with an MRI scan, and participants fill in questionnaires about anxiety, stress and quality of life. The study also looks at what role noradrenaline, a chemical messenger in the brain, plays in freezing of gait.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT07795125": {
+  "card": {
+   "primary_objective": "The researchers mainly want to find out whether rimegepant 75 mg capsules reduce endometriosis-associated pain compared with a placebo (inactive capsule). This is a Phase 2 study that tests whether a treatment works.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Rimegepant capsules to test whether they relieve pelvic pain from endometriosis",
+   "goal": "Investigate whether rimegepant capsules can reduce pelvic pain in women with endometriosis, compared with a placebo.",
+   "description": "Women aged 18 to 45 with moderate-to-severe endometriosis pain will be assigned by chance to take either rimegepant 75 mg or a matching placebo capsule every other day for 12 weeks. Participants will record their pain each day in an electronic diary on a 0 to 10 scale, and will attend clinic visits and do pregnancy tests during the study.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07301255": {
+  "card": {
+   "primary_objective": "This is a Phase 2 study, a mid-stage trial. Its main aim is to find out whether the tablet ENV-294 is safe and well tolerated in adults with moderate-to-severe asthma, with its effects on asthma control and lung function also studied.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "ENV-294 tablets for moderate-to-severe asthma in adults, taken alongside usual inhaled treatment",
+   "goal": "Investigate whether the ENV-294 tablet is safe and may help control moderate-to-severe asthma in adults.",
+   "description": "Participants are randomized (assigned by chance) to take either ENV-294 or a placebo (a look-alike tablet containing no active drug) by mouth once a day for 12 weeks, while continuing their usual inhaled steroid and long-acting bronchodilator medicines. Screening can take up to 28 days before the study starts. The main focus is on side effects, and the study also measures drug levels in the blood and changes in asthma control and lung function.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07451093": {
+  "card": {
+   "primary_objective": "To find out whether wearing a virtual reality headset, especially with hand controllers, raises seizure risk, measured by seizure-type brain activity on EEG, in teenagers and adults with epilepsy. This is a single-group safety study of a device.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "Safety of virtual reality headsets for people with epilepsy",
+   "goal": "Determine whether wearing a virtual reality headset increases seizure risk in teenagers and adults with epilepsy.",
+   "description": "Participants aged 13 and older wear a virtual reality headset for three 15-minute sessions while their brain activity is recorded with video EEG (a test that records electrical activity in the brain). The sessions are: display off, display on without hand controllers, and display on with hand controllers. Neurologists count seizure-type patterns in the brain recording (called epileptiform discharges) and compare them across the sessions.",
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT07909200": {
+  "card": {
+   "primary_objective": "To test whether a form of brain stimulation given through the scalp, aimed at one of two deep brain areas (the BNST or the amygdala), reduces anxiety in adults with generalized anxiety disorder compared with sham (inactive) stimulation. It is a randomized treatment study of efficacy and safety.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Brain stimulation through the scalp for adults with generalized anxiety disorder",
+   "goal": "Determine whether stimulating one of two deep brain areas can reduce anxiety in adults with generalized anxiety disorder.",
+   "description": "Electrodes on the scalp deliver electrical currents (temporal interference stimulation) aimed at the right amygdala, the right bed nucleus of the stria terminalis (BNST), or a sham version with no effective current. Participants are assigned by chance and have three 20-minute sessions a day for 7 days, with follow-up visits up to week 8.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT07121712": {
+  "card": {
+   "primary_objective": "Test whether a non-invasive brain stimulation treatment (navigated continuous theta burst stimulation, a form of magnetic stimulation) reduces anxiety in adults with generalized anxiety disorder compared with a sham (inactive) version, and look at how it affects brain activity. This is a randomized treatment-effectiveness study.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Magnetic brain stimulation for adults with generalized anxiety disorder",
+   "goal": "Evaluate whether magnetic stimulation of a specific brain area can reduce anxiety in adults with generalized anxiety disorder.",
+   "description": "Participants are randomly assigned to real or sham (inactive) magnetic stimulation, given three times a day for seven days. An MRI scan guides where the stimulation is placed. Anxiety questionnaires and brain scans are done before and after, with a symptom check two weeks later.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06563310": {
+  "card": {
+   "primary_objective": "A basic-science study in young adults with anxiety, testing whether real brain-scan feedback, compared with sham (look-alike but not real) feedback, changes activity in a brain area involved in emotion regulation (the prefrontal cortex) and changes ratings of negative feelings toward images. It is not testing a treatment for anxiety.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Brain-scan feedback and emotion regulation in young adults with anxiety",
+   "goal": "Understand how seeing feedback on one's own brain activity during a brain scan affects brain activity and emotional reactions in young adults with anxiety.",
+   "description": "Participants aged 18 to 24 have four visits over about a month, including one MRI brain scan. During the scan they see either real feedback on their brain activity or sham feedback that looks similar but does not reflect their brain signal. Researchers measure brain activity and how negatively people rate emotional images, and participants also complete questionnaires and interviews.\n\nThe researchers hope this will help them understand the brain areas involved in emotion regulation.\n\n(Participants are assigned by chance to real or sham feedback.)",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07015996": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether adding tezepelumab (an injected medicine) to peanut oral immunotherapy helps people with peanut allergy tolerate peanut even after stopping treatment, compared with placebo plus peanut oral immunotherapy. It is an early-stage (phase 2) randomized study testing whether the treatment works, with safety also looked at.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Tezepelumab added to peanut oral immunotherapy for people aged 12 to 55 with peanut allergy",
+   "goal": "Evaluate whether adding tezepelumab to peanut oral immunotherapy helps people with peanut allergy keep tolerating peanut after treatment stops.",
+   "description": "Participants are randomized (assigned by chance) to receive injections of either tezepelumab or a placebo (an injection with no active medicine). They first have injections alone for 8 weeks, then start peanut oral immunotherapy, which means eating small, slowly increasing amounts of peanut protein, for 56 weeks while injections continue every 4 weeks. After all treatment stops, there is a 12-week period, followed by a peanut food challenge to see how much peanut they can eat without symptoms. Neither participants nor the study team know who gets which injection, and safety is also monitored.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT06256146": {
+  "card": {
+   "primary_objective": "The researchers mainly want to find out whether modified oral immunotherapy protocols (lower doses, or starting with cooked or processed forms of the food) can still build tolerance to peanut, milk or egg while causing fewer allergic reactions. The main measure is the rate of severe allergic reactions (anaphylaxis); this is a randomized treatment study comparing three protocols.",
+   "category": "Lifestyle",
+   "subcategory": "Nutrition",
+   "short_title": "Gentler oral immunotherapy protocols for peanut, milk and egg allergy in children and young adults",
+   "goal": "Compare whether lower-dose or cooked-food oral immunotherapy protocols cause fewer allergic reactions than a standard high-dose protocol in people with peanut, milk or egg allergy.",
+   "description": "Oral immunotherapy means eating small, gradually increasing amounts of the food a person is allergic to, every day, to help the body get used to it. Participants aged 2 to 40 are assigned by chance to one of three approaches: a standard high-dose protocol, a lower-dose protocol, or a protocol that starts with cooked or processed forms of the food (muffins for egg and milk, peanut puffs for peanut) before moving to the plain food. Researchers will track allergic reactions and how well each approach works over about 3 years.",
+   "category_label": "Lifestyle - Nutrition",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT03936998": {
+  "card": {
+   "primary_objective": "Early-phase (phase 1/2) randomized study testing whether VE416, a capsule of bacteria, given with an antibiotic (vancomycin) alongside low-dose peanut oral immunotherapy is safe and helps people with peanut allergy tolerate more peanut protein than peanut oral immunotherapy alone.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "VE416 bacteria capsules with peanut oral immunotherapy for peanut allergy in ages 12 to 55",
+   "goal": "Evaluate whether VE416 capsules, taken with an antibiotic alongside peanut oral immunotherapy, are safe and help people with peanut allergy tolerate peanut.",
+   "description": "Everyone in the study receives low-dose peanut oral immunotherapy (small, regular amounts of peanut protein taken by mouth). Participants are assigned by chance to take VE416 (capsules of dormant, or inactive, bacteria) and the antibiotic vancomycin either before or during the immunotherapy, or to take matching placebos (capsules with no active medicine) instead. Neither participants nor the study team know who gets which. The study includes a 5-day antibiotic course and 6 weeks of capsules, with follow-up for up to about a year, and researchers will check side effects and how much peanut protein participants can tolerate in food challenges. Researchers hope the bacteria will help the body respond better to peanut immunotherapy.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07913074": {
+  "card": {
+   "primary_objective": "A phase 2 study testing whether a new pregabalin eye drop lowers eye pressure as well as timolol, an existing glaucoma eye drop, in adults with open-angle glaucoma or high eye pressure. It also checks safety and tolerability and helps identify the most suitable of three strengths for future studies.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "New pregabalin eye drops for glaucoma or high eye pressure",
+   "goal": "Evaluate whether pregabalin eye drops lower eye pressure as well as timolol eye drops in adults with glaucoma or high eye pressure.",
+   "description": "Participants are randomly assigned (by chance) to use one of three strengths of pregabalin eye drops or timolol eye drops in the study eye for 28 days. Pregabalin is used once a day in the morning, with a matching drop without medicine in the evening, and timolol is used twice a day. Eye pressure, eye health and side effects are checked throughout, and researchers hope to learn which strength of pregabalin is most suitable for future studies.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07505394": {
+  "card": {
+   "primary_objective": "To test whether an app with a prediction algorithm, used by neurologists to adjust Parkinson's medicines, prevents impulse control problems better than usual care. This is a randomized study testing whether the approach works.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "App-guided medicine adjustment to prevent impulse control problems in Parkinson's disease",
+   "goal": "Investigate whether an app that guides neurologists' medicine adjustments can prevent impulse control problems in people with Parkinson's disease.",
+   "description": "Adults with Parkinson's disease who take dopamine agonist medicines are assigned by chance to one of two groups. In one, the neurologist adjusts treatment using the app's recommendation and makes the final decision. In the other, the neurologist adjusts treatment using usual clinical judgment and guidelines. Impulse control problems include behaviors such as gambling, compulsive shopping or eating. Participation lasts 3 years, with clinic visits about every 9 months and questionnaires and scales that check for these behaviors.",
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT06481540": {
+  "card": {
+   "primary_objective": "Test whether adding the SpiroGym app's visual feedback to home breathing muscle training improves voluntary cough strength in people with Parkinson's disease, compared with the same training without the app. This is a randomized treatment study.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "App feedback during breathing muscle training to strengthen cough in Parkinson's disease",
+   "goal": "Determine whether app-based visual feedback during breathing muscle training improves cough strength in people with Parkinson's disease.",
+   "description": "Everyone trains at home with a breathing muscle trainer, doing five sets of five forceful breaths out, five days a week for 8 weeks, then at least two days a week for 16 more weeks. People are randomized (assigned by chance) to train with or without the SpiroGym app, and cough strength is measured at the start, at 8 weeks and at 24 weeks. Researchers hope the app's visual feedback leads to a bigger improvement in cough strength.",
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT07715266": {
+  "card": {
+   "primary_objective": "This is a small pilot study of whether NOX-01 eye drops are tolerated by people with mild to moderate dry eye before and after cataract surgery, over 84 days. It also looks at how well the drops improve dry eye signs and symptoms, and at participant and investigator satisfaction.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "NOX-01 eye drops for dry eye after cataract surgery",
+   "goal": "Evaluate whether NOX-01 eye drops are well tolerated by people with dry eye before and after cataract surgery.",
+   "description": "Participants are people who are already having cataract surgery and have mild to moderate dry eye. Everyone uses NOX-01 drops, one drop in the operated eye four times a day for 84 days (12 weeks), and eye symptoms and eye tests are checked before and after surgery. NOX-01 is a preservative-free lubricant that is not yet CE-marked (the European mark for medical devices).",
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07917052": {
+  "card": {
+   "primary_objective": "Test whether a nursing-led support program based on King's Theory of Goal Attainment (spouse support, education and remote monitoring), added to routine cardiac rehabilitation, improves self-care behaviors and physical activity in people with heart failure, compared with routine care alone.",
+   "category": "Therapy",
+   "subcategory": null,
+   "short_title": "Spouse support, education and remote check-ins during heart failure rehabilitation",
+   "goal": "Investigate whether spouse support, education and remote monitoring can improve self-care and physical activity in people with heart failure in cardiac rehabilitation.",
+   "description": "Everyone takes part in routine cardiac rehabilitation for 12 weeks. Half also set goals with a nurse and their spouse, get face-to-face and video lessons, and have weekly check-ins by WhatsApp and phone. Self-care and physical activity are measured at the start, week 6 and week 12.",
+   "category_label": "Therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT06664073": {
+  "card": {
+   "primary_objective": "Researchers are mainly testing how well the HEARTRISK6 scale predicts short-term serious outcomes in emergency department patients with acute heart failure in an Egyptian population. This is an observational study: participants are assessed and followed, and no treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Testing the HEARTRISK6 risk scale in emergency department patients with acute heart failure",
+   "goal": "Determine whether the HEARTRISK6 scale predicts short-term serious outcomes in emergency patients with acute heart failure.",
+   "description": "Participants are people who come to the emergency department with acute heart failure, a sudden worsening of heart failure symptoms such as breathlessness or fatigue. Supervised cardiology residents assess them within 24 hours of emergency treatment, and routine blood tests, cardiac troponin blood tests and an ECG (heart tracing) are collected. Researchers want to learn how well the HEARTRISK6 scale, a score developed in American and Canadian populations, predicts serious outcomes over one month in Egyptian patients.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06772194": {
+  "card": {
+   "primary_objective": "Observational cohort study following adults after a stroke in Taiwan. The main measured outcome is whether people have another stroke at 3 and 12 months, and researchers also look at the range of disabilities after stroke (movement, swallowing, thinking, mood, seizures), their frequency and risk factors. No treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Following adults in Taiwan after a stroke to track repeat strokes and disabilities",
+   "goal": "Understand how often people in Taiwan have another stroke and what disabilities they develop in the year after a stroke.",
+   "description": "Adults who have recently had a stroke are followed for 12 months, with visits at the start, 3 months and 12 months. Participants complete questionnaires and assessments on movement, swallowing, thinking, mood, seizures and quality of life (about 40 minutes each), give a blood sample, and have brain MRI scans at the start and at 12 months. Researchers will record any new stroke and look at risk factors for post-stroke disabilities. No treatment is given as part of the study.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT07363603": {
+  "card": {
+   "primary_objective": "An early-stage (phase 1/2), open-label study in a small group of children testing whether an antisense medicine, given by injection into the spinal fluid at rising doses, reduces seizures and movement episodes in GNAO1 encephalopathy, while also checking safety and the right dose. It is the first time this medicine is given to people.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Antisense medicine (Tianasen) for children with GNAO1 encephalopathy, epilepsy and movement disorders",
+   "goal": "Evaluate whether an antisense medicine given by spinal injection is safe and reduces seizures and movement episodes in children with GNAO1 encephalopathy.",
+   "description": "This is an early-stage study and the first time this medicine, Tianasen, is given to people. Children aged 1 to 14 with a specific GNAO1 gene change all receive the medicine as an injection into the fluid around the spinal cord (intrathecal), with the dose raised every 2 weeks over about 12 months. Participants have frequent neurological checks, biomarker tests and safety monitoring, and researchers will use the results to choose the right dose and decide how the study continues.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT05664854": {
+  "card": {
+   "primary_objective": "This is a basic science study, not a treatment test. Researchers want to learn how the nerve fibres inside the human vagus nerve in the neck are arranged, by stimulating small groups of fibres with nerve cuff electrodes and imaging their activity during a single surgery lasting about 30 minutes.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "Nerve cuff electrodes to map vagus nerve fibres during epilepsy stimulator surgery",
+   "goal": "Investigate how nerve fibres in the human vagus nerve are arranged, using cuff electrodes that stimulate and image.",
+   "description": "People who are already having an operation to insert a vagus nerve stimulator for epilepsy may take part. During this operation, nerve cuff electrodes are placed around the exposed vagus nerve in the neck, and for about 30 minutes they are used to stimulate groups of nerve fibres and record responses such as heart rate, breathing and the electrocardiogram (ECG, a recording of the heart's electrical activity). Electrical impedance tomography (EIT) is also used, which builds images of activity within the nerve from electrical measurements taken at electrodes around it.",
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07228845": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether 3D-printed ear tips for hearing aids work as well as or better than standard ear tips for comfort, sound quality and fit in adults with hearing loss in both ears. It is an interventional crossover study of equipment, with cost and time to make as secondary comparisons.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "3D-printed ear tips for hearing aids in adults with hearing loss",
+   "goal": "Evaluate whether 3D-printed ear tips for hearing aids are as comfortable and sound as good as standard ear tips in adults with hearing loss.",
+   "description": "Adults with hearing loss in both ears wear hearing aids fitted with three kinds of custom ear tips (two 3D-printed in-house and one made by a third-party manufacturer), each for about 1 week, in an order assigned by chance. Comfort is measured with a questionnaire and sound in the ear canal is checked with a small microphone. The study also compares how long each type takes to make and what it costs.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT05775367": {
+  "card": {
+   "primary_objective": "Test whether cochlear implantation is safe and works as a treatment for infants and toddlers who are deaf in one ear, by comparing hearing at age five with children who have typical hearing and children with one-sided deafness who have no implant.",
+   "category": "Surgery",
+   "subcategory": null,
+   "short_title": "Cochlear implant surgery for infants and toddlers who are deaf in one ear",
+   "goal": "Evaluate whether cochlear implants are safe and effective for infants and toddlers who are deaf in one ear.",
+   "description": "Children in the study group have a cochlear implant (a device placed by surgery that gives access to sound) and are followed until age five, with hearing, speech and language tests. Researchers compare their results at age five with children who have typical hearing and children with one-sided deafness and no implant.",
+   "category_label": "Surgery",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06394310": {
+  "card": {
+   "primary_objective": "This is a randomized study testing whether dry needling reduces leg muscle spasticity in people with multiple sclerosis, compared with a sham (imitation) version of the procedure. Its main measure is muscle stiffness on the Modified Ashworth scale, with balance and walking also of interest.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Dry needling to reduce leg muscle stiffness in people with multiple sclerosis",
+   "goal": "Investigate whether dry needling reduces leg muscle stiffness in people with multiple sclerosis.",
+   "description": "Spasticity means muscle tightness and stiffness. Participants are randomly assigned (by chance) to either dry needling, which uses thin needles like those used in acupuncture placed into targeted muscles such as the calf muscles, or a sham (imitation) version of the procedure, with three sessions given once a week over three weeks. Muscle stiffness is measured with the Modified Ashworth scale, which rates stiffness from 0 to 4, and researchers hope dry needling may also help balance and walking.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07333196": {
+  "card": {
+   "primary_objective": "This is an observational cohort study that follows people with neurological autoimmune disorders over a long period to record how their disease changes and how they do over time. No study treatment is assigned; their therapies are based on their own needs.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Long-term observation of people with neurological autoimmune disorders such as multiple sclerosis",
+   "goal": "Understand how neurological autoimmune disorders progress over time in people followed for up to 10 years.",
+   "description": "Participants are followed for up to 10 years, with their condition checked through clinical assessments of nerve, brain, muscle and daily-life function, along with relapses and side effects. No study treatment is assigned; any treatment is based on each participant's own needs. Researchers will also measure disease-related antibodies, cytokines and immune cells to learn more about these conditions.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07526493": {
+  "card": {
+   "primary_objective": "An early-stage (phase 1), open-label study mainly testing whether a donor-derived CAR-T-type cell treatment (CD19 CAR-γδT cells) is safe and tolerated, at increasing doses, in people with several antibody-related autoimmune diseases of the nervous system that came back or did not respond to treatment. How the treatment acts in the body is also measured.",
+   "category": "Medicine",
+   "subcategory": "Cell therapy",
+   "short_title": "Donor-derived engineered immune cells for relapsed autoimmune diseases of the nervous system",
+   "goal": "Evaluate whether an engineered immune cell treatment is safe for adults with autoimmune diseases of the nervous system that have returned or not responded to treatment.",
+   "description": "Participants first receive two chemotherapy medicines (cyclophosphamide and fludarabine) over several days, then an infusion of engineered immune cells made from donor cells. This is an early-stage, open-label study (everyone receives the treatment and knows it), and different groups of people may receive different doses. Researchers will watch for side effects for 12 months and also measure how the cells behave in the body. The conditions include multiple sclerosis, myasthenia gravis and neuromyelitis optica spectrum disorder, among others.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Medicine - Cell therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT04123314": {
+  "card": {
+   "primary_objective": "This is an early-stage pilot study mainly aimed at seeing whether psilocybin, given in a supportive setting, reduces depression in people with mild cognitive impairment or early Alzheimer's disease. Safety and quality of life are also being looked at, and everyone in the study receives the treatment with no comparison group.",
+   "category": "Medicine",
+   "subcategory": "Psychedelic",
+   "short_title": "Psilocybin for depression in people with mild cognitive impairment or early Alzheimer's",
+   "goal": "Evaluate whether psilocybin can reduce depression symptoms in people with mild cognitive impairment or early Alzheimer's disease.",
+   "description": "This small early-stage study includes up to 20 people with mild memory problems or early Alzheimer's disease who also have depression. Over an 8-week course, participants receive weekly psychological support and two psilocybin sessions, with follow-up for up to 6 months, and because everyone receives the treatment (an open-label design), mood changes will be tracked through interviews with participants and a close friend or family member. Researchers hope to learn whether depression improves and whether quality of life also changes.",
+   "category_label": "Medicine - Psychedelic",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06090591": {
+  "card": {
+   "primary_objective": "This is an observational registry that follows adults treated at one hospital's cardiology department for several heart and blood clot conditions over the long term, to record their health, test results and heart-related events. No treatment is assigned by the study.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Long-term follow-up of heart patients treated at one hospital in Croatia",
+   "goal": "Understand how adults treated for heart rhythm problems, heart failure, heart attacks and blood clots do over many years of follow-up.",
+   "description": "This registry follows adults treated in one hospital's cardiology department, including people with acute coronary syndrome (sudden reduced blood flow to the heart), heart failure, irregular heart rhythms, blood clots in the lungs or veins, and those who had a heart valve or heart rhythm device implanted. Researchers will collect information on health status, routine blood test results and major heart-related events such as bleeding complications and deaths, for up to 10 years. The study does not assign any treatment; participants receive the care they would have had anyway.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06500988": {
+  "card": {
+   "primary_objective": "Researchers are testing, in a randomized trial following an earlier pilot, whether a comprehensive digital atrial fibrillation management program improves quality of life and reduces atrial fibrillation, compared with usual care. The main outcome measured is staying free of irregular heart rhythm episodes between 91 and 365 days after catheter ablation.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "Digital program to help people manage atrial fibrillation, including after catheter ablation",
+   "goal": "Evaluate whether a digital program helps people with atrial fibrillation stay free of abnormal heart rhythms after catheter ablation.",
+   "description": "Participants are assigned by chance (randomized) to either a multi-part digital program or their care team's usual care. The program is designed to help people learn about atrial fibrillation management, follow recommended treatments and lifestyle changes, and get guidance during atrial fibrillation episodes. Researchers will follow participants for up to a year, looking at irregular heart rhythm episodes after catheter ablation (a procedure on the heart to treat abnormal rhythm), quality of life and the time spent in atrial fibrillation.",
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06631287": {
+  "card": {
+   "primary_objective": "Test whether baricitinib, compared with a placebo, improves thinking (neurocognitive) function in adults with Long COVID. This is a phase 3 treatment-effect study; physical function, quality of life and breathlessness are additional measures.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Baricitinib tablets for thinking and physical symptoms in people with Long COVID",
+   "goal": "Determine whether baricitinib improves thinking and memory function in adults who have Long COVID.",
+   "description": "Participants take either baricitinib, a tablet that blocks a signaling pathway (the Janus kinase pathway) involved in inflammation, or a matching placebo (a capsule with no active medicine) once a day for 24 weeks. Neither participants nor researchers know who gets which. Researchers will also look at physical function, exercise capacity, breathlessness, quality of life and overall symptoms, with follow-up to 12 months.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT04362150": {
+  "card": {
+   "primary_objective": "The main aim is to watch and measure adults who have recovered from COVID-19 over time, using interviews, saliva and blood samples, to understand variation in long-term immune response between individuals. No treatment is given; this is an observational study.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Long-term effects of COVID-19 in recovered adults, tracked with saliva and blood samples",
+   "goal": "Understand how COVID-19 affects the immune system and health over time in adults who have recovered.",
+   "description": "Adults aged 18 and over who had a positive COVID-19 test and have recovered from the acute illness are invited to take part. Participants have an interview, a saliva sample and a blood draw at a baseline visit of about 90 minutes, then shorter visits of 20 to 40 minutes monthly for 3 months and every 3 months for up to 2 years. Researchers want to learn how immune responses and health change over time after infection, and how these differ between people, including by age, sex and race.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06883513": {
+  "card": {
+   "primary_objective": "The main aim is to test whether a specific hands-on osteopathic treatment sequence (osteopathic manipulative therapy, OMT) improves long COVID symptoms overall, and whether two sessions help more than one. The study compares it with a different osteopathic sequence in a randomized crossover design.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Osteopathic manipulative therapy (hands-on treatment) for long COVID symptoms",
+   "goal": "Investigate whether a hands-on osteopathic sequence improves long COVID symptoms, and whether two sessions help more than one.",
+   "description": "Participants are assigned by chance to one of two osteopathic (hands-on, body-based) treatment sequences: one designed for long COVID, and a comparison sequence that targets other areas of the body. At a second in-person visit, everyone receives the long COVID sequence, and participants complete online symptom surveys over about eight weeks, while blood pressure and heart rate are also measured at visits. A small earlier study suggested this sequence may improve smell, and this trial looks at a wider range of symptoms.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07652034": {
+  "card": {
+   "primary_objective": "Researchers want to describe how headache frequency and related symptoms change over time in adults with migraine who have had, or plan to have, middle meningeal artery embolization as part of routine care. This is an observational registry: it analyzes data already recorded in routine care and does not assign or add any treatment.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Headache changes over time in adults with migraine treated by artery embolization",
+   "goal": "Understand how headache frequency changes over time in adults with migraine who undergo embolization.",
+   "description": "This registry collects information already recorded during routine care for adults with migraine who have had, or are planning, a procedure called middle meningeal artery (MMA) embolization, in which a doctor blocks a small artery using embolic devices. The procedure is chosen by the treating doctor, not by the study, and no study visits, treatments or tests are added. Over 12 months, researchers will look at patient-reported headache days, headache severity, medication use, disability, quality of life and reported side effects.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07751497": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether rimegepant works at least as well as flunarizine at reducing days with moderate-to-severe vestibular symptoms in adults with vestibular migraine. It is a randomized treatment-comparison (non-inferiority) study of preventive medicines.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Rimegepant compared with flunarizine to prevent vestibular migraine in adults",
+   "goal": "Determine whether rimegepant works at least as well as flunarizine in reducing days of dizziness and vertigo in adults with vestibular migraine.",
+   "description": "Vestibular migraine causes repeated episodes of dizziness or vertigo. Adults are randomly assigned (by chance) to take either rimegepant, a dissolving tablet taken once daily, or flunarizine, taken once nightly, for 12 weeks. Participation lasts about 20 weeks, including a 4-week observation period before treatment and a 4-week safety follow-up. Participants record their symptoms daily in an electronic diary.\n\nRimegepant blocks a protein called CGRP that is involved in migraine attacks.\n\nResearchers also look at side effects.\n\nParticipants know which medicine they receive.\n\nThe study takes place in China, Italy, Spain and the United Kingdom.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07568496": {
+  "card": {
+   "primary_objective": "To test whether a greater occipital nerve block (an injection at the back of the head) works better than a saline placebo injection for adults with migraine and medication overuse headache who are stopping their acute pain medicines. The main outcome is how many still have medication overuse headache at 1 and 3 months.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Nerve block injection at the back of the head for migraine with medication overuse headache",
+   "goal": "Determine whether a nerve block injection helps people with migraine and medication overuse headache while they stop overused painkillers.",
+   "description": "Medication overuse headache is a headache linked to taking pain medicines too often. Adults are assigned by chance to an injection at the back of the head of numbing medicine plus a steroid, or to a salt-water (saline) placebo injection. Participants are followed for 3 months, with headache days, severity and medicine use recorded.A placebo injection has no active medicine.Researchers want to learn whether the nerve block helps during the withdrawal from acute pain medicines.Researchers want to learn whether the nerve block helps people stop overusing pain medicines.Participants are followed for 3 months with headache days, severity and medicine use recorded.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07280780": {
+  "card": {
+   "primary_objective": "Researchers want to learn how blood sugar changes over about two weeks after a steroid injection near the spine, and whether the change differs between people with type 2 diabetes and people without diabetes. It is an observational study: participants are already scheduled for the injection, and a glucose sensor is used to measure what happens.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Blood sugar changes after a spinal steroid injection in people with and without type 2 diabetes",
+   "goal": "Understand how blood sugar levels change after an epidural steroid injection, and compare people with type 2 diabetes with people without diabetes.",
+   "description": "Participants wear a small glucose sensor on the upper arm for about 15 days. On Day 3 they have their already scheduled epidural steroid injection (a steroid medicine, dexamethasone, injected near the spinal nerves in the neck or lower back). Researchers will compare average glucose levels and time spent in the target range before and after the injection. There are three clinic visits, on Days 1, 3 and 15.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07595549": {
+  "card": {
+   "primary_objective": "A phase 3 study testing whether a once-monthly injected medicine, berobenatide, helps adults who are overweight or have obesity lose weight, and whether it is safe, compared with a placebo.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Berobenatide, a monthly injection, for weight loss in adults who are overweight or have obesity",
+   "goal": "Determine whether monthly berobenatide injections help adults who are overweight or have obesity lose weight, and whether the medicine is safe.",
+   "description": "Participants are assigned by chance (randomized) to receive berobenatide or a placebo (an injection with no medicine in it that looks the same). It is given monthly as a shot under the skin of the belly area. People in the study may also have type 2 diabetes. The study lasts about 20 months, with about 15 visits at the study site and 2 phone visits. Researchers hope it may help people lose weight.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06576583": {
+  "card": {
+   "primary_objective": "Researchers mainly want to find out whether implanting engineered cartilage grown from a person's own nasal cells works better than current surgical treatments for knee-cap (patellofemoral) osteoarthritis. This is a phase 2 efficacy trial in which participants are randomized to the new graft or to a standard surgery depending on disease stage.",
+   "category": "Surgery",
+   "subcategory": "Cell therapy",
+   "short_title": "Engineered cartilage from nasal cells, implanted during knee surgery, for osteoarthritis behind the kneecap",
+   "goal": "Evaluate whether cartilage grown from a person's own nasal cells improves knee symptoms in patellofemoral osteoarthritis compared with standard surgery.",
+   "description": "Cartilage is grown in a laboratory from cells taken from the participant's own nose, then implanted in the knee during an operation. Participants are assigned by chance to this graft or to a standard surgery: a cartilage repair procedure for earlier-stage disease, or a knee-cap joint replacement for later-stage disease. Knee symptoms are tracked with questionnaires for 2 years, and X-rays and MRI scans are also used to look at changes in the joint.\n\nThe study is for adults aged 18 to 70.",
+   "category_label": "Surgery - Cell therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT06683092": {
+  "card": {
+   "primary_objective": "An observational study that watches and measures what happens, without giving any study treatment, in people with cystic fibrosis who start a new triple-therapy medicine (vanzacaftor/tezacaftor/deutivacaftor) after mental health, thinking or liver problems with an earlier similar medicine. The main aim is to see how often mental health symptoms, thinking changes or liver injury occur and lead to stopping or changing the dose.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Monitoring mental health and liver safety when restarting triple therapy for cystic fibrosis",
+   "goal": "Understand how often mental health, thinking or liver problems return when people with cystic fibrosis start a new triple-therapy medicine after problems with an earlier one.",
+   "description": "This study follows people with cystic fibrosis aged 6 and up who had mental health, memory or liver problems with an earlier medicine (elexacaftor/tezacaftor/ivacaftor) and now plan to start vanzacaftor/tezacaftor/deutivacaftor. The study gives no treatment; participants take the medicine as prescribed by their care team. Depending on their group, participants complete daily diaries and surveys for up to a year, and may have a thinking (cognitive) assessment or a liver blood test before starting and about 28 days later. Researchers want to learn how often these problems occur and whether the dose is stopped or changed. Children under 12 have a caregiver complete the diaries and surveys.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT04763993": {
+  "card": {
+   "primary_objective": "Researchers are mainly trying to find out whether acid reflux (GERD) that people with obesity already have gets worse after sleeve gastrectomy more than after gastric bypass. It is a randomized treatment study comparing two weight-loss operations.",
+   "category": "Surgery",
+   "subcategory": null,
+   "short_title": "Gastric bypass versus sleeve gastrectomy for acid reflux in people who have obesity",
+   "goal": "Compare whether acid reflux changes differently after sleeve gastrectomy or gastric bypass in people who have obesity and already have reflux.",
+   "description": "Adults who have obesity and acid reflux (gastroesophageal reflux disease, or GERD) are assigned by chance to one of two weight-loss operations. Reflux is measured with 24-hour acid monitoring before surgery and again 12 and 24 months afterwards.\n\nVisits also check symptoms, quality of life and other obesity-related conditions.\n\nResearchers hope to learn which operation affects reflux differently.",
+   "category_label": "Surgery",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07666412": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether two surgical ways of treating ovarian endometrioma (removing the cyst wall versus burning it away with argon plasma) differ in how well they preserve ovarian reserve. It is a randomized treatment trial comparing two operations that patients would have anyway.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Two surgical methods for ovarian endometrioma and their effect on egg supply",
+   "goal": "Compare whether removing an ovarian endometrioma cyst or treating it with argon plasma better preserves ovarian reserve in women having surgery.",
+   "description": "Women aged 18 to 40 having surgery for ovarian endometrioma (a cyst on the ovary caused by endometriosis) are assigned by chance to one of two methods: removing the cyst wall, or opening the cyst and treating its inner surface with an argon plasma jet. Ovarian reserve, the supply of eggs left in the ovary, is checked by ultrasound and blood tests over 12 months, and recurrence is also followed.\n\nResearchers hope to learn whether argon plasma affects ovarian reserve differently from cyst removal.\n\n ::: ignore",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT06983769": {
+  "card": {
+   "primary_objective": "Researchers mainly want to find out whether a dental oral appliance that moves the jaw forward works as well as a CPAP machine for improving thinking and memory in people with moderate-to-severe sleep apnea and mild cognitive impairment. This is a randomized treatment comparison testing whether the appliance is non-inferior to CPAP.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "Mouth appliance versus CPAP machine for sleep apnea and mild memory and thinking problems",
+   "goal": "Compare whether a custom-fitted mouth appliance works as well as a CPAP machine for improving thinking skills in people with sleep apnea.",
+   "description": "Adults aged 45 and older with moderate-to-severe obstructive sleep apnea (breathing repeatedly becomes blocked during sleep) and mild cognitive impairment are randomly assigned (by chance) to use either a CPAP machine, which blows air through a mask, or a mouth appliance that holds the lower jaw forward during sleep. Thinking skills are tested at the start, at 6 months and at 12 months, and brain MRI scans are also used to look at brain structure and function.\n\nResearchers hope the mouth appliance will prove to work as well as CPAP for thinking skills.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT06145841": {
+  "card": {
+   "primary_objective": "Researchers mainly want to find out how well a blood-based sequencing test identifies the germs causing severe pneumonia or sepsis in people with advanced HIV, compared with usual tests, and how often its results match the final diagnosis. This is an observational evaluation of a test, with groups based on whether the test was used in real-world care.",
+   "category": "Diagnostic research",
+   "subcategory": "Blood test",
+   "short_title": "Blood sequencing test for infections in people with advanced HIV and severe pneumonia or sepsis",
+   "goal": "Evaluate how well a blood sequencing test identifies infections in people with HIV and severe pneumonia or sepsis.",
+   "description": "Participants have HIV at an advanced stage (AIDS, acquired immunodeficiency syndrome) and severe pneumonia or sepsis. One group has a blood sample tested with metagenomic next-generation sequencing (a method that reads genetic material from the microbes in a sample) alongside usual tests, while the other group has usual tests alone, and groups are based on whether the test was used in routine care. Researchers will compare the germs found by each approach, how often results match the final diagnosis, and follow participants for four weeks.",
+   "category_label": "Diagnostic research - Blood test",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT04513626": {
+  "card": {
+   "primary_objective": "The main aim is to find out whether switching to the two-drug combination doravirine plus raltegravir keeps HIV viral load suppressed at week 48, compared with keeping the current treatment and switching later. This is a randomized treatment study (testing whether a treatment works) in adults already well controlled on HIV medicines.",
+   "category": "Medicine",
+   "subcategory": "Antiviral",
+   "short_title": "Two-drug HIV treatment (doravirine and raltegravir) for people with suppressed virus",
+   "goal": "Investigate whether switching to doravirine plus raltegravir keeps HIV viral load suppressed in adults already on treatment.",
+   "description": "Adults with HIV whose virus is already controlled on their current medicines are assigned by chance (randomized) either to switch straight away to doravirine and raltegravir, two HIV medicines taken together, or to keep their current treatment for 48 weeks and then switch. Viral load, the amount of HIV in the blood, is measured at week 48, and participants are followed for 96 weeks in total. Researchers are looking for treatment options that may reduce long-term side effects and interactions with other medicines.",
+   "category_label": "Medicine - Antiviral",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06987318": {
+  "card": {
+   "primary_objective": "An early-phase (Phase 1) study mainly testing the safety of two antibody medicines given together to people living with HIV who started HIV treatment early, and whether they help control the virus during a planned, closely monitored pause in HIV medicines.",
+   "category": "Medicine",
+   "subcategory": "Immunotherapy",
+   "short_title": "Two antibody infusions for people with HIV during a planned pause in HIV medicines",
+   "goal": "Evaluate whether two antibody medicines given together are safe and can help control HIV during a planned pause in HIV treatment.",
+   "description": "Adults living with HIV who started HIV medicines (antiretroviral therapy, or ART) early receive two antibody medicines by infusion into a vein, then pause ART under close monitoring. Both groups get the same infusions on different schedules, and restart ART when set criteria are met. Taking part lasts up to 98 weeks.",
+   "category_label": "Medicine - Immunotherapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT07691411": {
+  "card": {
+   "primary_objective": "A feasibility study testing whether a smartphone program that tracks mood, thinking and daily activity and sends personalized self-care messages is practical and acceptable for people recovering from a stroke. Any early look at effects on depression, thinking and daily functioning is secondary.",
+   "category": "Lifestyle",
+   "subcategory": null,
+   "short_title": "Smartphone app with personalized self-care messages for people recovering from a stroke",
+   "goal": "Evaluate whether a smartphone self-management program using symptom tracking and machine learning is practical for people recovering from a stroke.",
+   "description": "For one week, participants answer brief daily surveys on their phone about mood, thoughts and activities. In the next phase, an app called RehabCare Companion sends personalized self-care messages based on their answers, which a computer program (machine learning) has analyzed. Participants complete assessments of depression, thinking and daily functioning before and after the program, and they take part in a group interview to share their experiences.\n\nThe study is looking at how practical and acceptable the program is, and also gives an early look at whether it helps mood, thinking and daily activities.  ||| ONLY_ONE_PARAGRAPH",
+   "category_label": "Lifestyle",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT07316049": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether using an AI-based decision support tool, which helps doctors choose treatment to restore blood flow in acute ischemic stroke, leads to better recovery at 90 days than standard care. This is a randomized study that compares stroke centers using the tool with centers giving standard care.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "AI decision support tool for doctors treating sudden ischemic stroke",
+   "goal": "Evaluate whether an AI decision support tool for doctors improves recovery in people having an ischemic stroke who are assessed for blood-flow treatment.",
+   "description": "Twenty stroke centers are assigned by chance to use the computer tool or to give standard care. The tool reviews a patient's clinical and scan information and shows guideline-based recommendations on clot-dissolving medicine and/or clot removal, but doctors make all final treatment decisions. Adults who arrive within 24 hours of stroke symptoms and are being assessed for these treatments take part, and their recovery is checked 90 days after the stroke.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_category_changed"
+  }
+ },
+ "NCT07412119": {
+  "card": {
+   "primary_objective": "This is an observational study that measures asthma control, anxiety, depression and readiness for adulthood in adolescents with asthma and their parents, using questionnaires over 12 months. No treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Questionnaires on asthma control and mental health for teenagers with asthma",
+   "goal": "Understand the asthma control, mental health and transition readiness of teenagers aged 12 to 18 with asthma.",
+   "description": "Teenagers aged 12 to 18 with asthma, and their parents, will fill in questionnaires about asthma control, anxiety and depression symptoms, self-management, and readiness for the move to adult life. The study lasts 12 months and gives no treatment, and researchers do not change any diagnosis or treatment decisions.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07558954": {
+  "card": {
+   "primary_objective": "The researchers want to find out whether a new family-based lung rehabilitation program improves asthma control in school-age children, compared with usual rehabilitation care. This is a randomized controlled trial that tests a treatment program against routine care.",
+   "category": "Therapy",
+   "subcategory": null,
+   "short_title": "Family-supported lung rehabilitation at home for school-age children with asthma",
+   "goal": "Investigate whether a family-based lung rehabilitation program improves asthma control in school-age children versus routine care.",
+   "description": "Children aged 6 to 12 with asthma and their families are assigned by chance to either the family-empowered program or the usual rehabilitation care. The family-empowered program includes education, skills training and home-based guidance over 12 weeks. Asthma control is measured using the Childhood Asthma Control Test, a score from 0 to 27 where higher scores mean better control, with follow-up visits continuing 24 and 48 weeks after the program.",
+   "category_label": "Therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT05507840": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether light treatment (photobiomodulation) given to one eye lowers the chance that the eye develops late age-related macular degeneration over 3 years, compared with a very low-intensity light in the other eye. This is a randomized treatment study that tests whether the treatment works.",
+   "category": "Procedure",
+   "subcategory": null,
+   "short_title": "Light treatment (photobiomodulation) for dry macular degeneration in one eye",
+   "goal": "Investigate whether light treatment reduces late macular degeneration risk in an eye with dry macular degeneration.",
+   "description": "This trial compares light treatment (photobiomodulation), given with a Valeda machine, against a very low-intensity light from the same machine. Each participant, aged 50 or older, has dry age-related macular degeneration (AMD) in one eye and wet AMD in the other. The treatment is applied to the dry-AMD eye every six months for two years, and the other eye receives the low-intensity light as the comparison. Researchers will check over three years whether late AMD develops in the dry-AMD eye.",
+   "category_label": "Procedure",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07786116": {
+  "card": {
+   "primary_objective": "The main aim is to watch and measure: researchers compare breath methane levels, and how they relate to gut, blood and symptom changes, in people with Parkinson's, REM sleep behaviour disorder, memory and thinking problems, and healthy people. A smaller part gives a probiotic to 15 people with Parkinson's who have high methane levels, to see whether it changes methane production.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Gut methane levels in Parkinson's disease and related sleep and memory conditions",
+   "goal": "Understand how gut methane levels relate to the progression of Parkinson's disease and related sleep, memory and thinking conditions.",
+   "description": "Adults aged 55 and over attend two visits 18 months apart for breath methane tests, stool and blood tests, and checks of thinking and movement. A smaller part of the study gives 15 people with Parkinson's who have high methane levels a daily probiotic capsule (Lactobacillus reuteri) for 18 months to see if it changes methane levels.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT07550231": {
+  "card": {
+   "primary_objective": "Dose-finding study (phase 2, randomized) to determine the most suitable dose of an investigational tablet, AD-211, for people with knee osteoarthritis, with knee pain during activity as the main measure. An existing tablet (AD-2113) is used as a comparison.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Finding the best dose of AD-211 tablets for knee osteoarthritis",
+   "goal": "Determine the most suitable dose of the tablet AD-211 for adults who have osteoarthritis of the knee.",
+   "description": "Participants are assigned by chance to take one of three doses of AD-211 or a comparison tablet called AD-2113, by mouth twice daily. Treatment lasts about 13 weeks, and researchers track changes in knee pain during activity. Neither participants nor researchers know who receives which tablet.",
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07936799": {
+  "card": {
+   "primary_objective": "This is a pilot study to find out whether a larger study is practical, in pregnant people with chronic high blood pressure being checked for preeclampsia. It tests whether managing care based on a blood test (sFlt-1/PlGF) can be carried out, by randomly assigning results to be shown to the care team or hidden.",
+   "category": "Diagnostic research",
+   "subcategory": "Blood test",
+   "short_title": "Blood test to guide care for pregnant people with chronic high blood pressure",
+   "goal": "Evaluate whether a larger study using a blood test to guide care in pregnant people with chronic high blood pressure is practical.",
+   "description": "Pregnant people being checked for preeclampsia (a pregnancy complication linked to high blood pressure) have blood tests. Results are shared with the care team for one group and kept hidden for the other, assigned by chance. Tests are repeated at later visits or weekly if admitted to hospital.",
+   "category_label": "Diagnostic research - Blood test",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06941441": {
+  "card": {
+   "primary_objective": "Mainly to find out whether a remotely monitored home exercise program is feasible for people with pulmonary arterial hypertension who are starting sotatercept, including recruitment, adherence, safety and remote walk test measurement. This is a single-group feasibility study with no comparison group.",
+   "category": "Lifestyle",
+   "subcategory": "Exercise",
+   "short_title": "Remotely monitored home exercise for pulmonary arterial hypertension",
+   "goal": "Evaluate whether a larger study of home exercise for people with pulmonary arterial hypertension is practical.",
+   "description": "Participants will follow a tailored, progressive home exercise program for 24 weeks, using a wrist-worn fitness tracker and oxygen level monitoring. Participants will also receive sotatercept as prescribed at no cost, as part of the study plan. This feasibility study looks at whether the program can be carried out and measured at home before a larger study is considered.",
+   "category_label": "Lifestyle - Exercise",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "audit_pending"
+  }
+ },
+ "NCT06617273": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether keeping eye pressure steady and close to normal during cataract surgery reduces surgical trauma in people with diabetic retinopathy. It is a randomized treatment study of a surgical device that senses and regulates pressure inside the eye, comparing two pressure settings.",
+   "category": "Device",
+   "subcategory": null,
+   "short_title": "Steady, near-normal eye pressure during cataract surgery in people with diabetic retinopathy",
+   "goal": "Investigate whether keeping eye pressure steady and close to normal during cataract surgery reduces surgical trauma in people with diabetic retinopathy.",
+   "description": "People with diabetes who are already planning cataract surgery on both eyes have each eye operated on using a handpiece that senses and regulates pressure inside the eye. One eye is operated on at a near-normal pressure and the other at a higher pressure, and which eye gets which is assigned by chance. Eye measurements are taken before surgery and for up to a month afterwards.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Device",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06944522": {
+  "card": {
+   "primary_objective": "Phase 3 study testing whether bemdaneprocel, a cell therapy placed into the brain through surgery, improves movement symptoms in adults with Parkinson's disease compared with sham (pretend) surgery. Main aim is efficacy, with safety also assessed.",
+   "category": "Surgery",
+   "subcategory": "Cell therapy",
+   "short_title": "Cell therapy placed into the brain during surgery for Parkinson's disease",
+   "goal": "Determine whether bemdaneprocel, a cell therapy placed into the brain, improves movement symptoms in adults with Parkinson's disease.",
+   "description": "Bemdaneprocel is made of immature nerve cells grown from human embryonic stem cells, and it is placed into the brain during an operation. Participants are assigned by chance to receive the cells or a sham surgery (a pretend operation), and neither they nor the study team will know which for the main part of the study. Both groups take medicines to suppress the immune system, and participants are followed for at least 18 months, or up to five years if they receive the cells.",
+   "category_label": "Surgery - Cell therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT05452772": {
+  "card": {
+   "primary_objective": "The main aim is to test whether psilocybin helps people quit smoking more than niacin does. This is a randomized comparison (efficacy test) in which both groups also receive cognitive behavior therapy.",
+   "category": "Medicine",
+   "subcategory": "Psychedelic",
+   "short_title": "Psilocybin, a psychedelic compound, to help adults quit smoking",
+   "goal": "Determine whether psilocybin, compared with niacin, helps adults who smoke daily quit smoking, measured at 12 months.",
+   "description": "Participants are randomly assigned by chance to receive either psilocybin, a psychedelic compound that acts on serotonin receptors in the brain, or niacin, a vitamin used here as a comparison, in two sessions one week apart. Everyone in the trial also receives cognitive behavior therapy (CBT), a talk-based therapy, and whether participants stay smoke-free is checked over 12 months. The researchers expect that psilocybin will lead to more people staying smoke-free than niacin.",
+   "category_label": "Medicine - Psychedelic",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06093477": {
+  "card": {
+   "primary_objective": "The main aim is to find out whether a larger study of melatonin for teens having major musculoskeletal surgery would be practical, and whether the study design and measurements are acceptable to patients and families. This is a feasibility study, not a test of whether melatonin works.",
+   "category": "Supplement",
+   "subcategory": "Melatonin",
+   "short_title": "Melatonin pill for sleep and recovery in teens having major musculoskeletal surgery",
+   "goal": "Evaluate whether a larger study of melatonin for teens having major musculoskeletal surgery is practical and acceptable.",
+   "description": "Teens are randomly assigned (by chance) to take either a melatonin pill or a placebo (dummy pill) each day, before and after surgery. Everyone also receives sleep hygiene instructions (habits that support good sleep). Participants wear a watch-like device that records movement, and complete short daily check-in surveys for about 5 weeks around surgery, plus three longer online surveys over 4 months. A parent or caregiver also takes part by completing surveys.",
+   "category_label": "Supplement - Melatonin",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06682429": {
+  "card": {
+   "primary_objective": "Test whether adding home-based telerehabilitation (computer-delivered arm therapy with therapist video contact) to usual care improves arm function and reduces disability after stroke, compared with usual care alone. It is a randomized treatment-effectiveness study.",
+   "category": "Therapy",
+   "subcategory": "Physical therapy",
+   "short_title": "Home-based telerehabilitation to improve arm movement after stroke",
+   "goal": "Evaluate whether adding telerehabilitation for arm movement to usual care improves arm function and reduces disability after stroke.",
+   "description": "Adults with arm weakness from a stroke 3 to 9 months ago are randomly assigned to usual care with or without telerehabilitation. Telerehabilitation is 70 minutes a day, 6 days a week for 6 weeks, using games, exercises and stroke education on a home computer. Half the sessions are supervised by a therapist. People in the usual care group are offered it after the study.\n\nThe study lasts about 8 months and includes 4 in-person visits.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Therapy - Physical therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT05573490": {
+  "card": {
+   "primary_objective": "A small preliminary study to generate early data on whether a combined program of computerized brain training and Tai Chi/Qi Gong is practical and may help cognition, daily functioning and mood in people with early-onset Alzheimer's disease, compared with brain games and stretching. Feasibility is a main aim alongside early signs of benefit.",
+   "category": "Lifestyle",
+   "subcategory": "Exercise",
+   "short_title": "Tai Chi, Qi Gong and brain training for people with early-onset Alzheimer's disease",
+   "goal": "Evaluate whether a program combining Tai Chi, Qi Gong and app-based brain training is practical and may help people with early-onset Alzheimer's disease.",
+   "description": "Over 14 weeks, people are assigned by chance (randomized) to either Tai Chi and Qi Gong with a brain training app, or to brain games on the same app with stretching exercises. Participants do the training at home, and memory, thinking, daily functioning and mood are checked after the program and again about 6 months later. Researchers hope the combined program will lead to better results than the comparison group.",
+   "category_label": "Lifestyle - Exercise",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07188623": {
+  "card": {
+   "primary_objective": "The main aim is to find out whether using a virtual reality headset for behavioral activation is feasible, acceptable and tolerable for older adults with depression. A secondary aim is to explore whether it helps depression. This is a single-group feasibility study with no comparison group.",
+   "category": "Therapy",
+   "subcategory": "Virtual reality",
+   "short_title": "Using virtual reality to support behavioral activation for older adults with depression",
+   "goal": "Evaluate whether virtual reality headsets can deliver behavioral activation practically and acceptably for older adults with depression.",
+   "description": "Behavioral activation is a therapy that helps people plan and take part in enjoyable or meaningful activities. Every participant meets a clinician once a week for four weeks, and between sessions chooses at least one enjoyable activity a day to do in a loaned virtual reality headset, which looks similar to glasses. Depression scores are measured at each session, and participants complete short questionnaires about their experience with the headset.",
+   "category_label": "Therapy - Virtual reality",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT03694626": {
+  "card": {
+   "primary_objective": "The researchers are mainly trying to develop and evaluate an objective test for light sensitivity, using facial responses, pupil responses, eye electrical signals and wrist sensor readings, and to see whether it can tell light-sensitive people from others. This is a test-development study; no treatment is given.",
+   "category": "Diagnostic research",
+   "subcategory": null,
+   "short_title": "Developing a test for light sensitivity in people with migraine or brain injury",
+   "goal": "Determine whether measuring facial, pupil and eye electrical responses to light can objectively identify light sensitivity in people with migraine or brain injury.",
+   "description": "Participants take part in one visit with several non-invasive eye and face tests while looking at lights of different brightness. These include a hand-held device that records pupil and retina responses, video of the face, small skin electrodes near the eye, eye scans, and wrist sensors that record heart rate and skin conductance. Participants also rate how bright and uncomfortable each light feels. The study includes healthy volunteers and people with migraine or traumatic brain injury, with and without light sensitivity.",
+   "category_label": "Diagnostic research",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT00001372": {
+  "card": {
+   "primary_objective": "This is an observational study with no treatment given. Researchers want to learn how systemic lupus erythematosus (SLE) develops and changes over time, including how it damages organs, and which genetic factors make a person susceptible to it.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Studying how systemic lupus erythematosus develops over time in patients and relatives",
+   "goal": "Understand how systemic lupus erythematosus develops and changes over time, and what genetic factors play a role.",
+   "description": "Adults and children aged 3 and older with lupus, along with some of their relatives, may take part; no study treatment is given. Patients have a medical history, physical examination, and blood and urine tests, and may also have questionnaires, imaging scans, skin or organ biopsies, and genetic testing, with follow-up at least once a year. Relatives complete a short medical history questionnaire and provide a DNA sample from blood or a cheek swab, and some healthy volunteers also provide blood, urine, and cardiovascular testing.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT06784323": {
+  "card": {
+   "primary_objective": "Researchers want to find out whether an anti-inflammatory diet built around familiar American foods helps people with ulcerative colitis reach remission, and to identify biological markers that show who responds. It is an interventional study testing whether a dietary treatment works.",
+   "category": "Lifestyle",
+   "subcategory": "Nutrition",
+   "short_title": "Anti-inflammatory diet using familiar American foods for people with ulcerative colitis",
+   "goal": "Determine whether an anti-inflammatory diet using familiar American foods can help people with ulcerative colitis reach remission and identify who responds.",
+   "description": "For up to 8 weeks, participants follow the diet. Some receive three catered meals a day delivered to their homes weekly, and others have weekly video sessions with a dietitian plus a grocery stipend. Participants are assigned by chance, and their symptoms and a stool test are checked.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Lifestyle - Nutrition",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT06423118": {
+  "card": {
+   "primary_objective": "Observational (cross-sectional) study to find out whether sleep measures, such as breathing interruptions during sleep, are linked to memory and thinking performance in older adults, using a wearable sensor system to record sleep. No treatment is given.",
+   "category": "Observational study",
+   "subcategory": null,
+   "short_title": "Sleep apnea and memory and thinking in healthy older adults, measured with wearable sensors",
+   "goal": "Investigate whether sleep measures, including breathing interruptions during sleep, are linked to memory and thinking performance in older adults.",
+   "description": "Adults aged 55 to 85 without dementia take a 1-hour set of memory and thinking tests, unless they already did the same tests at the research institute in the past year. They then wear two small sensors, one on the chest and one on a finger, at home for 24 hours. Researchers will look at whether the sleep information from the sensors relates to test performance. No treatment is given, and the record does not describe any direct benefit to participants.",
+   "category_label": "Observational study",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT07472712": {
+  "card": {
+   "primary_objective": "Mainly a feasibility and acceptability check (recruitment, enrollment, attendance, retention) of adding a produce prescription program to a 12-month diabetes prevention program for adults with prediabetes, with blood sugar, weight and physical activity also measured. Randomized comparison with the diabetes prevention program alone.",
+   "category": "Lifestyle",
+   "subcategory": "Nutrition",
+   "short_title": "Fresh fruit and vegetable prescriptions within a diabetes prevention program for adults with prediabetes",
+   "goal": "Evaluate whether adding a fruit and vegetable prescription program to a diabetes prevention program is practical for adults with prediabetes.",
+   "description": "Everyone in the study joins a 12-month lifestyle program on healthy eating and physical activity. Half are also randomly assigned (by chance) to receive bags of fresh fruits and vegetables, four cooking demonstrations, and referrals to community resources if they report social needs. Researchers will track participation and measure blood sugar, weight and physical activity.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Lifestyle - Nutrition",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ },
+ "NCT05018793": {
+  "card": {
+   "primary_objective": "The main aim is to find out whether a single spinal-fluid (intrathecal) injection of donor-derived mesenchymal stem cells is safe for people with spinal cord injury. This is an early-stage (Phase 1) single-group study, and whether the treatment improves function is a secondary aim.",
+   "category": "Medicine",
+   "subcategory": "Stem cell therapy",
+   "short_title": "Donor umbilical cord or placenta stem cells injected into spinal fluid for spinal cord injury",
+   "goal": "Determine whether donor stem cells injected into the spinal fluid are safe for people with spinal cord injury.",
+   "description": "Participants will receive one injection of 100 million stem cells, grown in a laboratory from donor umbilical cord or placenta tissue, into the spinal fluid that surrounds the spinal cord. Side effects and complications will be monitored over four years, with assessments before treatment and at 1, 6, 12, 24, 36 and 48 months afterward. The trial also measures changes in movement and sensation using the American Spinal Injury Association (ASIA) scale, but its main focus is safety.",
+   "category_label": "Medicine - Stem cell therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "auto_passed"
+  }
+ },
+ "NCT07226726": {
+  "card": {
+   "primary_objective": "An early-stage (phase 1) single-group study giving a nasal treatment made from stem cell exosomes to adults with congenital myasthenic syndrome, tracking outcomes (oxygen saturation is the main measure) for 6 months. It is mainly an early look at the treatment in people, with safety as a central question; the record does not state a safety outcome, so it is described as an early-stage study.",
+   "category": "Medicine",
+   "subcategory": null,
+   "short_title": "Nasal stem cell exosome treatment for adults with congenital myasthenic syndrome",
+   "goal": "Evaluate in an early-stage study a nasal treatment made from stem cell exosomes in adults with congenital myasthenic syndrome.",
+   "description": "This is an early-stage study in which everyone receives the same treatment: a nasal (through the nose) solution of exosomes, tiny particles released by stem cells taken from umbilical cord or placenta. Participants are checked before treatment and followed for 6 months afterward, with blood oxygen level (oxygen saturation) as the main measurement. Participants must be adults with a doctor's diagnosis and be able to travel to the treatment site.",
+   "cleaned_fields": [
+    "description"
+   ],
+   "category_label": "Medicine",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "needs_review"
+  }
+ },
+ "NCT05985785": {
+  "card": {
+   "primary_objective": "Test whether an injection of a person's own concentrated bone marrow cells (BMAC) improves knee pain and function in knee osteoarthritis compared with a corticosteroid injection. This is a randomized treatment-comparison study.",
+   "category": "Medicine",
+   "subcategory": "Cell therapy",
+   "short_title": "Injection of your own bone marrow cells versus steroid injection for knee osteoarthritis",
+   "goal": "Compare whether an injection of a person's own concentrated bone marrow cells reduces knee osteoarthritis pain more than a corticosteroid injection.",
+   "description": "Bone marrow is taken from the participant with a needle, concentrated, and injected back into the knee. The other group gets a corticosteroid injection and a sham (pretend) incision. Pain and knee function are tracked with questionnaires for up to 6 months, and people with ongoing pain after steroids may switch to the bone marrow injection.",
+   "category_label": "Medicine - Cell therapy",
+   "subcategory_off_list": false
+  },
+  "internal": {
+   "review_status": "escalated_passed"
+  }
+ }
+}

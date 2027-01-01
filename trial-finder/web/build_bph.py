@@ -118,11 +118,11 @@ def impact(qid, trials):
     return max(sum(a in t["hide"].get(qid, {}) for t in trials) for a in ("Yes", "No")) / len(trials)
 
 
-def main():
-    studies = json.loads((ROOT / "data/raw/bph/page_0001.json").read_text())["studies"]
-    cards = json.loads((ROOT / "data/generated/bph_card_records.json").read_text())
-    today = datetime.date.today()
-    trials, cities = [], {}
+def entries(raw, card_file, today, cities, bph):
+    """Open trials with a card record. The prostate questions and hide lists apply to BPH only."""
+    studies = json.loads((ROOT / raw).read_text())["studies"]
+    cards = json.loads((ROOT / card_file).read_text())
+    trials = []
     for s in studies:
         p = s["protocolSection"]
         ident = p["identificationModule"]
@@ -149,6 +149,8 @@ def main():
                          or card.get("category") == "Observational study")
         resolved = ph.get("resolved_phase", "NA")
         label = "Observational" if observational else ph.get("label", "Phase not listed").split(" — ")[0]
+        conditions = p.get("conditionsModule", {})
+        text = elig.get("eligibilityCriteria", "")
         trials.append({
             "id": nct,
             "ai": ai,
@@ -169,20 +171,32 @@ def main():
             "min": tt.parse_age_to_years(elig.get("minimumAge")), "minText": (elig.get("minimumAge") or "").lower().replace(" years", ""),
             "max": tt.parse_age_to_years(elig.get("maximumAge")), "maxText": (elig.get("maximumAge") or "").lower().replace(" years", ""),
             "sex": elig.get("sex"),
-            "cancer": bool(re.search(r"cancer|carcinoma", " ".join(p.get("conditionsModule", {}).get("conditions", [])) + " " + ident["briefTitle"], re.I)),
-            "check": {q["id"]: line for q in QUESTIONS if (line := exclusion_line(elig.get("eligibilityCriteria", ""), q["rx"]))},
-            "surg": nct[3:] in SURGERY_TRIALS.split(),
-            "hide": hide_rules(nct, elig.get("eligibilityCriteria", "")),
-            "needs": inclusion_line(elig.get("eligibilityCriteria", "")) if nct[3:] in NEEDS.split() else None,
+            "cancer": bph and bool(re.search(r"cancer|carcinoma", " ".join(conditions.get("conditions", [])) + " " + ident["briefTitle"], re.I)),
+            "check": {q["id"]: line for q in QUESTIONS if (line := exclusion_line(text, q["rx"]))} if bph else {},
+            "surg": bph and nct[3:] in SURGERY_TRIALS.split(),
+            "hide": hide_rules(nct, text) if bph else {},
+            "needs": inclusion_line(text) if bph and nct[3:] in NEEDS.split() else None,
             "sites": sites,
+            "conditions": conditions.get("conditions", []),
+            "search": None if bph else " ".join(conditions.get("conditions", []) + conditions.get("keywords", [])
+                                                 + [ident["briefTitle"], card["short_title"]]).lower(),
             "email": emails[0] if emails else None,
             "caution": [CRITERIA[k] for k, v in over["criteria"].items() if v is True] if over["status"] == "flagged" else None,
         })
+    return trials
+
+
+def main():
+    today = datetime.date.today()
+    cities = {}
+    trials = entries("data/raw/bph/page_0001.json", "data/generated/bph_card_records.json", today, cities, True)
+    other = entries("data/raw/stage1/page_0001.json", "data/generated/stage1_card_records.json", today, cities, False)
+    other.sort(key=lambda t: (-t["rank"], t["id"]))
     trials.sort(key=lambda t: (-t["rank"], t["id"]))
     # most narrowing question first, computed from this condition's own trials
     ranked = sorted(QUESTIONS, key=lambda q: -impact(q["id"], trials))
     surg_pct = round(100 * sum(t["surg"] for t in trials) / len(trials))
-    data = {"surgPct": surg_pct, "trials": trials, "cities": cities, "criteria": CRITERIA, "pulled": "2026-12-30",
+    data = {"surgPct": surg_pct, "trials": trials, "other": other, "cities": cities, "criteria": CRITERIA, "pulled": "2026-12-30",
             "questions": [{**{k: q[k] for k in ("id", "short", "text", "only") if k in q},
                            "pct": round(100 * impact(q["id"], trials))} for q in ranked]}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
@@ -190,6 +204,7 @@ def main():
     (ROOT / "web/bph.html").write_text(html)
     print(len(trials), "trials;", sum(t["ai"] for t in trials), "AI cards;",
           sum(bool(t["caution"]) for t in trials), "caution;", len(html) // 1024, "KB")
+    print(len(other), "other-condition trials;", sum(t["ai"] for t in other), "AI cards")
     print("narrowing:", ", ".join(f'{q["id"]} {q["pct"]}%' for q in data["questions"]))
 
 

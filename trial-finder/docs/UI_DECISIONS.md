@@ -389,3 +389,7 @@ Owner's idea: once someone shortlists trials, a **paid feature** where AI or a p
 
 - After searching BPH and before results, ask "Should we also show you trials about BPH surgery?" (Yes, No, I don't know). "No" hides them, with a reason and an unhide button. The answer can be changed in the profile. "I don't know" shows everything.
 - "About surgery" means the trial tests an operation or happens before, during or after one. Office-based treatments do not count on their own. This list was chosen by hand for BPH.
+
+## D24: Test page also searches the stage 1 trials (owner, 2027-01-01)
+
+The test page includes the stage 1 cards for other conditions that are open to join. BPH questions, hide lists and the surgery follow-up apply to BPH only; other conditions hide on age and sex only. Cards marked needs_review show registry text only. The stage 1 cards have not had an owner review.

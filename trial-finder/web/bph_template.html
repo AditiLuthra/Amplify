@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Clinical Trial Project: enlarged prostate trials</title>
+<title>Clinical Trial Project</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
@@ -54,7 +54,7 @@ a.btn{display:inline-block;border-radius:999px;background:#231F2E;color:#fff;pad
   <h1>Clinical Trial Project</h1>
   <div class="muted">Search clinical trials in plain language.</div>
   <form class="bar" data-search><input aria-label="Condition" placeholder="Type a condition" autofocus><button class="solid">Search</button></form>
-  <div class="muted" id="homemsg">This test version only covers enlarged prostate (BPH).</div>
+  <div class="muted" id="homemsg">This test version covers enlarged prostate (BPH) and a small sample of trials for other conditions.</div>
 </div>
 <div id="results" hidden>
   <header><div class="disp" style="font-weight:700;font-size:22px">Clinical Trial Project</div>
@@ -72,7 +72,7 @@ const $=s=>document.querySelector(s);
 const el=(tag,attrs={},...kids)=>{const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k.startsWith("on"))e[k]=v;else e.setAttribute(k,v)}e.append(...kids.filter(k=>k!==null&&k!==false&&k!==undefined));return e};
 const BPH=/(enlarged?|big|swollen)\s+prostate|prostate\s+(enlargement|is enlarged)|\bbph\b|benign prostat/i;
 const KEY="ctp-profile";
-let P={},unhid={},open=false;
+let P={},unhid={},open=false,bph=true,pool=DATA.trials;
 const picked=new Set();
 const catOf=t=>(t.category||"Not yet sorted").split(" - ")[0];
 try{P=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
@@ -128,7 +128,7 @@ function card(t,why){
 function render(){
   const shown=[],hidden=[];
   const order=(a,b)=>b.rank-a.rank||(a.status!=="Recruiting")-(b.status!=="Recruiting")||matches(a).length-matches(b).length||a.id.localeCompare(b.id);
-  for(const t of [...DATA.trials].sort(order)){const r=hideReason(t);if(r&&!unhid[t.id])hidden.push([t,r]);else shown.push([t,r])}
+  for(const t of [...pool].sort(order)){const r=hideReason(t);if(r&&!unhid[t.id])hidden.push([t,r]);else shown.push([t,r])}
   // category filter: counts reflect the profile, so a chip never promises hidden trials
   const counts={};for(const[t]of shown)counts[catOf(t)]=(counts[catOf(t)]||0)+1;
   for(const c of picked)counts[c]=counts[c]||0;
@@ -137,7 +137,7 @@ function render(){
     picked.size?el("button",{class:"chip",type:"button",onclick:()=>{picked.clear();render()}},"Show all"):null);
   if(picked.size)shown.splice(0,shown.length,...shown.filter(([t])=>picked.has(catOf(t))));
   const L=$("#list");L.replaceChildren(
-    el("div",{class:"row",style:"justify-content:space-between"},el("h2",{},shown.length+" trials",el("span",{class:"muted"},"  Later-stage first")),el("a",{href:"#hidden",class:"muted",onclick:()=>{open=true;render()}},hidden.length+" hidden · Show")),
+    el("div",{class:"row",style:"justify-content:space-between"},el("h2",{},shown.length+(shown.length===1?" trial":" trials"),el("span",{class:"muted"},"  Later-stage first")),el("a",{href:"#hidden",class:"muted",onclick:()=>{open=true;render()}},hidden.length+" hidden · Show")),
     el("div",{class:"muted"},"Open to join now or by invitation. We don't tell you whether you qualify; only the study team can."),filter);
   for(const[t,r]of shown)L.append(card(t,r));
   const d=el("div",{class:"drawer",id:"hidden"},el("button",{style:"border:0;padding:0",onclick:()=>{open=!open;render()}},hidden.length+" trials hidden · "+(open?"Hide list":"Show list")));
@@ -145,6 +145,20 @@ function render(){
   L.append(d,
     el("details",{class:"drawer",id:"criteria"},el("summary",{},"Our “Take caution” criteria (still in development)"),el("div",{class:"muted"},"We show it when a study's registry record meets 4 or more of: "+Object.values(DATA.criteria).join("; ")+".")),
     el("div",{class:"muted"},"Where a trial shows “Take caution”, that is based on our analysis against criteria we are still developing. We don't always get it right, and it is not a statement of fact about any study or sponsor. Summaries are written with AI; the registry text is always one click away. This is not medical advice. Registry records pulled "+DATA.pulled+"."));
+}
+
+// other conditions: every typed word must start a word in the trial's conditions, keywords or titles
+function find(q){
+  const words=(q.toLowerCase().match(/[a-z0-9]+/g)||[]).filter(w=>!/^(the|of|and|for|in|with|a|an)$/.test(w));
+  if(!words.some(w=>w.length>1))return[];
+  return DATA.other.filter(t=>words.every(w=>new RegExp("\\b"+w+(w.length<4?"\\b":"")).test(t.search)));
+}
+function search(q){const f=$("#results [data-search]");f.querySelector("input").value=q;f.requestSubmit()}
+function nothing(){
+  const names=[...new Set(DATA.other.map(t=>t.conditions[0]).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+  $("#list").replaceChildren(el("div",{class:"card"},el("h3",{},"No trials for that in this test version"),
+    el("div",{},"It covers enlarged prostate (BPH) and a small sample of other conditions. Pick one:"),
+    el("div",{class:"row"},...["Enlarged prostate",...names].map(n=>el("button",{class:"chip",type:"button",onclick:()=>search(n)},n)))));
 }
 
 const SURG_Q="Should we also show you trials about BPH surgery?";
@@ -162,14 +176,14 @@ function side(){
   const age=el("input",{class:"f",type:"number",min:"18",max:"110",placeholder:"Your age (optional)",value:draft.age||"","aria-label":"Your age"});
   age.oninput=()=>{draft.age=Number(age.value)||null};
   const apply=()=>{draft.saved=P.saved;draft.keep=true;P=copy(draft);unhid={};store();side();render();$("#side").classList.remove("open");scrollTo(0,0)};
-  $("#side").replaceChildren(
+  $("#side").replaceChildren(...[
     el("h2",{},"Your profile"),el("div",{class:"muted"},"Every answer is optional. Press “Save & search” to apply your answers."),
-    el("div",{},el("p",{class:"q"},SURG_Q),chips(draft.surg||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>draft.surg=v)),
+    bph&&el("div",{},el("p",{class:"q"},SURG_Q),chips(draft.surg||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>draft.surg=v)),
     el("div",{},el("p",{class:"q"},"About you"),age,el("p",{style:"margin:10px 0 8px;font-size:15px"},"Sex"),chips(draft.sex||null,[["MALE","Male"],["FEMALE","Female"],["NA","Prefer not to say"]],v=>draft.sex=v)),
-    el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"Your answers hide trials that clearly rule you out, and note others worth checking. The questions that narrow the most come first."),...asked(draft).flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text,q.pct>=10?el("span",{class:"muted"}," Could narrow these by "+q.pct+"%."):null),chips(draft.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>draft.health[q.id]=v)])),
+    bph&&el("div",{},el("p",{class:"q"},"Health questions"),el("div",{class:"muted"},"Your answers hide trials that clearly rule you out, and note others worth checking. The questions that narrow the most come first."),...asked(draft).flatMap(q=>[el("p",{style:"margin:10px 0 8px;font-size:15px"},q.text,q.pct>=10?el("span",{class:"muted"}," Could narrow these by "+q.pct+"%."):null),chips(draft.health[q.id]||null,[["Yes","Yes"],["No","No"],["Unsure","I don't know"]],v=>draft.health[q.id]=v)])),
     el("button",{type:"button",class:"solid",onclick:apply},"Save & search"),
     el("div",{class:"muted",role:"status"},P.keep?"Saved on this device only.":"Nothing saved yet."),
-    el("button",{type:"button",onclick:()=>{P={health:{},saved:[]};draft=copy(P);unhid={};store();side();render()}},"Clear profile"));
+    el("button",{type:"button",onclick:()=>{P={health:{},saved:[]};draft=copy(P);unhid={};store();side();render()}},"Clear profile")].filter(Boolean));
 }
 
 $("#toggle").onclick=()=>$("#side").classList.toggle("open");
@@ -177,8 +191,10 @@ document.querySelectorAll("[data-search]").forEach(f=>f.onsubmit=e=>{
   e.preventDefault();const q=f.querySelector("input").value.trim();if(!q)return;
   document.querySelectorAll("[data-search] input").forEach(i=>i.value=q);
   $("#home").hidden=true;$("#results").hidden=false;
-  if(BPH.test(q)){$("#side").hidden=false;$("#toggle").hidden=false;side();P.surg?render():followUp()}
-  else{$("#side").hidden=true;$("#toggle").hidden=true;$("#list").replaceChildren(el("div",{class:"card"},el("h3",{},"We can't search that yet"),el("div",{},"This test version only covers enlarged prostate (BPH). Try “enlarged prostate”.")))}
+  bph=BPH.test(q);pool=bph?DATA.trials:find(q);unhid={};picked.clear();
+  $("#side").hidden=$("#toggle").hidden=!pool.length;
+  if(!pool.length)return nothing();
+  side();bph&&!P.surg?followUp():render();
 });
 </script>
 </body>
