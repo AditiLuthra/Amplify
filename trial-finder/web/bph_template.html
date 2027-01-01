@@ -137,7 +137,7 @@ function followUp(){
     el("div",{class:"muted"},"One quick question"),el("h3",{},SURG_Q),
     el("div",{},"This includes studies of a type of surgery, and studies of people before, during or after surgery."),
     el("div",{class:"muted"},"Answering “No” leaves out "+DATA.surgPct+"% of these trials."),
-    el("div",{class:"row"},el("button",{class:"solid",type:"button",onclick:()=>pick("Yes")},"Yes, show them"),el("button",{type:"button",onclick:()=>pick("No")},"No, leave them out"),el("button",{type:"button",onclick:()=>pick("Unsure")},"I don't know"))));
+    el("div",{class:"row"},el("button",{class:"solid",type:"button",onclick:()=>pick("Yes")},"Yes, show them"),el("button",{type:"button",onclick:()=>pick("No")},"No, leave them out"),el("button",{type:"button",onclick:()=>pick("Unsure")},"I don't know, let's include them for now"))));
 }
 
 function side(){
