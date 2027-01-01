@@ -27,3 +27,6 @@ Related: UI_DECISIONS D14 expects educational pages to explain placebo clearly.
   (tests, visits, questionnaires, diary); 3. how long. Points 1 and 2 may have extra bullets when a study is
   more complicated. Leave out what the record doesn't say. General points (chance, placebo, not knowing your
   group) go once on the educational tab. Needs AI extraction: give the cost before running; spot-check.
+  Wording rules (owner): say only what the record says is asked of the participant; never add checks or risks
+  (e.g. "be checked for bleeding") that it doesn't state. Use "The study decides which one you get", not
+  "You don't choose which".
