@@ -35,3 +35,11 @@ Related: UI_DECISIONS D14 expects educational pages to explain placebo clearly.
 
 Maybe a feature of the saved-trials section, not the search cards. Saved trials also still need accounts,
 a dashboard and email updates.
+
+## FDA warning check (owner approved, 2027-01-01; update spec TAG 5 first)
+
+"Take caution" on its own when a named investigator is FDA disqualified or restricted, or has an inspection
+classed Official Action Indicated in the last 10 years. VAI, NAI and "no record" do nothing and are never
+shown as "passed". Every match is checked by hand (same names). Match FDA lists against the studies we show,
+not against every registry sponsor. Confirm the disqualification list's source before building.
+Institution score (ordering only): proposed, not yet approved.
