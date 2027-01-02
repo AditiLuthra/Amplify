@@ -1,139 +1,139 @@
 # Prostate studies: preview of the new order
 
-**Not live.** Weights: research impact 55%, study rigor 25%, depth in prostate enlargement 20%.
+**Not live.** Weights: research impact 55%, study rigor 25% (publishing results, registering before starting, randomizing and blinding compared within phase, finishing studies), depth in prostate enlargement 20%.
 Order: recruiting, then group (1: score 70+, 2: 45 to 69, 3: under 45), then US/Europe, then study stage, then score.
 
 ## Institution scores (each part compared with the other scored sponsors, 0 to 100)
 
 | Institution | Score | Impact | Rigor | Depth |
 |---|---|---|---|---|
-| University of California, San Francisco | **82** | 100 | 44 | 79 |
-| The Cleveland Clinic | **78** | 97 | 53 | 56 |
-| University of Florence | **77** | 77 | 64 | 91 |
-| Ludwig-Maximilians - University of Munich | **74** | 87 | 60 | 58 |
-| Endeavor Health | **73** | 90 | 59 | 44 |
-| Centre hospitalier de l'Université de Montréal (CHUM) | **68** | 84 | 37 | 61 |
-| Uppsala University | **67** | 94 | 47 | 19 |
-| Fundacio Puigvert | **65** | 81 | 50 | 40 |
-| Northwestern University | **65** | 68 | 44 | 85 |
-| Beth Israel Deaconess Medical Center | **59** | 65 | 47 | 60 |
-| University of Rochester | **59** | 74 | 48 | 32 |
-| Chinese PLA General Hospital | **57** | 61 | 31 | 77 |
-| Clinique Pasteur | **57** | 71 | 35 | 48 |
-| Chinese University of Hong Kong | **54** | 40 | 59 | 88 |
-| Copenhagen University Hospital, Rigshospitalet | **54** | 58 | 49 | 49 |
-| University of Illinois Chicago | **54** | 55 | 53 | 55 |
-| Northwell Health | **47** | 48 | 30 | 65 |
-| Oslo University Hospital | **46** | 52 | 49 | 24 |
-| Ain Shams University | **45** | 18 | 79 | 79 |
-| Beni-Suef University | **42** | 23 | 70 | 60 |
-| Necmettin Erbakan University | **41** | 26 | 79 | 33 |
-| National Cancer Institute (NCI) | **37** | 45 | 28 | 24 |
-| Sechenov University | **33** | 29 | 22 | 56 |
-| Shanghai General Hospital, China | **33** | 40 | 16 | 35 |
-| University Hospital, Bordeaux | **33** | 34 | 15 | 55 |
-| First Affiliated Hospital of Zhejiang University | **30** | 34 | 20 | 30 |
-| Menoufia University | **30** | 0 | 80 | 50 |
-| Al-Azhar University | **29** | 6 | 68 | 44 |
-| Peking University Third Hospital | **29** | 18 | 52 | 33 |
-| Hitit University | **28** | 10 | 79 | 14 |
-| Tanta University | **28** | 13 | 65 | 24 |
-| Ankara City Hospital Bilkent | **26** | 3 | 69 | 33 |
+| University of California, San Francisco | **86** | 100 | 62 | 79 |
+| The Cleveland Clinic | **79** | 97 | 57 | 56 |
+| University of Florence | **75** | 77 | 58 | 91 |
+| Ludwig-Maximilians - University of Munich | **73** | 87 | 54 | 58 |
+| Endeavor Health | **72** | 90 | 54 | 44 |
+| Centre hospitalier de l'Université de Montréal (CHUM) | **71** | 84 | 50 | 61 |
+| Northwestern University | **70** | 68 | 63 | 85 |
+| Uppsala University | **69** | 94 | 54 | 19 |
+| Beth Israel Deaconess Medical Center | **65** | 65 | 70 | 60 |
+| University of Rochester | **64** | 74 | 67 | 32 |
+| Fundacio Puigvert | **63** | 81 | 40 | 40 |
+| Clinique Pasteur | **61** | 71 | 50 | 48 |
+| University of Illinois Chicago | **60** | 55 | 77 | 55 |
+| Chinese PLA General Hospital | **59** | 61 | 38 | 77 |
+| Copenhagen University Hospital, Rigshospitalet | **55** | 58 | 53 | 49 |
+| Chinese University of Hong Kong | **52** | 40 | 48 | 88 |
+| Northwell Health | **48** | 48 | 34 | 65 |
+| Oslo University Hospital | **47** | 52 | 56 | 24 |
+| Shanghai General Hospital, China | **44** | 40 | 58 | 35 |
+| University Hospital, Bordeaux | **42** | 34 | 49 | 55 |
+| National Cancer Institute (NCI) | **41** | 45 | 46 | 24 |
+| Beni-Suef University | **37** | 23 | 51 | 60 |
+| Ain Shams University | **36** | 18 | 43 | 79 |
+| Necmettin Erbakan University | **35** | 26 | 56 | 33 |
+| First Affiliated Hospital of Zhejiang University | **34** | 34 | 39 | 30 |
+| Sechenov University | **32** | 29 | 20 | 56 |
+| Peking University Third Hospital | **24** | 18 | 30 | 33 |
+| Tanta University | **24** | 13 | 49 | 24 |
+| Hitit University | **22** | 10 | 55 | 14 |
+| Al-Azhar University | **21** | 6 | 34 | 44 |
+| Ankara City Hospital Bilkent | **20** | 3 | 48 | 33 |
+| Menoufia University | **19** | 0 | 38 | 50 |
 
 ## Studies in order
 
-1. **Adalimumab, an anti-inflammatory drug, to relieve urinary symptoms from enlarged prostate**  
-   Endeavor Health · United States · Group 1, score 73
-2. **Comparing two laser surgeries for an enlarged prostate (benign prostatic hyperplasia)**  
-   Ludwig-Maximilians - University of Munich · Germany · Group 1, score 74
-3. **PuraStat gel to control bleeding after Aquablation for an enlarged prostate**  
-   Endeavor Health · United States · Group 1, score 73
-4. **Group pelvic floor training before laser prostate surgery to see if it reduces temporary urinary leakage**  
-   University of California, San Francisco · United States · Group 1, score 82
-5. **In-office laser treatment for returning enlarged prostate (BPH) after earlier minimally invasive therapy**  
-   The Cleveland Clinic · United States · Group 1, score 78
-6. **European Registry for Transperineal Laser Ablation of Prostate (TPLA) for Lower Urinary Tract Symptoms**  
-   University of Florence · Italy · Group 1, score 77
-7. **Administration of Anti-anxiety Medicine Prior to Foley Catheter Removal After HoLEP**  
-   Northwestern University · United States · Group 2, score 65
-8. **Combining raloxifene with finasteride to treat enlarged prostate (benign prostatic hyperplasia)**  
-   Beth Israel Deaconess Medical Center · United States · Group 2, score 59
-9. **Prostate artery embolization vs. surgery for urinary symptoms of an enlarged prostate**  
-   Uppsala University · Sweden · Group 2, score 67
-10. **Ejaculation-sparing laser surgery for enlarged prostate, compared with standard laser surgery**  
-   Northwestern University · United States · Group 2, score 65
-11. **Comparing two holmium lasers used in prostate surgery for enlarged prostate**  
-   Northwestern University · United States · Group 2, score 65
-12. **Comparing two laser types for endoscopic prostate removal surgery in men with large prostates**  
-   Fundacio Puigvert · Spain · Group 2, score 65
-13. **Holmium laser versus bipolar surgery for an enlarged prostate, compared by hospital stay**  
-   Fundacio Puigvert · Spain · Group 2, score 65
+1. **Administration of Anti-anxiety Medicine Prior to Foley Catheter Removal After HoLEP**  
+   Northwestern University · United States · Group 1, score 70
+2. **Adalimumab, an anti-inflammatory drug, to relieve urinary symptoms from enlarged prostate**  
+   Endeavor Health · United States · Group 1, score 72
+3. **Comparing two laser surgeries for an enlarged prostate (benign prostatic hyperplasia)**  
+   Ludwig-Maximilians - University of Munich · Germany · Group 1, score 73
+4. **PuraStat gel to control bleeding after Aquablation for an enlarged prostate**  
+   Endeavor Health · United States · Group 1, score 72
+5. **Ejaculation-sparing laser surgery for enlarged prostate, compared with standard laser surgery**  
+   Northwestern University · United States · Group 1, score 70
+6. **Comparing two holmium lasers used in prostate surgery for enlarged prostate**  
+   Northwestern University · United States · Group 1, score 70
+7. **Group pelvic floor training before laser prostate surgery to see if it reduces temporary urinary leakage**  
+   University of California, San Francisco · United States · Group 1, score 86
+8. **In-office laser treatment for returning enlarged prostate (BPH) after earlier minimally invasive therapy**  
+   The Cleveland Clinic · United States · Group 1, score 79
+9. **European Registry for Transperineal Laser Ablation of Prostate (TPLA) for Lower Urinary Tract Symptoms**  
+   University of Florence · Italy · Group 1, score 75
+10. **Using symptom questionnaires to guide care for men with benign prostatic hyperplasia (enlarged prostate)**  
+   Northwestern University · United States · Group 1, score 70
+11. **Comparing two device treatments for urinary symptoms from an enlarged prostate**  
+   Centre hospitalier de l'Université de Montréal (CHUM) · Canada · Group 1, score 71
+12. **Combining raloxifene with finasteride to treat enlarged prostate (benign prostatic hyperplasia)**  
+   Beth Israel Deaconess Medical Center · United States · Group 2, score 65
+13. **Prostate artery embolization vs. surgery for urinary symptoms of an enlarged prostate**  
+   Uppsala University · Sweden · Group 2, score 69
 14. **Text message reminders for pelvic floor exercises after prostate surgery**  
-   University of Rochester · United States · Group 2, score 59
-15. **Continuing or stopping blood thinners during laser surgery for enlarged prostate**  
-   Clinique Pasteur · France · Group 2, score 57
-16. **Microwave heating (TUMT) compared with artery embolisation (PAE) for urinary symptoms of enlarged prostate**  
-   Copenhagen University Hospital, Rigshospitalet · Denmark · Group 2, score 54
-17. **Single-port robotic prostate removal compared with laser surgery for enlarged prostate (benign prostatic hyperplasia)**  
-   University of Illinois Chicago · United States · Group 2, score 54
-18. **Urethral lift before radiation therapy for prostate cancer to reduce urinary side effects**  
-   Northwell Health · United States · Group 2, score 47
-19. **Prostate artery embolization versus prostate surgery for urinary symptoms from an enlarged prostate**  
-   Oslo University Hospital · Norway · Group 2, score 46
-20. **Using symptom questionnaires to guide care for men with benign prostatic hyperplasia (enlarged prostate)**  
-   Northwestern University · United States · Group 2, score 65
-21. **Comparing two device treatments for urinary symptoms from an enlarged prostate**  
-   Centre hospitalier de l'Université de Montréal (CHUM) · Canada · Group 2, score 68
+   University of Rochester · United States · Group 2, score 64
+15. **Comparing two laser types for endoscopic prostate removal surgery in men with large prostates**  
+   Fundacio Puigvert · Spain · Group 2, score 63
+16. **Holmium laser versus bipolar surgery for an enlarged prostate, compared by hospital stay**  
+   Fundacio Puigvert · Spain · Group 2, score 63
+17. **Continuing or stopping blood thinners during laser surgery for enlarged prostate**  
+   Clinique Pasteur · France · Group 2, score 61
+18. **Single-port robotic prostate removal compared with laser surgery for enlarged prostate (benign prostatic hyperplasia)**  
+   University of Illinois Chicago · United States · Group 2, score 60
+19. **Microwave heating (TUMT) compared with artery embolisation (PAE) for urinary symptoms of enlarged prostate**  
+   Copenhagen University Hospital, Rigshospitalet · Denmark · Group 2, score 55
+20. **Urethral lift before radiation therapy for prostate cancer to reduce urinary side effects**  
+   Northwell Health · United States · Group 2, score 48
+21. **Prostate artery embolization versus prostate surgery for urinary symptoms from an enlarged prostate**  
+   Oslo University Hospital · Norway · Group 2, score 47
 22. **MRI and ultrasound-guided steam treatment for enlarged prostate (benign prostatic hyperplasia)**  
-   Chinese PLA General Hospital · China · Group 2, score 57
+   Chinese PLA General Hospital · China · Group 2, score 59
 23. **Comparing Rezum water vapour therapy and UroLift for enlarged prostate in men**  
-   Chinese University of Hong Kong · Hong Kong · Group 2, score 54
+   Chinese University of Hong Kong · Hong Kong · Group 2, score 52
 24. **Testing a disposable resectoscope system during prostate surgery for enlarged prostate (benign prostatic hyperplasia)**  
-   Chinese University of Hong Kong · Hong Kong · Group 2, score 54
-25. **Water vapor therapy compared with prostate artery blocking for urinary symptoms from an enlarged prostate**  
-   Ain Shams University · Egypt · Group 2, score 45
-26. **Tamsulosin alone or with tadalafil for urinary symptoms from an enlarged prostate**  
-   Ain Shams University · Egypt · Group 2, score 45
-27. **Outcomes of prostate surgery for benign prostatic hyperplasia (enlarged prostate) in Hong Kong**  
-   Chinese University of Hong Kong · Hong Kong · Group 2, score 54
-28. **At-home electrical stimulation device for urinary leakage in men after prostate cancer treatment**  
-   National Cancer Institute (NCI) · United States · Group 3, score 37
-29. **Comparison of Functional Outcomes of Ejaculation-preserving Partial Trans Urethral Resection of the Prostate With Complete Trans Urethral Resection of the Prostate for Benign Prostatic Obstruction**  
-   University Hospital, Bordeaux · France · Group 3, score 33
-30. **Tamsulosin Dose Escalation or Silodosin Switch Before Trial Without Catheter in BPH-Related Acute Urinary Retention**  
-   Beni-Suef University · Egypt · Group 3, score 42
-31. **Tamsulosin With or Without Tadalafil for Trial Without Catheter After Acute Urinary Retention Due to Benign Prostatic Hyperplasia**  
-   Beni-Suef University · Egypt · Group 3, score 42
-32. **Ejaculation-preserving prostate surgery compared with standard surgery for enlarged prostate**  
-   Beni-Suef University · Egypt · Group 3, score 42
-33. **Water vapor treatment versus ejaculation-preserving laser surgery for enlarged prostate**  
-   Beni-Suef University · Egypt · Group 3, score 42
-34. **Water vapor therapy versus ejaculation-sparing surgery for enlarged prostate in sexually active men**  
-   Beni-Suef University · Egypt · Group 3, score 42
-35. **Smaller-instrument versus standard laser surgery to treat enlarged prostate**  
-   Sechenov University · Russia · Group 3, score 33
-36. **Laser prostate surgery with or without a bladder neck cut for men with a small enlarged prostate**  
-   Shanghai General Hospital, China · China · Group 3, score 33
-37. **Electric pulse treatment through the skin for men with an enlarged prostate**  
-   First Affiliated Hospital of Zhejiang University · China · Group 3, score 30
+   Chinese University of Hong Kong · Hong Kong · Group 2, score 52
+25. **Outcomes of prostate surgery for benign prostatic hyperplasia (enlarged prostate) in Hong Kong**  
+   Chinese University of Hong Kong · Hong Kong · Group 2, score 52
+26. **At-home electrical stimulation device for urinary leakage in men after prostate cancer treatment**  
+   National Cancer Institute (NCI) · United States · Group 3, score 41
+27. **Comparison of Functional Outcomes of Ejaculation-preserving Partial Trans Urethral Resection of the Prostate With Complete Trans Urethral Resection of the Prostate for Benign Prostatic Obstruction**  
+   University Hospital, Bordeaux · France · Group 3, score 42
+28. **Tamsulosin Dose Escalation or Silodosin Switch Before Trial Without Catheter in BPH-Related Acute Urinary Retention**  
+   Beni-Suef University · Egypt · Group 3, score 37
+29. **Tamsulosin With or Without Tadalafil for Trial Without Catheter After Acute Urinary Retention Due to Benign Prostatic Hyperplasia**  
+   Beni-Suef University · Egypt · Group 3, score 37
+30. **Laser prostate surgery with or without a bladder neck cut for men with a small enlarged prostate**  
+   Shanghai General Hospital, China · China · Group 3, score 44
+31. **Ejaculation-preserving prostate surgery compared with standard surgery for enlarged prostate**  
+   Beni-Suef University · Egypt · Group 3, score 37
+32. **Water vapor treatment versus ejaculation-preserving laser surgery for enlarged prostate**  
+   Beni-Suef University · Egypt · Group 3, score 37
+33. **Water vapor therapy versus ejaculation-sparing surgery for enlarged prostate in sexually active men**  
+   Beni-Suef University · Egypt · Group 3, score 37
+34. **Water vapor therapy compared with prostate artery blocking for urinary symptoms from an enlarged prostate**  
+   Ain Shams University · Egypt · Group 3, score 36
+35. **Tamsulosin alone or with tadalafil for urinary symptoms from an enlarged prostate**  
+   Ain Shams University · Egypt · Group 3, score 36
+36. **Electric pulse treatment through the skin for men with an enlarged prostate**  
+   First Affiliated Hospital of Zhejiang University · China · Group 3, score 34
+37. **Smaller-instrument versus standard laser surgery to treat enlarged prostate**  
+   Sechenov University · Russia · Group 3, score 32
 38. **Three prostate surgery techniques for men with a very large, enlarged prostate**  
-   Tanta University · Egypt · Group 3, score 28
+   Tanta University · Egypt · Group 3, score 24
 39. **Surgeon learning curves for two holmium laser prostate surgery techniques**  
-   Tanta University · Egypt · Group 3, score 28
+   Tanta University · Egypt · Group 3, score 24
 40. **Spinal versus general anesthesia and bleeding after open prostate surgery for enlarged prostate**  
-   Hitit University · Turkey (Türkiye) · Group 3, score 28
+   Hitit University · Turkey (Türkiye) · Group 3, score 22
 41. **Following outcomes after minimally invasive procedures for enlarged prostate**  
-   Necmettin Erbakan University · Turkey (Türkiye) · Group 3, score 41
+   Necmettin Erbakan University · Turkey (Türkiye) · Group 3, score 35
 42. **Selective Median Lobe Surgery Outcomes Study**  
-   Necmettin Erbakan University · Turkey (Türkiye) · Group 3, score 41
-43. **Single instrument for bipolar or laser prostate tissue removal in men with enlarged prostate**  
-   Menoufia University · Egypt · Group 3, score 30
-44. **Wearable device to measure urination in people with benign prostatic hyperplasia (enlarged prostate)**  
-   Peking University Third Hospital · China · Group 3, score 29
-45. **How anxiety and fear before prostate surgery relate to recovery in men with an enlarged prostate**  
-   Hitit University · Turkey (Türkiye) · Group 3, score 28
-46. **Effect of long-term dutasteride use on prostate laser surgery outcomes for enlarged prostate**  
-   Ankara City Hospital Bilkent · Turkey (Türkiye) · Group 3, score 26
+   Necmettin Erbakan University · Turkey (Türkiye) · Group 3, score 35
+43. **Wearable device to measure urination in people with benign prostatic hyperplasia (enlarged prostate)**  
+   Peking University Third Hospital · China · Group 3, score 24
+44. **How anxiety and fear before prostate surgery relate to recovery in men with an enlarged prostate**  
+   Hitit University · Turkey (Türkiye) · Group 3, score 22
+45. **Effect of long-term dutasteride use on prostate laser surgery outcomes for enlarged prostate**  
+   Ankara City Hospital Bilkent · Turkey (Türkiye) · Group 3, score 20
+46. **Single instrument for bipolar or laser prostate tissue removal in men with enlarged prostate**  
+   Menoufia University · Egypt · Group 3, score 19
 47. **Prostate medicines and gut bacteria in men with enlarged prostate or prostate cancer**  
    Turku University Hospital · Finland · Not scored
 48. **Temporary iTind implant compared with UroLift for urinary symptoms from an enlarged prostate**  
@@ -175,7 +175,7 @@ Order: recruiting, then group (1: score 70+, 2: 45 to 69, 3: under 45), then US/
 66. **Tranexamic acid to reduce bleeding during surgery to treat an enlarged prostate**  
    Hamza Najout · Morocco · Not scored
 67. **Steam treatment for urinary symptoms from an enlarged prostate in Russia**  
-   Sechenov University · Russia · Not scored, score 33, has Take caution
+   Sechenov University · Russia · Not scored, score 32, has Take caution
 68. **Two office-based device treatments for urinary symptoms caused by an enlarged prostate**  
    The University of Hong Kong · Hong Kong · Not scored
 69. **Nerve block before surgery to reduce catheter-related bladder discomfort after prostate laser surgery**  
@@ -227,9 +227,9 @@ Order: recruiting, then group (1: score 70+, 2: 45 to 69, 3: under 45), then US/
 92. **Study on the Effectiveness of Tranilast in the Treatment of Medium to Large Volume Benign Prostatic Hyperplasia**  
    Yifeng Jing · China · Not scored
 93. **Emsella chair to reduce temporary urine leakage after prostate laser surgery (HoLEP)**  
-   Northwestern University · United States · Group 2, score 65 · not recruiting
+   Northwestern University · United States · Group 1, score 70 · not recruiting
 94. **Low-power HOLEP surgery versus TURP surgery for enlarged prostate blocking urine flow**  
-   Al-Azhar University · Egypt · Group 3, score 29 · not recruiting
+   Al-Azhar University · Egypt · Group 3, score 21 · not recruiting
 95. **Pulsed field ablation device for benign prostatic hyperplasia (enlarged prostate) in men with urinary symptoms**  
    ALPFA Medical · Czechia, Italy · Not scored · not recruiting
 96. **National registry of minimally invasive prostate surgery for an enlarged prostate blocking urine flow**  
